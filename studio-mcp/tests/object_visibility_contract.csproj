@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Nullable>annotations</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json" HintPath="$(NewtonsoftPath)" />
+    <Compile Include="object_visibility_contract.cs" />
+    <Compile Include="object_visibility_contract_fakes.cs" />
+    <Compile Include="../src/StudioBridge/TimelineBindings.cs" Link="Production/TimelineBindings.cs" />
+    <Compile Include="../src/StudioBridge/TimelineCommands.cs" Link="Production/TimelineCommands.cs" />
+    <Compile Include="../src/StudioBridge/PluginAccess.cs" Link="Production/PluginAccess.cs" />
+    <Compile Include="../src/StudioMcp.Host/AnimationTools.cs" Link="Production/AnimationTools.cs" />
+  </ItemGroup>
+</Project>

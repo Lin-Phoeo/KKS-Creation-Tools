@@ -1,0 +1,12 @@
+**/__pycache__/
+**/.venv/
+**/bin/
+**/obj/
+**/local-data/
+.env
+connection.json
+*.drp
+*.spp
+*.zipmod
+*.dll
+*.exe

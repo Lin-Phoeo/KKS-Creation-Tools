@@ -1,0 +1,3 @@
+# Texture color recovery
+
+Python 3.12 with NumPy/SciPy/Pillow. Restore the locally retained `research/forward-lut.npy` before running color_recovery.py or restore_batch.py. The LUT, original executable, native test fixtures, character images and reverse-engineered third-party code are not uploaded. The numerical inverse creates a candidate; quantization makes exact inversion impossible. Use matching original RGB first, preserve required KKS alpha/body masking separately, and never inverse-correct normal/AO/roughness/metallic/mask maps. combine_color_alpha.py works independently of the LUT and never resizes or overwrites its inputs.

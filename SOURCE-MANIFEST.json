@@ -1,0 +1,818 @@
+{
+  "studio_commit": "87edb3a086b90b5215793f9e5eb57d7869a7443c",
+  "files": [
+    {
+      "path": "studio-mcp/.gitattributes",
+      "sha256": "92c1cff465714b5fb6218958c1dcadf267b7c1296a9e3b53604b81d9bb442a6b",
+      "bytes": 141,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "92c1cff465714b5fb6218958c1dcadf267b7c1296a9e3b53604b81d9bb442a6b"
+    },
+    {
+      "path": "studio-mcp/.gitignore",
+      "sha256": "11a56ce769f971ce995f3b079745d14f1ab92b1642baf5e7c79929b96392e560",
+      "bytes": 396,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "11a56ce769f971ce995f3b079745d14f1ab92b1642baf5e7c79929b96392e560"
+    },
+    {
+      "path": "studio-mcp/AGENTS.md",
+      "sha256": "9bb327f93e13dc3246e05346ed821080a18c2d55480f74df56dc7744b84fef1d",
+      "bytes": 1921,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "9bb327f93e13dc3246e05346ed821080a18c2d55480f74df56dc7744b84fef1d"
+    },
+    {
+      "path": "studio-mcp/Directory.Build.props",
+      "sha256": "c13041b60e87b0bc897fbd806cbb0b08b2f1f210e7070616a2cfd42c3d73d2cb",
+      "bytes": 814,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "c13041b60e87b0bc897fbd806cbb0b08b2f1f210e7070616a2cfd42c3d73d2cb"
+    },
+    {
+      "path": "studio-mcp/LICENSE",
+      "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef",
+      "bytes": 34523,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+    },
+    {
+      "path": "studio-mcp/README.md",
+      "sha256": "cfbef5d280119056eda85ac362a055c3b028a646092c6e7159374c4a2a346bdf",
+      "bytes": 12507,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "cfbef5d280119056eda85ac362a055c3b028a646092c6e7159374c4a2a346bdf"
+    },
+    {
+      "path": "studio-mcp/THIRD-PARTY-NOTICES.md",
+      "sha256": "cace706344b12d30ab871e522b5a2c7a3e4d28784a3e01656ae6337605df2af1",
+      "bytes": 1519,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "cace706344b12d30ab871e522b5a2c7a3e4d28784a3e01656ae6337605df2af1"
+    },
+    {
+      "path": "studio-mcp/docs/Agent-Guide.md",
+      "sha256": "24251845f886163a333183ff0778c0652b6eab5761e81a47aeee99a585ab00c6",
+      "bytes": 5924,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "24251845f886163a333183ff0778c0652b6eab5761e81a47aeee99a585ab00c6"
+    },
+    {
+      "path": "studio-mcp/docs/Character-Animation.md",
+      "sha256": "def64b08c936a96494a0a3159bcffeb7586d0724298ab70d5ff6bf1d2dcdf5ed",
+      "bytes": 10168,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "def64b08c936a96494a0a3159bcffeb7586d0724298ab70d5ff6bf1d2dcdf5ed"
+    },
+    {
+      "path": "studio-mcp/docs/Installation.md",
+      "sha256": "a7f220e46297fc7a341e37b42636f3098ccd2331c8db294511345e7fb60dac3b",
+      "bytes": 6603,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "a7f220e46297fc7a341e37b42636f3098ccd2331c8db294511345e7fb60dac3b"
+    },
+    {
+      "path": "studio-mcp/docs/Optional-Controls.md",
+      "sha256": "697cd5d7a0299a597bcfda23e456f29ed03b2f0caa2b9eaf5d1159755ed71c73",
+      "bytes": 5286,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "697cd5d7a0299a597bcfda23e456f29ed03b2f0caa2b9eaf5d1159755ed71c73"
+    },
+    {
+      "path": "studio-mcp/docs/RC1-Acceptance.md",
+      "sha256": "d6008a5705ad6b297c340c5671761806453f84b87046e6ba017179c7046c58ab",
+      "bytes": 5548,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "d6008a5705ad6b297c340c5671761806453f84b87046e6ba017179c7046c58ab"
+    },
+    {
+      "path": "studio-mcp/docs/Release-Readiness.md",
+      "sha256": "f662005b7230eac7dfb34def9768e6caecf95c475acb1a277eb80f452c906069",
+      "bytes": 4208,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "f662005b7230eac7dfb34def9768e6caecf95c475acb1a277eb80f452c906069"
+    },
+    {
+      "path": "studio-mcp/docs/ReleaseNotes-0.1.0-rc1.md",
+      "sha256": "f49afd0bcfb71ae0675aa7578e3d6fa8cd0fe35c4f31080f7125def05832c951",
+      "bytes": 2726,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "f49afd0bcfb71ae0675aa7578e3d6fa8cd0fe35c4f31080f7125def05832c951"
+    },
+    {
+      "path": "studio-mcp/docs/ReleaseNotes-0.2.0-rc0.md",
+      "sha256": "3a9f7118a3ee3dc66a92dad44e1baa488b25be96a06fce08cf7903570c9c8ab9",
+      "bytes": 843,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "3a9f7118a3ee3dc66a92dad44e1baa488b25be96a06fce08cf7903570c9c8ab9"
+    },
+    {
+      "path": "studio-mcp/docs/ReleaseNotes-0.2.0-rc1.md",
+      "sha256": "94535a29e06ac986e58796dca6a7cc46a267559bc6288aeb37073f07c90330b4",
+      "bytes": 806,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "94535a29e06ac986e58796dca6a7cc46a267559bc6288aeb37073f07c90330b4"
+    },
+    {
+      "path": "studio-mcp/docs/ReleaseNotes-0.2.0-rc2.md",
+      "sha256": "f47ad9ed2fca7d6f41efd29dbcdb24484cf454fcf5428feeb9b147a7cb492136",
+      "bytes": 839,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "f47ad9ed2fca7d6f41efd29dbcdb24484cf454fcf5428feeb9b147a7cb492136"
+    },
+    {
+      "path": "studio-mcp/docs/capabilities.md",
+      "sha256": "c7f4597c3fa48c700820d82690b1024b442e463e91ea6bdb0e2224827ab0f39c",
+      "bytes": 10728,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "c7f4597c3fa48c700820d82690b1024b442e463e91ea6bdb0e2224827ab0f39c"
+    },
+    {
+      "path": "studio-mcp/docs/paradise-dense-materials.md",
+      "sha256": "03cf22aaec4b2907eecde9827c20cb62a1d8f166472206ef1fbea4baa9c2bfc5",
+      "bytes": 1698,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "03cf22aaec4b2907eecde9827c20cb62a1d8f166472206ef1fbea4baa9c2bfc5"
+    },
+    {
+      "path": "studio-mcp/docs/rainline-authoring.md",
+      "sha256": "6f96170766c6ca26751fafdbd02f16edac9caa18014c94fb76ce43043a40744d",
+      "bytes": 4394,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "6f96170766c6ca26751fafdbd02f16edac9caa18014c94fb76ce43043a40744d"
+    },
+    {
+      "path": "studio-mcp/docs/rainline-weather.md",
+      "sha256": "b5ad6095c7fccac8057b1e715afe9fdcf494abdf34fc81576454b2870552c042",
+      "bytes": 5113,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "b5ad6095c7fccac8057b1e715afe9fdcf494abdf34fc81576454b2870552c042"
+    },
+    {
+      "path": "studio-mcp/docs/verification.md",
+      "sha256": "0a3d0936ce2888c2e30102df6cdfb704411b5edcab13d1fe21b40876ac74e58e",
+      "bytes": 16016,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "0a3d0936ce2888c2e30102df6cdfb704411b5edcab13d1fe21b40876ac74e58e"
+    },
+    {
+      "path": "studio-mcp/licenses/Json.Net.Unity3D-LICENSE.txt",
+      "sha256": "d5e99347dc6569206b6ce4c83ac0b516d8128a6bb0b48d794fc3f825f15de098",
+      "bytes": 1076,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "d5e99347dc6569206b6ce4c83ac0b516d8128a6bb0b48d794fc3f825f15de098"
+    },
+    {
+      "path": "studio-mcp/licenses/MCP-SDK-LICENSE.txt",
+      "sha256": "7c6a686d2b34b86ad8c726e0ac4d76903b525f251d73e617f8db3879fa8f11fc",
+      "bytes": 12227,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "7c6a686d2b34b86ad8c726e0ac4d76903b525f251d73e617f8db3879fa8f11fc"
+    },
+    {
+      "path": "studio-mcp/licenses/MCP-SDK-NOTICES.txt",
+      "sha256": "b9c35f6ab075077d5c2b644fdc58eb5696b8b70f539947f9e1e57331599fc5ce",
+      "bytes": 3313,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "b9c35f6ab075077d5c2b644fdc58eb5696b8b70f539947f9e1e57331599fc5ce"
+    },
+    {
+      "path": "studio-mcp/licenses/Microsoft-DotNet-LICENSE.txt",
+      "sha256": "ae48df11a335dc1a615f4f938b69cba73bcf4485c4f97af49b38efb0f216353b",
+      "bytes": 1115,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "ae48df11a335dc1a615f4f938b69cba73bcf4485c4f97af49b38efb0f216353b"
+    },
+    {
+      "path": "studio-mcp/licenses/Microsoft-Extensions-LICENSE.txt",
+      "sha256": "47f0ad8ba753eae5de6178291cd8f38bbb42d2368b177f8e11714ad17c701275",
+      "bytes": 1121,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "47f0ad8ba753eae5de6178291cd8f38bbb42d2368b177f8e11714ad17c701275"
+    },
+    {
+      "path": "studio-mcp/licenses/WebSocketSharp-LICENSE.txt",
+      "sha256": "9678c808e025829062bcf63057c26357741fc5f0032f078a248c2f9c7ad291af",
+      "bytes": 1085,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "9678c808e025829062bcf63057c26357741fc5f0032f078a248c2f9c7ad291af"
+    },
+    {
+      "path": "studio-mcp/licenses/provenance.json",
+      "sha256": "2f7099871cbd97ae9a461b88d97566b1e37e84fdc5f880b9013adda006bee721",
+      "bytes": 2189,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "2f7099871cbd97ae9a461b88d97566b1e37e84fdc5f880b9013adda006bee721"
+    },
+    {
+      "path": "studio-mcp/src/StudioBridge/BatchCommands.cs",
+      "sha256": "dd480b953eaace51d0413238f93defcc295a739966b7a316a443db76a05da1c0",
+      "bytes": 3476,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "dd480b953eaace51d0413238f93defcc295a739966b7a316a443db76a05da1c0"
+    },
+    {
+      "path": "studio-mcp/src/StudioBridge/BridgeSceneController.cs",
+      "sha256": "022ded05b1e922693426f385816c96fbee1aa6dd35933e923c4df4fb833cb030",
+      "bytes": 5763,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "022ded05b1e922693426f385816c96fbee1aa6dd35933e923c4df4fb833cb030"
+    },
+    {
+      "path": "studio-mcp/src/StudioBridge/CaptureCommands.cs",
+      "sha256": "562e0311b9b880099ccd0e2ae2ee7d0eee2ffcbf66903e6231c4069b29f6a5f5",
+      "bytes": 12301,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "562e0311b9b880099ccd0e2ae2ee7d0eee2ffcbf66903e6231c4069b29f6a5f5"
+    },
+    {
+      "path": "studio-mcp/src/StudioBridge/CharacterCommands.cs",
+      "sha256": "e1c16ea8d37bd8d14d9ea5ac7f4a25b763a088f8c67fc7f97d80198ddea97ecd",
+      "bytes": 8391,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "e1c16ea8d37bd8d14d9ea5ac7f4a25b763a088f8c67fc7f97d80198ddea97ecd"
+    },
+    {
+      "path": "studio-mcp/src/StudioBridge/DofCompatibilityCommands.cs",
+      "sha256": "b7bfa82f01aa32e05e9378db629ccdc68516b1064e7439254afab190afb8c95f",
+      "bytes": 11920,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "b7bfa82f01aa32e05e9378db629ccdc68516b1064e7439254afab190afb8c95f"
+    },
+    {
+      "path": "studio-mcp/src/StudioBridge/HierarchyCommands.cs",
+      "sha256": "02e002e8bdc8326badb1d683da83c40dd2de40ed1cabba4441a01cf72075da1b",
+      "bytes": 10396,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "02e002e8bdc8326badb1d683da83c40dd2de40ed1cabba4441a01cf72075da1b"
+    },
+    {
+      "path": "studio-mcp/src/StudioBridge/MaterialCommands.cs",
+      "sha256": "62ae075f7498de3c7d64b6fb8f6035746aa4390c57ca6555080792e3659b539b",
+      "bytes": 20081,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "62ae075f7498de3c7d64b6fb8f6035746aa4390c57ca6555080792e3659b539b"
+    },
+    {
+      "path": "studio-mcp/src/StudioBridge/NativeAnimationCommands.cs",
+      "sha256": "a6f92df1bb434b4760e639f74afb585acc59a23619f28953db2b753c450b515e",
+      "bytes": 7824,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "a6f92df1bb434b4760e639f74afb585acc59a23619f28953db2b753c450b515e"
+    },
+    {
+      "path": "studio-mcp/src/StudioBridge/NativeEffectsCommands.cs",
+      "sha256": "8a33b608e235337e7f00a8eca27179f04182ed240732603a9af101bb88b1fd83",
+      "bytes": 6784,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "8a33b608e235337e7f00a8eca27179f04182ed240732603a9af101bb88b1fd83"
+    },
+    {
+      "path": "studio-mcp/src/StudioBridge/Plugin.cs",
+      "sha256": "f8eb306cdfbcce1810cde14f7dca485e9d0b1be65dc334a2de90b1a18da6089f",
+      "bytes": 17094,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "f8eb306cdfbcce1810cde14f7dca485e9d0b1be65dc334a2de90b1a18da6089f"
+    },
+    {
+      "path": "studio-mcp/src/StudioBridge/PluginAccess.cs",
+      "sha256": "291e15ec3f35c01b311fac661a8a574ccc0ce8f6480308a6fddd4832e4a9a73f",
+      "bytes": 2893,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "291e15ec3f35c01b311fac661a8a574ccc0ce8f6480308a6fddd4832e4a9a73f"
+    },
+    {
+      "path": "studio-mcp/src/StudioBridge/PoseEditorCommands.cs",
+      "sha256": "80a62739d4d2a8bee481cd4f82518a559841dbd66bda9d55dbf24a5ebb24e341",
+      "bytes": 16193,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "80a62739d4d2a8bee481cd4f82518a559841dbd66bda9d55dbf24a5ebb24e341"
+    },
+    {
+      "path": "studio-mcp/src/StudioBridge/RenderCommands.cs",
+      "sha256": "175ef6470b277c0c1dc79bf81e2f2e8119431747916fce3424a97433fbd1d8ac",
+      "bytes": 14516,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "175ef6470b277c0c1dc79bf81e2f2e8119431747916fce3424a97433fbd1d8ac"
+    },
+    {
+      "path": "studio-mcp/src/StudioBridge/SceneCommands.cs",
+      "sha256": "a5ecf7007915790152d0c37dd7ce76ad6dfc7c645553e31772e34376de4c52cb",
+      "bytes": 20276,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "a5ecf7007915790152d0c37dd7ce76ad6dfc7c645553e31772e34376de4c52cb"
+    },
+    {
+      "path": "studio-mcp/src/StudioBridge/StudioBridge.csproj",
+      "sha256": "19feb855427ba60a14662d6523b38f981d3037382bd44ef910d356ba697daea7",
+      "bytes": 2840,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "19feb855427ba60a14662d6523b38f981d3037382bd44ef910d356ba697daea7"
+    },
+    {
+      "path": "studio-mcp/src/StudioBridge/TimelineBindings.cs",
+      "sha256": "0fb756eb7c1d1a093f131abdcc838ae74089d85ad864983582f83fab8f27369b",
+      "bytes": 9354,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "0fb756eb7c1d1a093f131abdcc838ae74089d85ad864983582f83fab8f27369b"
+    },
+    {
+      "path": "studio-mcp/src/StudioBridge/TimelineCommands.cs",
+      "sha256": "d5eec1e989e9c5d483ebd62f306453b8d861fca506c14285ce8ed3d57a598fd4",
+      "bytes": 21085,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "d5eec1e989e9c5d483ebd62f306453b8d861fca506c14285ce8ed3d57a598fd4"
+    },
+    {
+      "path": "studio-mcp/src/StudioBridge/ToneCommands.cs",
+      "sha256": "3245da8de8b40a862423cf7dc3a052879ce885be9750d3e236af5d0b8b10305a",
+      "bytes": 4187,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "3245da8de8b40a862423cf7dc3a052879ce885be9750d3e236af5d0b8b10305a"
+    },
+    {
+      "path": "studio-mcp/src/StudioBridge/VideoExportCommands.cs",
+      "sha256": "b7618aeca4fb08987d61ffe8c312ec2fef716cac40743be5daf41ca78e057017",
+      "bytes": 37670,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "b7618aeca4fb08987d61ffe8c312ec2fef716cac40743be5daf41ca78e057017"
+    },
+    {
+      "path": "studio-mcp/src/StudioBridge/VideoExportFrameTrace.cs",
+      "sha256": "c934c4f192f4d027589bb37d0bd0d24a882799a9173defd29169e0267f902635",
+      "bytes": 1433,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "c934c4f192f4d027589bb37d0bd0d24a882799a9173defd29169e0267f902635"
+    },
+    {
+      "path": "studio-mcp/src/StudioBridge/packages.KK.lock.json",
+      "sha256": "f06206d57dc3e8cae932e11b676963711f42366b9fe58f9b5e723fac7d021b8c",
+      "bytes": 1187,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "f06206d57dc3e8cae932e11b676963711f42366b9fe58f9b5e723fac7d021b8c"
+    },
+    {
+      "path": "studio-mcp/src/StudioBridge/packages.KKS.lock.json",
+      "sha256": "118958bdd51bd455510c13870ac43159572fe5f984111cfe10cf0074b6fbb725",
+      "bytes": 1187,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "118958bdd51bd455510c13870ac43159572fe5f984111cfe10cf0074b6fbb725"
+    },
+    {
+      "path": "studio-mcp/src/StudioMcp.Host/AnimationTools.cs",
+      "sha256": "5a864ee99b4fb53dec9dc167a2cd1d57be2422d699cb33a89865c3acacd70925",
+      "bytes": 13264,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "5a864ee99b4fb53dec9dc167a2cd1d57be2422d699cb33a89865c3acacd70925"
+    },
+    {
+      "path": "studio-mcp/src/StudioMcp.Host/BridgeClient.cs",
+      "sha256": "c5c5afa8bd9f64d54142621ba373605eebeac65a90a149eeea36b9333aa75869",
+      "bytes": 3806,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "c5c5afa8bd9f64d54142621ba373605eebeac65a90a149eeea36b9333aa75869"
+    },
+    {
+      "path": "studio-mcp/src/StudioMcp.Host/Program.cs",
+      "sha256": "858e41435d2e4229cf9f298efc0c2206cc7859a45125fa056857dce9c531c961",
+      "bytes": 1314,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "858e41435d2e4229cf9f298efc0c2206cc7859a45125fa056857dce9c531c961"
+    },
+    {
+      "path": "studio-mcp/src/StudioMcp.Host/StudioMcp.Host.csproj",
+      "sha256": "166bef7a04d5a0c51ad5e1f7a57c8cf81f45ca425baa65c0d179580ccd06c538",
+      "bytes": 455,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "166bef7a04d5a0c51ad5e1f7a57c8cf81f45ca425baa65c0d179580ccd06c538"
+    },
+    {
+      "path": "studio-mcp/src/StudioMcp.Host/StudioTools.cs",
+      "sha256": "8a05a03b1a37e1d44b04f0cdc6bd0cc99e77ba887d451e953402a3a35781790e",
+      "bytes": 19642,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "8a05a03b1a37e1d44b04f0cdc6bd0cc99e77ba887d451e953402a3a35781790e"
+    },
+    {
+      "path": "studio-mcp/src/StudioMcp.Host/VideoExportTools.cs",
+      "sha256": "d299b3b35dd2ee24f27f83e675a9f484e596a00a39131018bbbeeb53f1611556",
+      "bytes": 3344,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "d299b3b35dd2ee24f27f83e675a9f484e596a00a39131018bbbeeb53f1611556"
+    },
+    {
+      "path": "studio-mcp/src/StudioMcp.Host/packages.lock.json",
+      "sha256": "02957a05aef0ec9c5b62738e8f5b9769589d306553ebbfb64ecec6e9d996c1c8",
+      "bytes": 16916,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "02957a05aef0ec9c5b62738e8f5b9769589d306553ebbfb64ecec6e9d996c1c8"
+    },
+    {
+      "path": "studio-mcp/tests/ExtensionContracts/DofProvider/DofProvider.csproj",
+      "sha256": "630eb7c7f4d16323eae922e1e93706c6eafce0ee7a93ae0dce28563d49642d9f",
+      "bytes": 168,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "630eb7c7f4d16323eae922e1e93706c6eafce0ee7a93ae0dce28563d49642d9f"
+    },
+    {
+      "path": "studio-mcp/tests/ExtensionContracts/DofProvider/Provider.cs",
+      "sha256": "e1527979266a6aa99f942c7cdf037ae1248f1598933e2b8c7adc80a6a1a16965",
+      "bytes": 1307,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "e1527979266a6aa99f942c7cdf037ae1248f1598933e2b8c7adc80a6a1a16965"
+    },
+    {
+      "path": "studio-mcp/tests/ExtensionContracts/README.md",
+      "sha256": "c1084965636d68f4dd1d6c91daee94c211f15bdadd087c65657f1c4081defd43",
+      "bytes": 1783,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "c1084965636d68f4dd1d6c91daee94c211f15bdadd087c65657f1c4081defd43"
+    },
+    {
+      "path": "studio-mcp/tests/ExtensionContracts/Runner/Fakes.cs",
+      "sha256": "b2e7552e470ce3e272391a9e4f1f9566871dd7f6bd28bc8c0c4e87761c903414",
+      "bytes": 2863,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "b2e7552e470ce3e272391a9e4f1f9566871dd7f6bd28bc8c0c4e87761c903414"
+    },
+    {
+      "path": "studio-mcp/tests/ExtensionContracts/Runner/Program.cs",
+      "sha256": "207622f864317b512020815320af27e98ae76d722056648fa099e051916b0d45",
+      "bytes": 19558,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "207622f864317b512020815320af27e98ae76d722056648fa099e051916b0d45"
+    },
+    {
+      "path": "studio-mcp/tests/ExtensionContracts/Runner/Runner.csproj",
+      "sha256": "bcfc869efce14fc218d6791059d8148b2d3e51f4c646e26093c37b2669ae039f",
+      "bytes": 825,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "bcfc869efce14fc218d6791059d8148b2d3e51f4c646e26093c37b2669ae039f"
+    },
+    {
+      "path": "studio-mcp/tests/ExtensionContracts/SceneProvider/Provider.cs",
+      "sha256": "b4c9c1f48f0acd37aa7070dbe6b2c2b79eb74018158f7eb95a3406ca95483ee2",
+      "bytes": 760,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "b4c9c1f48f0acd37aa7070dbe6b2c2b79eb74018158f7eb95a3406ca95483ee2"
+    },
+    {
+      "path": "studio-mcp/tests/ExtensionContracts/SceneProvider/SceneProvider.csproj",
+      "sha256": "3184074f33c01b23836edf041c04fdd94d44b7742488eb22dccad5c2cf9dfe7e",
+      "bytes": 242,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "3184074f33c01b23836edf041c04fdd94d44b7742488eb22dccad5c2cf9dfe7e"
+    },
+    {
+      "path": "studio-mcp/tests/ExtensionContracts/Unity/Unity.cs",
+      "sha256": "da0cfa8509901ac1b07f75a2adfb49f62cc5b270c818f2956140514b924637b9",
+      "bytes": 2328,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "da0cfa8509901ac1b07f75a2adfb49f62cc5b270c818f2956140514b924637b9"
+    },
+    {
+      "path": "studio-mcp/tests/ExtensionContracts/Unity/Unity.csproj",
+      "sha256": "b660fa213284346ec6dde82f0483166588bdb0cdecd9b1f15a116c47a9a30375",
+      "bytes": 172,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "b660fa213284346ec6dde82f0483166588bdb0cdecd9b1f15a116c47a9a30375"
+    },
+    {
+      "path": "studio-mcp/tests/object_visibility_contract.cs",
+      "sha256": "4aa7edeb076cd79e16c9fed648fe6d594fe16c61d1fd9abdfa3f80dbc51d2198",
+      "bytes": 18754,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "4aa7edeb076cd79e16c9fed648fe6d594fe16c61d1fd9abdfa3f80dbc51d2198"
+    },
+    {
+      "path": "studio-mcp/tests/object_visibility_contract.csproj",
+      "sha256": "e15dc61f90ae2a9602c6f7f13f93e15f770fd231b44c58dd3281164e261e06bb",
+      "bytes": 968,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "e15dc61f90ae2a9602c6f7f13f93e15f770fd231b44c58dd3281164e261e06bb"
+    },
+    {
+      "path": "studio-mcp/tests/object_visibility_contract_fakes.cs",
+      "sha256": "5338a811c2bf141f2acd5bd51bc9c184ea3da621a1d02a80c2433bc54cf98fa4",
+      "bytes": 11062,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "5338a811c2bf141f2acd5bd51bc9c184ea3da621a1d02a80c2433bc54cf98fa4"
+    },
+    {
+      "path": "studio-mcp/tests/object_visibility_contract_run.py",
+      "sha256": "33cbeaaf74ff54ea5588a92bb5fc394a606489fea4442693e41b0fac4d1da6b4",
+      "bytes": 1261,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "33cbeaaf74ff54ea5588a92bb5fc394a606489fea4442693e41b0fac4d1da6b4"
+    },
+    {
+      "path": "studio-mcp/tools/audit_packages.py",
+      "sha256": "944d03d4e9a6953d89e2b8c91a07b2f2a44d743416e2dc50998e67d4fce5869f",
+      "bytes": 6425,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "944d03d4e9a6953d89e2b8c91a07b2f2a44d743416e2dc50998e67d4fce5869f"
+    },
+    {
+      "path": "studio-mcp/tools/deploy.ps1",
+      "sha256": "32c7362b0563293204a84da2b79b1fd816633233feeb0e509fc23d8dde174ba4",
+      "bytes": 2693,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "32c7362b0563293204a84da2b79b1fd816633233feeb0e509fc23d8dde174ba4"
+    },
+    {
+      "path": "studio-mcp/tools/mcp_client.py",
+      "sha256": "71bac239ed6fe5c40e68cd529d38e589457a738f703bcaba1a6734ae51ce758b",
+      "bytes": 4372,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "71bac239ed6fe5c40e68cd529d38e589457a738f703bcaba1a6734ae51ce758b"
+    },
+    {
+      "path": "studio-mcp/tools/package.ps1",
+      "sha256": "b8c349d2bb4b75a22397b64106f3fa41c3b98216ec719aad05b2385be957ce29",
+      "bytes": 9476,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "b8c349d2bb4b75a22397b64106f3fa41c3b98216ec719aad05b2385be957ce29"
+    },
+    {
+      "path": "studio-mcp/tools/verify_animation.py",
+      "sha256": "eb911813bb2eb5332ce35aa40288dc6b2a3953b4077415686f0f64abf5050e89",
+      "bytes": 16855,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "eb911813bb2eb5332ce35aa40288dc6b2a3953b4077415686f0f64abf5050e89"
+    },
+    {
+      "path": "studio-mcp/tools/verify_extended.py",
+      "sha256": "d14104b2cff052ad9caa32ff83bb897124782a40ceb445fe10863524ab41346c",
+      "bytes": 10753,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "d14104b2cff052ad9caa32ff83bb897124782a40ceb445fe10863524ab41346c"
+    },
+    {
+      "path": "studio-mcp/tools/verify_hierarchy.py",
+      "sha256": "6d9bdf3e8833377ad8047834d1e2113686ea2e46b3e1693cfce8b1bd6d694b13",
+      "bytes": 11180,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "6d9bdf3e8833377ad8047834d1e2113686ea2e46b3e1693cfce8b1bd6d694b13"
+    },
+    {
+      "path": "studio-mcp/tools/verify_mvp.py",
+      "sha256": "01f6c66593e6423c702fc6e816c2edae2fe4ca77ac060380a83f3eb203f789ef",
+      "bytes": 5109,
+      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
+      "canonical_sha256": "01f6c66593e6423c702fc6e816c2edae2fe4ca77ac060380a83f3eb203f789ef"
+    },
+    {
+      "path": "studio-mcp/LOCAL-INTEGRATION.md",
+      "sha256": "dc8e49b7351093df31015ada8e6976287ecc8bad08418ac4d490d89ac4fbca57",
+      "bytes": 1057,
+      "origin": "retention documentation",
+      "canonical_sha256": "dc8e49b7351093df31015ada8e6976287ecc8bad08418ac4d490d89ac4fbca57"
+    },
+    {
+      "path": "ui-control/adapter.py",
+      "sha256": "e873cdd467a35e9b8c236cdeb458271e82a6a752ae32a4112e70ab34f41fdd69",
+      "bytes": 18737,
+      "origin": "local UI control 1.0.1",
+      "canonical_sha256": "e873cdd467a35e9b8c236cdeb458271e82a6a752ae32a4112e70ab34f41fdd69"
+    },
+    {
+      "path": "ui-control/server.py",
+      "sha256": "4935145512af9ed34a4a7e46f581ba18a3ff0e86d169e6623a7a99190a071214",
+      "bytes": 3385,
+      "origin": "local UI control 1.0.1",
+      "canonical_sha256": "4935145512af9ed34a4a7e46f581ba18a3ff0e86d169e6623a7a99190a071214"
+    },
+    {
+      "path": "ui-control/client.py",
+      "sha256": "aa99fa1469c075a15dcf82d0c89ebc3ccbd40ceebfa950fa041898613b8682f3",
+      "bytes": 1688,
+      "origin": "local UI control 1.0.1",
+      "canonical_sha256": "aa99fa1469c075a15dcf82d0c89ebc3ccbd40ceebfa950fa041898613b8682f3"
+    },
+    {
+      "path": "ui-control/cdp_stdin.mjs",
+      "sha256": "a8b7fd5305c72de77e3e216b77aa7536b985aaaf5c1d61ebe2517f0830c3c045",
+      "bytes": 441,
+      "origin": "local UI control 1.0.1",
+      "canonical_sha256": "a8b7fd5305c72de77e3e216b77aa7536b985aaaf5c1d61ebe2517f0830c3c045"
+    },
+    {
+      "path": "ui-control/close_cdp.mjs",
+      "sha256": "bbf4ef25c5483e48ac259cf48b8458e1bbbb6c2140254e17381face1b5fb8910",
+      "bytes": 2427,
+      "origin": "local UI control 1.0.1",
+      "canonical_sha256": "bbf4ef25c5483e48ac259cf48b8458e1bbbb6c2140254e17381face1b5fb8910"
+    },
+    {
+      "path": "ui-control/close_guard.js",
+      "sha256": "7843a207754152614ef40183007752e24d4f79f60a93b6ce1b5294659cbf11a7",
+      "bytes": 1080,
+      "origin": "local UI control 1.0.1",
+      "canonical_sha256": "7843a207754152614ef40183007752e24d4f79f60a93b6ce1b5294659cbf11a7"
+    },
+    {
+      "path": "ui-control/test_adapter.py",
+      "sha256": "353bbe15d4f2a99b89734a0781ad2558a7f38416e87620c72e50251af017dc00",
+      "bytes": 4006,
+      "origin": "local UI control 1.0.1",
+      "canonical_sha256": "353bbe15d4f2a99b89734a0781ad2558a7f38416e87620c72e50251af017dc00"
+    },
+    {
+      "path": "ui-control/test_close_guard.mjs",
+      "sha256": "8272be859193eeb5805e91594dee0933eb6c8d0786270ca4afbeb5a223f2fbd4",
+      "bytes": 1224,
+      "origin": "local UI control 1.0.1",
+      "canonical_sha256": "8272be859193eeb5805e91594dee0933eb6c8d0786270ca4afbeb5a223f2fbd4"
+    },
+    {
+      "path": "ui-control/requirements.txt",
+      "sha256": "4fe75062c5d424bbc86a8cd58c63ab19aeffe4f0a0e100022252c8032e12ee5b",
+      "bytes": 12,
+      "origin": "local UI control 1.0.1",
+      "canonical_sha256": "4fe75062c5d424bbc86a8cd58c63ab19aeffe4f0a0e100022252c8032e12ee5b"
+    },
+    {
+      "path": "ui-control/README.md",
+      "sha256": "5a7b6954ae425dd12ceb921f37eaa7cd0a5ec3dc96f64b368d4c8d2566961921",
+      "bytes": 3733,
+      "origin": "local UI control 1.0.1",
+      "canonical_sha256": "5a7b6954ae425dd12ceb921f37eaa7cd0a5ec3dc96f64b368d4c8d2566961921"
+    },
+    {
+      "path": "ui-control/.gitignore",
+      "sha256": "ac53f817dd148a2d44b291628041e9dca933979283e8634dd332ca70c2e58aa4",
+      "bytes": 38,
+      "origin": "local UI control 1.0.1",
+      "canonical_sha256": "ac53f817dd148a2d44b291628041e9dca933979283e8634dd332ca70c2e58aa4"
+    },
+    {
+      "path": "ui-template/04_templates/zzz_ui_studio_v5.html",
+      "sha256": "9ade61374983a1039d986560d15f9d9069ae40704b3f7aa0e4f1936c070a03f2",
+      "bytes": 26857,
+      "origin": "Gemini UI kit v5 with reviewed local fixes",
+      "canonical_sha256": "9ade61374983a1039d986560d15f9d9069ae40704b3f7aa0e4f1936c070a03f2"
+    },
+    {
+      "path": "ui-template/04_templates/zzz_ui_studio_v5.css",
+      "sha256": "77b264cd347121f0dd35e63b41c3091a799c51c83422c60b03bcee8e13166d30",
+      "bytes": 12164,
+      "origin": "Gemini UI kit v5 with reviewed local fixes",
+      "canonical_sha256": "77b264cd347121f0dd35e63b41c3091a799c51c83422c60b03bcee8e13166d30"
+    },
+    {
+      "path": "ui-template/04_templates/zzz_ui_studio_v5.js",
+      "sha256": "f4ad2cdbcf99ddc3f3e5e14a335e7470d62f7ad555876191f7c0b6e08ef4cb18",
+      "bytes": 79549,
+      "origin": "Gemini UI kit v5 with reviewed local fixes",
+      "canonical_sha256": "f4ad2cdbcf99ddc3f3e5e14a335e7470d62f7ad555876191f7c0b6e08ef4cb18"
+    },
+    {
+      "path": "ui-template/04_templates/zzz_ui_asset_manifest.js",
+      "sha256": "e457ea69f7c491c219575b4461e74c369ec6c511cb46a582aba190de7987272b",
+      "bytes": 5809,
+      "origin": "Gemini UI kit v5 with reviewed local fixes",
+      "canonical_sha256": "e457ea69f7c491c219575b4461e74c369ec6c511cb46a582aba190de7987272b"
+    },
+    {
+      "path": "ui-template/04_templates/zzz_ui_ai_protocol.js",
+      "sha256": "8a52003ded68b136ed5011b0de9f6e542602e5db7a07c5d312157859c12087d5",
+      "bytes": 66141,
+      "origin": "Gemini UI kit v5 with reviewed local fixes",
+      "canonical_sha256": "8a52003ded68b136ed5011b0de9f6e542602e5db7a07c5d312157859c12087d5"
+    },
+    {
+      "path": "ui-template/04_templates/test_v5_protocol.mjs",
+      "sha256": "6947fcdb9e17794155336e1b6576509fc353cd76ddff84d2916b6d2c8e2f8e96",
+      "bytes": 8626,
+      "origin": "Gemini UI kit v5 with reviewed local fixes",
+      "canonical_sha256": "6947fcdb9e17794155336e1b6576509fc353cd76ddff84d2916b6d2c8e2f8e96"
+    },
+    {
+      "path": "ui-template/04_templates/pipeline.py",
+      "sha256": "80e7c0b010c59a5de0b2263511f10411ecce7b5062c34ad514fa692e580f216c",
+      "bytes": 11067,
+      "origin": "Gemini UI kit v5 with reviewed local fixes",
+      "canonical_sha256": "80e7c0b010c59a5de0b2263511f10411ecce7b5062c34ad514fa692e580f216c"
+    },
+    {
+      "path": "ui-template/04_templates/render_overlay_frames.py",
+      "sha256": "57f63ed9663f8ad74fc10634594a0d8093341a93cfad3fa8468761b9b9aa954c",
+      "bytes": 18064,
+      "origin": "Gemini UI kit v5 with reviewed local fixes",
+      "canonical_sha256": "57f63ed9663f8ad74fc10634594a0d8093341a93cfad3fa8468761b9b9aa954c"
+    },
+    {
+      "path": "ui-template/04_templates/script_to_config.py",
+      "sha256": "0c83ca25be997addf20ba3c03350983263c8bf383f3bfa9f5618ad542dc6b739",
+      "bytes": 13404,
+      "origin": "Gemini UI kit v5 with reviewed local fixes",
+      "canonical_sha256": "0c83ca25be997addf20ba3c03350983263c8bf383f3bfa9f5618ad542dc6b739"
+    },
+    {
+      "path": "ui-template/04_templates/replace_component.py",
+      "sha256": "e7fa083fbd6fd3516b98e9de7adb7a734fb4f674354f6dc3582356b39e95b992",
+      "bytes": 7631,
+      "origin": "Gemini UI kit v5 with reviewed local fixes",
+      "canonical_sha256": "e7fa083fbd6fd3516b98e9de7adb7a734fb4f674354f6dc3582356b39e95b992"
+    },
+    {
+      "path": "ui-template/04_templates/test_local_tools.py",
+      "sha256": "2c4483669c89adcb42c529984b1bd05736d13874d4c4995e2147e7358bee98b9",
+      "bytes": 29557,
+      "origin": "Gemini UI kit v5 with reviewed local fixes",
+      "canonical_sha256": "2c4483669c89adcb42c529984b1bd05736d13874d4c4995e2147e7358bee98b9"
+    },
+    {
+      "path": "ui-template/04_templates/start_studio_server.py",
+      "sha256": "843bb8a3cd6e10889d563b9770652781024a48e4d95dba750bbfc6a290c6c035",
+      "bytes": 4144,
+      "origin": "Gemini UI kit v5 with reviewed local fixes",
+      "canonical_sha256": "843bb8a3cd6e10889d563b9770652781024a48e4d95dba750bbfc6a290c6c035"
+    },
+    {
+      "path": "ui-template/04_templates/export_composite.ps1",
+      "sha256": "3497df8b2f6c536ce095e175ea2addd42447e76e8bc6081b1c23629a9528990c",
+      "bytes": 2786,
+      "origin": "Gemini UI kit v5 with reviewed local fixes",
+      "canonical_sha256": "21d8598e8851c1a6f786a4e41eda9c90caad81de0a6042d44d780a3d52bc3804"
+    },
+    {
+      "path": "ui-template/04_templates/build_offline_editor.py",
+      "sha256": "52720cd1aed2fd5de458cc1a2fe630e263d7fc48490cbbbb02146fe86d933aaf",
+      "bytes": 2856,
+      "origin": "Gemini UI kit v5 with reviewed local fixes",
+      "canonical_sha256": "52720cd1aed2fd5de458cc1a2fe630e263d7fc48490cbbbb02146fe86d933aaf"
+    },
+    {
+      "path": "ui-template/04_templates/verify_v5_patch.py",
+      "sha256": "f194c6132aaf0435b58c22b43ef2faae2b73201d570258a9cbd251b2bfcc5d30",
+      "bytes": 8107,
+      "origin": "Gemini UI kit v5 with reviewed local fixes",
+      "canonical_sha256": "f194c6132aaf0435b58c22b43ef2faae2b73201d570258a9cbd251b2bfcc5d30"
+    },
+    {
+      "path": "ui-template/04_templates/import_local_assets.py",
+      "sha256": "30de90a1c51ff0ce630d55a4b124f71bd2fb5e9ddea47a970621599a21282f14",
+      "bytes": 24973,
+      "origin": "Gemini UI kit v5 with reviewed local fixes",
+      "canonical_sha256": "a129d1e7dfdb3b03e213238fab77a61fcebdd62a24d0f5dbd5984afb7a20b81d"
+    },
+    {
+      "path": "ui-template/README.md",
+      "sha256": "0ba5525585835c118ae7ff43e956be925eceee51719e5bffe0e8d7ac101324dd",
+      "bytes": 487,
+      "origin": "retention documentation",
+      "canonical_sha256": "0ba5525585835c118ae7ff43e956be925eceee51719e5bffe0e8d7ac101324dd"
+    },
+    {
+      "path": "texture-color-recovery/tools/color_recovery.py",
+      "sha256": "6af91699aec48b664b6a4bc8795fc7da3abd799d3bcd0c0ca7f65a316ebdf17d",
+      "bytes": 9259,
+      "origin": "local image-processing tools",
+      "canonical_sha256": "6af91699aec48b664b6a4bc8795fc7da3abd799d3bcd0c0ca7f65a316ebdf17d"
+    },
+    {
+      "path": "texture-color-recovery/tools/combine_color_alpha.py",
+      "sha256": "1a336676ac642f77a81823a638f783359607d36ade387137ce86ecfa9cbd331c",
+      "bytes": 2801,
+      "origin": "local image-processing tools",
+      "canonical_sha256": "1a336676ac642f77a81823a638f783359607d36ade387137ce86ecfa9cbd331c"
+    },
+    {
+      "path": "texture-color-recovery/tools/restore_batch.py",
+      "sha256": "de23eb7b2c3e194fd7a1b3b1bac9ebf90bfdd0bde8cfad1feda8eb81413f6743",
+      "bytes": 1888,
+      "origin": "local image-processing tools",
+      "canonical_sha256": "de23eb7b2c3e194fd7a1b3b1bac9ebf90bfdd0bde8cfad1feda8eb81413f6743"
+    },
+    {
+      "path": "texture-color-recovery/Restore-Textures.cmd",
+      "sha256": "7a3e7702be237ad7330f4842a4d745c510ac5895f62ea3a501aac69307397427",
+      "bytes": 88,
+      "origin": "local launcher",
+      "canonical_sha256": "7a3e7702be237ad7330f4842a4d745c510ac5895f62ea3a501aac69307397427"
+    },
+    {
+      "path": "texture-color-recovery/README.md",
+      "sha256": "fdcfe25705f7abb2c8221ac32213a7b9724f30af404b74f424a5b746d00a0fc2",
+      "bytes": 640,
+      "origin": "retention documentation",
+      "canonical_sha256": "fdcfe25705f7abb2c8221ac32213a7b9724f30af404b74f424a5b746d00a0fc2"
+    },
+    {
+      "path": "README.md",
+      "sha256": "81608daf10d397346662012ca25e53ee4808e9bbdf25751659b4135403fffa9e",
+      "bytes": 1681,
+      "origin": "retention documentation",
+      "canonical_sha256": "81608daf10d397346662012ca25e53ee4808e9bbdf25751659b4135403fffa9e"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "d9e53fb4d13fbe540efdb1b144d12b37a8ee10eb25913ce74f6bbd2495b51f1d",
+      "bytes": 111,
+      "origin": "retention boundary",
+      "canonical_sha256": "d9e53fb4d13fbe540efdb1b144d12b37a8ee10eb25913ce74f6bbd2495b51f1d"
+    }
+  ],
+  "verification": "sha256 preserves captured bytes; canonical_sha256 normalizes CRLF to LF for Git checkout portability."
+}

@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>绝区零 UI 模板编辑器 v5</title>
+<link rel="stylesheet" href="./zzz_ui_studio_v5.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-left">
+    <h1 class="brand-title">绝区零 UI 模板编辑器 v5</h1>
+    <span id="revisionBadge" class="pill">版本 #1</span>
+    <span id="unsavedPill" class="pill unsaved">未保存修改</span>
+    <span id="draftPill" class="pill draft">AI 草案预览中</span>
+  </div>
+  <div class="topbar-right">
+    <button type="button" class="btn sm" id="undoBtn" disabled title="撤销 (Ctrl+Z)">↶ 撤销 (0)</button>
+    <button type="button" class="btn sm" id="redoBtn" disabled title="重做 (Ctrl+Y)">↷ 重做 (0)</button>
+    <button type="button" class="btn sm" id="topImportBtn">导入 JSON</button>
+    <button type="button" class="btn sm primary" id="topSaveBtn">另存 JSON</button>
+    <input type="file" id="jsonFileInput" accept=".json,application/json" style="display:none;" />
+  </div>
+</header>
+
+<div class="workspace">
+  <nav class="nav-rail" aria-label="编辑分区">
+    <button type="button" class="nav-btn active" data-section="project">
+      <span class="nav-icon">◫</span><span>项目</span>
+    </button>
+    <button type="button" class="nav-btn" data-section="dialogue">
+      <span class="nav-icon">💬</span><span>对白</span>
+      <span id="dialogueNavBadge" class="nav-badge">0</span>
+    </button>
+    <button type="button" class="nav-btn" data-section="uiTime">
+      <span class="nav-icon">◷</span><span>界面与时间</span>
+    </button>
+    <button type="button" class="nav-btn" data-section="media">
+      <span class="nav-icon">♫</span><span>素材音频</span>
+    </button>
+    <button type="button" class="nav-btn" data-section="ai">
+      <span class="nav-icon">✦</span><span>AI助手</span>
+    </button>
+    <button type="button" class="nav-btn" data-section="export">
+      <span class="nav-icon">⇩</span><span>导出</span>
+    </button>
+  </nav>
+
+  <aside class="inspector">
+    <!-- 1. 项目 -->
+    <section id="sec-project" class="section-pane active">
+      <h2 class="pane-title">项目与场景预设</h2>
+
+      <div class="card">
+        <div class="card-title">快捷场景预设（应用后可撤销）</div>
+        <div class="preset-grid" id="presetGrid">
+          <button type="button" class="preset-card" data-preset="2panel">
+            <strong>1. 双分屏剧情</strong>
+            <span>胶片边 + 单斜线 + 对白框</span>
+          </button>
+          <button type="button" class="preset-card" data-preset="3panel_0900">
+            <strong>2. 三分屏＋选项＋09:00</strong>
+            <span>双斜线 + 09:00 + 分支选项</span>
+          </button>
+          <button type="button" class="preset-card" data-preset="freeroam">
+            <strong>3. 原生探索界面</strong>
+            <span>PC 探索 HUD + 任务 + F 交互</span>
+          </button>
+          <button type="button" class="preset-card" data-preset="ambient">
+            <strong>4. 探索＋气泡＋完成</strong>
+            <span>同行气泡 + 委托完成横幅</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">画布规格与时长</div>
+        <div class="btn-row">
+          <button type="button" class="btn sm" id="res720Btn">720p (1280×720)</button>
+          <button type="button" class="btn sm" id="res1080Btn">1080p (1920×1080)</button>
+        </div>
+        <div class="grid-2">
+          <div>
+            <label class="field-label" for="metaWidth">画布宽度</label>
+            <input type="number" id="metaWidth" min="320" max="7680" step="2" />
+          </div>
+          <div>
+            <label class="field-label" for="metaHeight">画布高度</label>
+            <input type="number" id="metaHeight" min="180" max="4320" step="2" />
+          </div>
+        </div>
+        <div class="grid-2">
+          <div>
+            <label class="field-label" for="metaDurationSec">总时长（秒，如 6 / 8 / 13）</label>
+            <input type="number" id="metaDurationSec" min="0.1" max="3600" step="0.1" />
+          </div>
+          <div>
+            <label class="field-label" for="metaFps">帧率（FPS）</label>
+            <input type="number" id="metaFps" min="1" max="240" step="1" />
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">项目文件</div>
+        <div class="btn-row">
+          <button type="button" class="btn" id="projImportBtn">导入配置 JSON</button>
+          <button type="button" class="btn primary" id="projSaveBtn">另存配置 JSON</button>
+        </div>
+        <div class="notice">编辑全程在本地浏览器内存运行，无需登录；有未保存修改时关闭页面会弹窗提醒。</div>
+      </div>
+
+      <details class="card">
+        <summary>三步上手与素材归属边界</summary>
+        <div class="details-body">
+          <ol class="step-list">
+            <li>选择上方场景预设，或切到「对白」逐句编辑台词与起止时刻。</li>
+            <li>批量改稿时切到「AI助手」，一键复制提示词到 Gemini 网页版生成，粘回预览确认再应用。</li>
+            <li>切到「导出」输出透明 PNG，或导出 JSON 交给本机 Python/FFmpeg 生成 ProRes 4444。</li>
+          </ol>
+          <div class="notice">
+            素材边界：当前 38 组件中 4 项为源图派生（蓝/红任务圆标、继续双箭头常态/高亮），其余 34 项为校准重绘/组合；3 个字体已核验，原生 UI 短音效尚未取得，不冒充 100% 官方。
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 2. 对白 -->
+    <section id="sec-dialogue" class="section-pane">
+      <h2 class="pane-title">对白与分支选项</h2>
+      <div id="dialogueDiagBox" class="diag-summary">台词时间轴正常。</div>
+
+      <div class="card">
+        <div class="card-title">
+          <span>台词条目（点击条目即跳至对应时刻）</span>
+          <button type="button" class="btn sm primary" id="addLineBtn">＋ 新增台词</button>
+        </div>
+        <div id="dialogueList" class="dialogue-list"></div>
+      </div>
+
+      <details class="card">
+        <summary>批量工具：搜索替换 / 统一角色名 / 打字速度</summary>
+        <div class="details-body">
+          <div class="grid-2">
+            <div>
+              <label class="field-label" for="searchText">查找台词内容</label>
+              <input type="text" id="searchText" placeholder="输入要查找的文字" />
+            </div>
+            <div>
+              <label class="field-label" for="replaceText">替换为</label>
+              <input type="text" id="replaceText" placeholder="留空表示删除匹配词" />
+            </div>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn sm" id="runReplaceBtn">全部替换</button>
+            <span id="replaceFeedback" style="font-size:12px;color:var(--muted);"></span>
+          </div>
+
+          <div class="grid-2">
+            <div>
+              <label class="field-label" for="renameFrom">原角色名</label>
+              <input type="text" id="renameFrom" list="speakerDatalist" placeholder="如：铃" />
+              <datalist id="speakerDatalist"></datalist>
+            </div>
+            <div>
+              <label class="field-label" for="renameTo">统一改为</label>
+              <input type="text" id="renameTo" placeholder="如：玲" />
+            </div>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn sm" id="runRenameBtn">批量统一角色名</button>
+            <span id="renameFeedback" style="font-size:12px;color:var(--muted);"></span>
+          </div>
+
+          <div class="grid-2">
+            <div>
+              <label class="field-label" for="animCharsPerSec">打字机速度（字/秒）</label>
+              <input type="number" id="animCharsPerSec" min="1" max="200" step="1" />
+            </div>
+            <div>
+              <label class="field-label" for="animBoxEnterSec">对白框入场（秒，须 &gt; 0）</label>
+              <input type="number" id="animBoxEnterSec" min="0.01" max="10" step="0.02" />
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="card">
+        <summary>分支对话选项设置</summary>
+        <div class="details-body">
+          <div class="grid-3">
+            <div><label class="field-label" for="choiceStartSec">出现(秒)</label><input type="number" id="choiceStartSec" min="0" step="0.1" /></div>
+            <div><label class="field-label" for="choiceEndSec">结束(秒)</label><input type="number" id="choiceEndSec" min="0" step="0.1" /></div>
+            <div><label class="field-label" for="choiceSwitchSec">切换高亮(秒)</label><input type="number" id="choiceSwitchSec" min="0" step="0.1" /></div>
+          </div>
+          <div class="grid-2">
+            <div><label class="field-label" for="choiceInitIdx">初始高亮项索引(0起)</label><input type="number" id="choiceInitIdx" min="0" step="1" /></div>
+            <div><label class="field-label" for="choiceSwitchedIdx">切换后高亮索引(0起)</label><input type="number" id="choiceSwitchedIdx" min="0" step="1" /></div>
+          </div>
+          <div id="choiceItemsList" style="display:flex;flex-direction:column;gap:6px;"></div>
+          <div class="btn-row">
+            <button type="button" class="btn sm" id="addChoiceBtn">＋ 新增选项</button>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 3. 界面与时间 -->
+    <section id="sec-uiTime" class="section-pane">
+      <h2 class="pane-title">界面开关与时间任务</h2>
+
+      <div class="card">
+        <div class="card-title">分屏与模块开关</div>
+        <div class="grid-2">
+          <div>
+            <label class="field-label" for="splitMode">斜切分屏线</label>
+            <select id="splitMode">
+              <option value="2panel">双分屏（单斜线）</option>
+              <option value="3panel">三分屏（双斜线）</option>
+              <option value="none">无分屏线</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="pillStyle">右上角剧情胶囊</label>
+            <select id="pillStyle">
+              <option value="auto_only">仅“自动”</option>
+              <option value="menu_only">仅“菜单”</option>
+              <option value="auto_and_menu">“自动”＋“菜单”</option>
+              <option value="full_bar">自动 / 回顾 / 跳过 / 隐藏</option>
+              <option value="none">隐藏剧情胶囊</option>
+            </select>
+          </div>
+        </div>
+        <div class="check-grid">
+          <label class="check-item"><input type="checkbox" id="t_film" /> 上下35mm胶片</label>
+          <label class="check-item"><input type="checkbox" id="t_dialogue" /> 居中对白框</label>
+          <label class="check-item"><input type="checkbox" id="t_autoOn" /> 自动中(青蓝高亮)</label>
+          <label class="check-item"><input type="checkbox" id="t_topLeft" /> 左上角ME与时间</label>
+          <label class="check-item"><input type="checkbox" id="t_fkeys" /> 右上角F1~F4/Tab</label>
+          <label class="check-item"><input type="checkbox" id="t_brCircles" /> 右下角R/M/E/I/P/Q</label>
+          <label class="check-item"><input type="checkbox" id="t_quest" /> 悬浮任务追踪</label>
+          <label class="check-item"><input type="checkbox" id="t_waypoint" /> 路径点距离标</label>
+          <label class="check-item"><input type="checkbox" id="t_complete" /> 委托完成横幅</label>
+          <label class="check-item"><input type="checkbox" id="t_ambient" /> 右上角同行气泡</label>
+          <label class="check-item"><input type="checkbox" id="t_choices" /> 分支对话选项</label>
+          <label class="check-item"><input type="checkbox" id="t_interact" /> F 交谈/交互提示</label>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">时间与地点</div>
+        <div>
+          <label class="field-label" for="timeMode">时间显示模式</label>
+          <select id="timeMode">
+            <option value="extended_clock">扩展钟点模式（上午 09:00）</option>
+            <option value="vanilla_period">仅游戏四时段（上午/下午/夜晚/凌晨）</option>
+          </select>
+        </div>
+        <div class="grid-3">
+          <div><label class="field-label" for="dayCn">星期(中)</label><input type="text" id="dayCn" /></div>
+          <div><label class="field-label" for="dayEn">星期短标</label><input type="text" id="dayEn" /></div>
+          <div><label class="field-label" for="customClock">扩展钟点</label><input type="text" id="customClock" /></div>
+        </div>
+        <div class="grid-2">
+          <div>
+            <label class="field-label" for="period">时段图标</label>
+            <select id="period">
+              <option value="morning">上午</option>
+              <option value="afternoon">下午</option>
+              <option value="evening">夜晚</option>
+              <option value="midnight">凌晨</option>
+            </select>
+          </div>
+          <div><label class="field-label" for="periodLabel">时段文字</label><input type="text" id="periodLabel" /></div>
+        </div>
+        <div><label class="field-label" for="locationName">地点名称</label><input type="text" id="locationName" /></div>
+      </div>
+
+      <details class="card">
+        <summary>任务追踪、完成横幅与同行气泡文案</summary>
+        <div class="details-body">
+          <div class="grid-2">
+            <div>
+              <label class="field-label" for="questType">任务类型</label>
+              <select id="questType">
+                <option value="commission">委托（蓝色图标）</option>
+                <option value="main">主线（红色图标）</option>
+              </select>
+            </div>
+            <div><label class="field-label" for="waypointDist">路径点距离</label><input type="text" id="waypointDist" /></div>
+          </div>
+          <div><label class="field-label" for="questPrimary">任务主目标</label><input type="text" id="questPrimary" /></div>
+          <div><label class="field-label" for="questSecondary">任务补充说明</label><input type="text" id="questSecondary" /></div>
+          <div class="grid-2">
+            <div><label class="field-label" for="completeLabelEn">完成横幅副标题</label><input type="text" id="completeLabelEn" /></div>
+            <div><label class="field-label" for="completeTitleCn">完成横幅主标题</label><input type="text" id="completeTitleCn" /></div>
+          </div>
+          <div class="grid-3">
+            <div><label class="field-label" for="completeStartSec">横幅起(秒)</label><input type="number" id="completeStartSec" min="0" step="0.1" /></div>
+            <div><label class="field-label" for="completeEndSec">横幅止(秒)</label><input type="number" id="completeEndSec" min="0" step="0.1" /></div>
+            <div style="display:flex;align-items:end;padding-bottom:6px;">
+              <label class="check-item"><input type="checkbox" id="t_completeEnabled" /> 启用横幅</label>
+            </div>
+          </div>
+          <div><label class="field-label" for="ambientText">同行气泡文案</label><input type="text" id="ambientText" /></div>
+          <div class="grid-2">
+            <div><label class="field-label" for="ambientStartSec">气泡起(秒)</label><input type="number" id="ambientStartSec" min="0" step="0.1" /></div>
+            <div><label class="field-label" for="ambientEndSec">气泡止(秒)</label><input type="number" id="ambientEndSec" min="0" step="0.1" /></div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 4. 素材音频 -->
+    <section id="sec-media" class="section-pane">
+      <h2 class="pane-title">底片、字体与音频</h2>
+
+      <div class="card">
+        <div class="card-title">预览底片（本地文件绝不上传）</div>
+        <div class="btn-row">
+          <button type="button" class="btn accent" id="loadSampleClipBtn">载入 6 秒示例底片</button>
+          <button type="button" class="btn" id="pickVideoBtn">选择本地底片</button>
+          <button type="button" class="btn sm" id="clearVideoBtn">清除底片</button>
+          <input type="file" id="bgVideoInput" accept="video/*" style="display:none;" />
+        </div>
+        <label class="check-item"><input type="checkbox" id="t_bgMock" checked /> 无底片时显示深色预览背景（导出透明 PNG 自动排除）</label>
+        <div id="mediaStatusNote" class="notice">当前未加载视频底片。本地视频和头像仅在浏览器内存读取，绝不上传至服务器。</div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">游戏字体与同行头像</div>
+        <div>
+          <label class="field-label" for="bodyWeight">对白正文游戏字体粗细</label>
+          <select id="bodyWeight">
+            <option value="bold">印品鸿蒙体（粗体，默认）</option>
+            <option value="light">印品鸿蒙体 D40（较细）</option>
+          </select>
+        </div>
+        <div>
+          <label class="field-label" for="avatarPath">同行头像白名单路径（写入配置 JSON）</label>
+          <input type="text" id="avatarPath" placeholder="留空默认，或 ../01_raw_sources/avatars/文件名.png" />
+        </div>
+        <div class="btn-row">
+          <button type="button" class="btn sm" id="pickAvatarBtn">临时选择本地头像 PNG 预览</button>
+          <button type="button" class="btn sm" id="clearAvatarBtn">恢复默认头像</button>
+          <input type="file" id="avatarInput" accept="image/*" style="display:none;" />
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">背景音乐（支持 0 音量真静音）</div>
+        <div>
+          <label class="field-label" for="bgmFile">背景音乐路径（白名单路径或留空）</label>
+          <input type="text" id="bgmFile" />
+        </div>
+        <div class="grid-2">
+          <div><label class="field-label" for="bgmStart">音乐起始秒（允许 0）</label><input type="number" id="bgmStart" min="0" step="0.1" /></div>
+          <div><label class="field-label" for="bgmVol">音量（0 = 真静音，最大 1）</label><input type="number" id="bgmVol" min="0" max="1" step="0.05" /></div>
+        </div>
+        <div class="check-grid">
+          <label class="check-item"><input type="checkbox" id="t_bgmSync" /> 预览播放时同步音乐</label>
+          <label class="check-item"><input type="checkbox" id="t_typeSfx" /> 记录打字音效标记</label>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. AI助手 -->
+    <section id="sec-ai" class="section-pane">
+      <h2 class="pane-title">AI 助手（无需 API 密钥闭环）</h2>
+
+      <div class="card">
+        <div class="card-title">第 1 步：输入需求并设定授权范围上限</div>
+        <div>
+          <label class="field-label" for="aiIntentInput">你想让 AI 怎么改？</label>
+          <textarea id="aiIntentInput" placeholder="例如：改成星期五早上9点，玲和挽昼12秒，三句温馨对话"></textarea>
+        </div>
+        <div>
+          <label class="field-label">允许 AI 修改的范围（用户侧上限；AI 只能收窄，不能自授权扩大）</label>
+          <div class="check-grid">
+            <label class="check-item"><input type="checkbox" class="ai-scope-cb" value="dialogue" checked /> 对白与剧情文本</label>
+            <label class="check-item"><input type="checkbox" class="ai-scope-cb" value="time" checked /> 时间与地点</label>
+            <label class="check-item"><input type="checkbox" class="ai-scope-cb" value="layout" /> 界面布局与开关</label>
+            <label class="check-item"><input type="checkbox" class="ai-scope-cb" value="audio" /> 音频与素材路径</label>
+          </div>
+        </div>
+        <div class="btn-row">
+          <button type="button" class="btn primary" id="aiCopyPromptBtn">一键复制提示词（去 Gemini 网页版生成）</button>
+          <button type="button" class="btn sm" id="aiFillExampleBtn">填入示例需求</button>
+        </div>
+        <div id="aiPromptStatus" class="notice">提示词会自动带上当前配置、版本号 <code>baseRevision</code>、白名单素材 ID 和精简 Schema，全程离线无网络请求。</div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">第 2 步：粘贴 AI 返回 JSON → 查差异 → 预览 → 应用</div>
+        <textarea id="aiProposalInput" class="mono" spellcheck="false" placeholder='粘贴协议为 "zzz-ui-ai/1" 的 JSON（支持直接粘贴带 ```json 代码块的回复）'></textarea>
+        <div class="btn-row">
+          <button type="button" class="btn accent" id="aiValidateBtn">校验并查看差异</button>
+          <button type="button" class="btn" id="aiPreviewBtn" disabled>预览草案</button>
+          <button type="button" class="btn primary" id="aiApplyBtn" disabled>应用草案</button>
+          <button type="button" class="btn sm" id="aiCancelBtn" disabled>取消预览</button>
+        </div>
+        <div id="aiValidationStatus" class="notice">等待粘贴 AI 返回的 JSON。非法时间、旧版本号、未知字段、外部 URL 会被拦截，绝不先改当前项目。</div>
+        <div id="aiDiffContainer" class="diff-list"></div>
+      </div>
+
+      <details class="card">
+        <summary>协议、Codex 桥接接口与 P1 服务端边界</summary>
+        <div class="details-body">
+          <div class="notice">
+            采用受限协议 <code>zzz-ui-ai/1</code>，暴露单一窄接口 <code>window.ZzzUiEditorBridge</code>（仅操作当前页面内存配置，不访问本机文件，不伪装 KKS 插件，页面内不存 API 密钥、无假联网按钮）。P1 服务端适配规范见 <code>03_configs/AI_PROTOCOL.md</code>。
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 6. 导出 -->
+    <section id="sec-export" class="section-pane">
+      <h2 class="pane-title">导出与原始 JSON</h2>
+
+      <div class="card">
+        <div class="card-title">透明单帧 PNG 与共享配置 JSON</div>
+        <div class="btn-row">
+          <button type="button" class="btn primary" id="exportPngBtn">导出当前帧透明 PNG（自动去底）</button>
+          <button type="button" class="btn" id="exportJsonBtn">导出共享配置 JSON</button>
+        </div>
+        <div class="notice">
+          • <strong>透明 PNG</strong>：自动排除底片视频、示例底片与模拟深色背景，不丢当前编辑。<br />
+          • <strong>配置 JSON</strong>：向后兼容 v4.1，直接交给本机 Python <code>render_overlay_frames.py</code> / FFmpeg 生成正式 ProRes 4444。
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">浏览器动态预览录制（非正式出片）</div>
+        <div class="btn-row">
+          <button type="button" class="btn warn" id="exportWebmBtn">录制预览 WebM（预览录制，Alpha 未保证）</button>
+        </div>
+        <div class="notice warn">
+          浏览器 MediaRecorder 录制仅作快速预览，<strong>不保证保留 Alpha 透明通道，也不承诺严格逐帧对齐</strong>；正式进达芬奇出片请导出 JSON 走 Python 管线。
+        </div>
+      </div>
+
+      <div id="exportStatus" class="notice">就绪。</div>
+
+      <details class="card">
+        <summary>高级：手动查看 / 应用原始配置 JSON</summary>
+        <div class="details-body">
+          <textarea id="rawJsonEditor" class="mono" spellcheck="false"></textarea>
+          <div class="btn-row">
+            <button type="button" class="btn primary sm" id="applyRawJsonBtn">应用原始 JSON</button>
+            <button type="button" class="btn sm" id="formatRawJsonBtn">恢复为当前项目</button>
+          </div>
+          <div id="rawJsonStatus" class="notice">支持 v4.1 兼容格式导入，非法配置不会覆盖当前项目。</div>
+        </div>
+      </details>
+    </section>
+  </aside>
+
+  <main class="stage-area">
+    <div id="fileProtocolBanner" class="banner file-warn">
+      <span><strong>检测到当前通过 <code>file:///</code> 打开：</strong>Chrome 跨源策略会污染画布导致无法导出透明 PNG。请勿关闭浏览器安全功能，运行 <code>04_templates/start_studio_server.bat</code> 在 <code>http://127.0.0.1</code> 下打开即可。</span>
+    </div>
+
+    <div id="draftPreviewBanner" class="banner draft-bar">
+      <span id="draftBannerText">正在预览 AI 草案（尚未修改当前项目）</span>
+      <div class="btn-row">
+        <button type="button" class="btn sm primary" id="bannerApplyBtn">确认应用</button>
+        <button type="button" class="btn sm" id="bannerCancelBtn">取消预览</button>
+      </div>
+    </div>
+
+    <div class="stage-wrap">
+      <canvas id="stage" width="1280" height="720"></canvas>
+    </div>
+
+    <div class="transport-bar">
+      <div class="transport-controls">
+        <button type="button" class="btn primary" id="playBtn">▶ 播放</button>
+        <button type="button" class="btn sm" id="resetBtn" title="回到 0.00 秒">⏮ 0.00s</button>
+        <button type="button" class="btn sm" id="prevLineBtn" title="跳到上一句台词">◀ 上句</button>
+        <button type="button" class="btn sm" id="nextLineBtn" title="跳到下一句台词">下句 ▶</button>
+        <input type="range" id="scrubber" min="0" max="6" step="0.033333" value="2.5" />
+        <div class="timecode" id="timecode">00:02.50 / 06.00s</div>
+      </div>
+      <div class="shot-meta">
+        <span>当前镜头：<strong id="shotLayoutLabel">双分屏 · 1280×720 · 30 FPS</strong></span>
+        <span>当前对白：<strong id="shotLineLabel">第 1 句 · 铃</strong></span>
+        <span>底片：<strong id="shotMediaLabel">模拟预览背景</strong></span>
+      </div>
+    </div>
+  </main>
+</div>
+
+<video id="bgVideo" muted playsinline preload="auto" style="display:none"></video>
+<audio id="bgmAudio" preload="auto"></audio>
+
+<script src="./zzz_ui_asset_manifest.js"></script>
+<script src="./zzz_ui_ai_protocol.js"></script>
+<script src="./zzz_ui_studio_v5.js"></script>
+</body>
+</html>
