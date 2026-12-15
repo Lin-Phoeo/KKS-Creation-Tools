@@ -1,5 +1,35 @@
 [
   {
+    "local": "records/plugin-batch-20261216-11/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261216-11/BatchHarness.cs",
+    "localSHA": "e1d5d7b5cf372cef230c0cffaad9f67a850ecad237d78f9d9727865e4e253951",
+    "retainedSHA": "ebfae40921564ecdf2ead5d7bb419db4002c88d8e675d2d54564040c0a8d5b3c"
+  },
+  {
+    "local": "records/plugin-batch-20261216-11/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261216-11/BatchHarness.csproj",
+    "localSHA": "9acb729462f09df9e56cebf2e321a5140b0927d5c838604656acf4f38efb3352",
+    "retainedSHA": "57915561fa2ce842f1e9e44ebc029e5c68d0c8be96e01275915e6d4ebfe3dc33"
+  },
+  {
+    "local": "records/plugin-batch-20261216-11/Checks.cs",
+    "retained": "source/plugin-batch-20261216-11/Checks.cs",
+    "localSHA": "d498b7d1b1c91c87e630c99835cf7d7ca4b57fe3349abd7851cacefb7a7707b1",
+    "retainedSHA": "9d9630211f10bad047ba7ff8358d8d6ff0210269cec89a1fe41bf358d6c5cea0"
+  },
+  {
+    "local": "records/plugin-batch-20261216-11/BlinkRegression.cs",
+    "retained": "source/plugin-batch-20261216-11/BlinkRegression.cs",
+    "localSHA": "718497dd98a0768c8a81c27050f2632f4ac94d2c230f478dbbefa9de016a8cd6",
+    "retainedSHA": "4d2cb47e4886d9cdcbbd3a5b7fa7a816a9a51f084929bf65db0f7ea46790d6f7"
+  },
+  {
+    "local": "records/plugin-batch-20261216-11/PatchBlink.ps1",
+    "retained": "source/plugin-batch-20261216-11/PatchBlink.ps1",
+    "localSHA": "5d12db810d9cb6f0cf80f26d19af28b68b1685534c909fa0c34827c27b39c497",
+    "retainedSHA": "c2f6de688ff6b2592a2b43648f2b899bd36f35e7d1c2ef39d32618ba4fa015d9"
+  },
+  {
     "local": "records/plugin-batch-20261216-10/BatchHarness.cs",
     "retained": "source/plugin-batch-20261216-10/BatchHarness.cs",
     "localSHA": "a5f711ad0ab0de6c85fcfdfa8efa64f8f5954d4814ab79817ddd55bdff09910a",

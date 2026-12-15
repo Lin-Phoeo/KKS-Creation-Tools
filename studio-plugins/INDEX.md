@@ -30,14 +30,14 @@
 |024|衣物碰撞|通过|通过|裙装保留原生碰撞并增加 14 球及 2 胶囊，两次刷新和两种姿势对照通过，换回后无残留。|
 |025|AZ 天空与环境|通过|通过|保留现装 Skybox2 1.0，10 个天空条目可读，Cloudy Drinking 成功载入并使用 Skybox/Cubemap。|
 |026|基础材质|通过|通过|保留现装 Standard，ME 已注册并可用，独立材质金属度 0.71、光滑度 0.42 写入回读通过。|
-|027|Az.Shader.Unlit|下一批|待复验|文件已核，待实际操作|
-|028|Az.Shader.Blur|下一批|待复验|文件已核，待实际操作|
-|029|MaterialEditor.Skybox|下一批|待复验|文件已核，待实际操作|
+|027|Az.Shader.Unlit|通过|通过|AZ UnlitCutout 主贴图、裁剪阈值和颜色读写。|
+|028|Az.Shader.Blur|通过|通过|AZ Blur 遮罩和模糊参数读写。|
+|029|MaterialEditor.Skybox|通过|通过|全景与立方体天空盒的贴图、曝光或旋转、着色参数读写。启动仍有 Cubemap 警告，未确定最终资源来源。|
 |030|KKLT|跳过|待复验|文件已核，待实际操作|
 |031|Az.Shader.Fur|通过|通过|AZ Fur 验证现装 Fur 支持及 FurLength 读写。|
 |032|Az.Shader.Matcap|通过|通过|AZ Matcap 验证现装 MatcapRawCutout 支持及 Cutoff 读写。|
 |033|AZ 标准材质|通过|通过|KKS 5.6.0 原包未改。双角色共 55 个可见材质槽支持 AZ，皮肤抽查阴影强度 1。材质编辑器已读到中文“阴影强度”。|
-|034|Az.Shader.StandardMigrationToV5|下一批|待复验|文件已核，待实际操作|
+|034|Az.Shader.StandardMigrationToV5|暂缓|待复验|旧名 Az/StandardCutoff 可创建材质并读写贴图、金属度和颜色。缺可信 v4 样本，旧材质兼容暂缓。|
 |035|MMManager|暂缓|待复验|旧路径未找到原包|
 |036|KKImageConverter|暂缓|待复验|待定位及复核|
 |037|KK贴图一键校色|暂缓|待复验|待定位及复核|
@@ -58,16 +58,16 @@
 |052|Shadow Quality Settings|暂缓|待复验|文件已核，待实际操作|
 |053|Softer Self Shadowing|跳过|待复验|文件已核，待实际操作|
 |054|Sabakan KKS插件合集|暂缓|待复验|文件已核，待实际操作|
-|055|EditFangs|候选|待复验|文件已核，待实际操作|
+|055|EditFangs|下一批|待复验|文件已核，待实际操作|
 |056|Orthographic Camera|通过|通过|正交相机 1.1.2。两次切换、投影矩阵与自动恢复、F1 中文显示。进程内快捷键输入。|
 |057|ADV Scene Editor|暂缓|待复验|文件已核，待实际操作|
 |058|GetTapped|跳过|待复验|文件已核，待实际操作|
 |059|jim60105 KKS工具组|暂缓|待复验|文件已核，待实际操作|
 |060|Particle Editor|通过|通过|粒子编辑器对火焰播放、暂停、变速、发射率、清空、禁用发射、缓存和恢复通过。使用面板回调，未按物理按键。 F1 中文设置实显 1 项。|
 |061|MadEvil|暂缓|待复验|文件已核，待实际操作|
-|062|Pandaman MatCap Stockings|下一批|待复验|文件已核，待实际操作|
+|062|Pandaman MatCap Stockings|通过|通过|Pandaman MatCap、厚度、颜色及两张法线的纹理槽读写。|
 |063|xukmi FX Shaders|通过|通过|xukmi FX 圆形投影网格使用 ProjectorAdd，旋转参数写入、回读及恢复通过。|
-|064|HarvexARC MatCap Shader|下一批|待复验|文件已核，待实际操作|
+|064|HarvexARC MatCap Shader|通过|通过|HarvexARC MatCap/Vertex/Plain 贴图及颜色读写。|
 |065|MaterialEditor.Misc|跳过|待复验|文件已核，待实际操作|
 |066|Siroari Pose Animation No.02 Free Edition|跳过|待复验|文件已核，待实际操作|
 |067|Unity天空与HDRI源资源|跳过|待复验|文件已核，待实际操作|
@@ -80,7 +80,7 @@
 |074|MMD4Mecanim|跳过|待复验|文件已核，待实际操作|
 |075|lilToon与Extra Alpha|跳过|待复验|文件已核，待实际操作|
 |076|Koikatsu PLAP Generator|暂缓|待复验|文件已核，待实际操作|
-|077|GenFaceShader|候选|待复验|文件已核，待实际操作|
+|077|GenFaceShader|下一批|待复验|文件已核，待实际操作|
 |078|MaterialEditor基础教程配套素材|跳过|待复验|文件已核，待实际操作|
 |079|KKS Studio常用中文化包|跳过|待复验|文件已核，待实际操作|
 |080|Studio物品浏览器|通过|通过|物品搜索、大小排序、中文分类、无结果、清空与恢复。J694 命中 13 件，两次排序的 ID 和磁盘包大小核对通过。|
@@ -97,7 +97,7 @@
 |091|LiquidFluid|候选|待复验|文件已核，待实际操作|
 |092|SoftFlesh|候选|待复验|文件已核，待实际操作|
 |093|KK Scene Timeline Info|暂缓|待复验|文件已核，待实际操作|
-|094|Vanilla Plus (V+) Shaders|候选|待复验|文件已核，待实际操作|
+|094|Vanilla Plus (V+) Shaders|下一批|待复验|文件已核，待实际操作|
 |095|ScenePlayer|通过|通过|ScenePlayer 在 4 秒相机测试卡调用播放、停止归零与跳至 1 秒通过，未验完整窗口与场景管理。|
 |096|SKLX Studio LITE|暂缓|待复验|文件已核，待实际操作|
 |097|AssetRipper 2.0.0（外部Unity资源分析）|暂缓|待复验|文件已核，待实际操作|
@@ -158,7 +158,7 @@
 |152|KKS_CrossFader|跳过|跳过|普通版仅支持游戏本体，VR 版只支持 VR 进程，Studio 跳过。|
 |153|Grey Mesh Exporter|候选|待复验|文件已核，待实际操作|
 |154|表情预设|通过|通过|临时表情预设眼嘴开度应用、释放与恢复通过，未验序列和持久化。|
-|155|Az Debug|候选|待复验|文件已核，待实际操作|
+|155|Az Debug|下一批|待复验|文件已核，待实际操作|
 |156|EZ Lights|通过|通过|EZ Lights 修复版已装。中键打开聚光灯面板，调整颜色、强度，保留范围 123.5，关闭后恢复目标线。 F1 中文设置实显 1 项。|
 |157|StripTease2 Lite|候选|待复验|文件已核，待实际操作|
 |158|相机景深与雾效槽|通过|通过|通过景深、雾色和显隐的独立内存槽保存及回读，恢复原数据。未测整个场景跨进程重载。|
@@ -193,7 +193,7 @@
 |187|KoiLM - Koikatsu List & Manager (v1.2.1)|暂缓|待复验|待定位及复核|
 |188|KKAFIO 2.0.1|暂缓|待复验|待定位及复核|
 |189|Auto Uploader App|暂缓|待复验|待定位及复核|
-|190|Viewpoint Switching|候选|待复验|待定位及复核|
+|190|Viewpoint Switching|下一批|待复验|待定位及复核|
 |191|Package Extractor（UnityPackage浏览与提取）|暂缓|待复验|待定位及复核|
 |192|SB3UtilityGUI|暂缓|待复验|待定位及复核|
 |193|JapaneseStringExtractor + TranslationFileMergeUtility|暂缓|待复验|待定位及复核|
@@ -227,7 +227,7 @@
 |221|Advanced Accessories Menu|通过|通过|高级饰品菜单通过 SetShown 隐藏和重新显示第 21 槽饰品，未测 Maker 分组复制。 F1 中文实显 4 项。|
 |222|Advanced Loader|通过|通过|从原生卡读取 20 个饰品槽，当前衣装字节未变；未验证整卡覆盖。|
 |223|StudioExtraMoveAxis|跳过|待复验|待定位及复核|
-|224|第一人称相机|候选|待复验|待定位及复核|
+|224|第一人称相机|下一批|待复验|待定位及复核|
 |225|[Library] TextureFactory|跳过|待复验|待定位及复核|
 |226|Life hack for animators (Timeline & KKPE Advance mode)|跳过|待复验|待定位及复核|
 |227|成片效果捕获|跳过|跳过|按无 ReShade 的制作规则保留停用。KKReshade.addon 在盘，主程序未加载，未验收效果捕获。|
@@ -241,20 +241,20 @@
 |235|StudioVoice|通过|通过|StudioVoice 时间轴音量插值至 0.35 并恢复。无活动音源，未测口型。新增 24 条配置译文及 3 条操作译文，操作按钮未逐屏核实。 F1 中文实显 8 项。|
 |236|KK_StudioToolbarScroll: scroll buttons for CharaStudio's left toolbar|跳过|待复验|待定位及复核|
 |237|KK_ShaderTemplate: one-key Material Editor templates for CharaStudio|跳过|待复验|待定位及复核|
-|238|TimelinePOVSwitchX|候选|待复验|待定位及复核|
+|238|TimelinePOVSwitchX|下一批|待复验|待定位及复核|
 |239|KKS_PovX|暂缓|待复验|待定位及复核|
 |240|IllusionModdingAPI ( KKAPI , KKSAPI , ECAPI )|暂缓|待复验|待定位及复核|
 |241|卡片与场景目录|通过|通过|人物卡目录切换和恢复通过，保留现版及既有中文配置，未覆盖冲突版。|
 |242|BlendshapeCreator|通过|通过|混合形状创建器导入自制同拓扑 DAE，第三个顶点位移正确。补齐静态网格转换和单骨骼蒙皮两项设置及说明，更新 2.0 标题。 F1 中文实显 10 项。|
 |243|Timeline transport bar|通过|通过|4 秒相机测试卡上进度条拖至 25% 后显示 1.00 / 4.00，相机轨道开关与恢复通过。 F1 中文实显 5 项。|
-|244|PerceptiveHeightX - PerspectiveX Companion Plugin|候选|待复验|待定位及复核|
+|244|PerceptiveHeightX - PerspectiveX Companion Plugin|下一批|待复验|待定位及复核|
 |245|Amazing New Bone Logic (ANBL)|通过|通过|骨骼条件控制器启用、停用和联动手骨 X 轴镜像偏移通过，验证到 ABMX 参数层。 F1 中文实显 8 项。|
 |246|Anim Browser (KKS)|通过|通过|动作浏览器建库 35802 条，临时角色调速至 0.65、拒绝负速并恢复。未逐条播放。 F1 中文实显 4 项。|
 |247|Pose Browser (KKS)|通过|通过|姿势头与收藏筛选、恢复通过，未验保存及备份。|
 |248|AccMover and Overlay Mods|暂缓|待复验|待定位及复核|
 |249|QuickAccessBox - Quickly search for studio items|通过|通过|快速搜索能显示结果、排除匹配项并恢复。未验全部分类。初始窗口位置为作者隐藏项。 F1 中文实显 10 项。|
 |250|QuickTools|跳过|待复验|待定位及复核|
-|251|Kokyu|通过|通过|Kokyu 呼吸与 Blink 眨眼参数调整、效果器回读和恢复通过。|
+|251|Kokyu|通过|通过|换头时长未初始化或时序回退时沿用原生眨眼值。Kokyu 幅度与 Blink 时长写入、回读、复原通过。|
 |252|MoreAccessories（更多饰品槽位）|通过|通过|MoreAccessories 扩展至第 21 槽，实际佩戴、显隐及恢复至 20 槽通过。|
 |253|IKAmplifier|暂缓|待复验|待定位及复核|
 |254|Anisotropic Morph|通过|通过|形变插件在临时节点的线性弹簧位移、复位通过。按实际配置键核对中文名，未核对全部说明或角色动态表现。 F1 中文实显 59 项。|
@@ -273,7 +273,7 @@
 |267|材质参数剪贴板|通过|通过|修复 ME5 剪贴板内存记录漏向量、立方体贴图和投影数据，独立副本与仅向量入列回读通过。未扩展磁盘交换格式。 F1 中文设置 5/5 已实显。|
 |268|Studio Node Tweaks|通过|通过|节点调整 1.2。修正提示框出界，复验四角、脉动、中文提示、选择切换和左右手 IK 高亮恢复。|
 |269|KineMod|跳过|待复验|待定位及复核|
-|270|SkinEffects - Additional Skin Effects mod|下一批|待复验|待定位及复核|
+|270|SkinEffects - Additional Skin Effects mod|通过|通过|脸和身体汗水等级联动及复原。13 个配置项仅在主游戏注册，Studio 无对应 F1 项。|
 |271|HeightBar - Measure height and width|候选|待复验|待定位及复核|
 |272|BepInEx.SplashScreen - Loading Progress Splash Screen|暂缓|待复验|待定位及复核|
 |273|KKRagdollRevamp|暂缓|待复验|待定位及复核|
@@ -283,10 +283,10 @@
 |277|StudioItemSkeleton|通过|通过|FK 骨架线跟随旋转，截图前隐藏、截图后恢复。核对绘制顶点，未核对成图像素。 F1 中文实显 1 项。|
 |278|Butt Physics Editor|候选|待复验|待定位及复核|
 |279|TimelineVoiceControl|通过|通过|时间轴三类语音轨道与角色匹配，单轨、多轨取值及 XML 往返通过。静音载入语音，停止后立即释放引用，三帧后停止播放。|
-|280|Illusion BetterColorPicker|下一批|待复验|待定位及复核|
+|280|Illusion BetterColorPicker|通过|通过|取色器黑、白和中间色 LUT 校正及 1 项 F1 中文实显。未测物理屏幕取色。|
 |281|PregnancyPlus（准确版本与保存维护说明）|暂缓|待复验|待定位及复核|
 |282|Koikatsu Rate This|跳过|待复验|待定位及复核|
-|283|LiquidShader + LiquidShaderWobble|候选|待复验|待定位及复核|
+|283|LiquidShader + LiquidShaderWobble|下一批|待复验|待定位及复核|
 |284|MakerAccessorySlotNumbers|暂缓|待复验|待定位及复核|
 |285|AutoTranslator|暂缓|待复验|待定位及复核|
 |286|PictureInPicture|候选|待复验|待定位及复核|
@@ -295,11 +295,11 @@
 |289|Unity Projectors|通过|通过|投影器工具验证真实投影器显隐、线框回调注册及临时对象清理。未评判线框画质。 F1 中文设置实显 1 项。|
 |290|Studio Bust Adjuster|候选|待复验|待定位及复核|
 |291|GeBoPlugins（KKS翻译配套合集）|暂缓|待复验|待定位及复核|
-|292|Studio Skin Color Control|下一批|待复验|待定位及复核|
+|292|Studio Skin Color Control|通过|通过|临时角色主肤色修改、回读与恢复。|
 |293|Pregnancy mod|暂缓|待复验|待定位及复核|
 |294|KKPRim Controller|通过|通过|KKP 边缘光八项参数在 Unity 与材质编辑器中回读并恢复。 F1 中文设置实显 10 项。|
 |295|Videoplate|候选|待复验|待定位及复核|
-|296|Split Eyebrows Head 1.0 与 MaterialEditor|下一批|待复验|待定位及复核|
+|296|Split Eyebrows Head 1.0 与 MaterialEditor|通过|通过|拆眉头模可独立调左右眉颜色，恢复原头模。首轮 Blink 越界 3 次，补丁复测未再出现。|
 |297|Manual Piston Extravaganza|暂缓|待复验|待定位及复核|
 |298|ShadowColorSwapper|通过|通过|阴影颜色替换保留已编辑项，强制替换可覆盖，结束后恢复。 F1 中文设置实显 6 项。|
 |299|MakerCameraPresets|暂缓|待复验|待定位及复核|
@@ -334,7 +334,7 @@
 |328|Single Side Clothes|暂缓|待复验|待定位及复核|
 |329|着色器空引用修复|通过|通过|新增着色器空引用保护，已挂接 SetFloatHook。对空对象写 TessMin 返回 false，未抛异常。|
 |330|KKUTS Clothes Redirect|暂缓|待复验|待定位及复核|
-|331|KKPE Canine Link|候选|待复验|待定位及复核|
+|331|KKPE Canine Link|下一批|待复验|待定位及复核|
 |332|StudioMCP Maker fork|暂缓|待复验|待定位及复核|
 |333|KKBP Maps|跳过|待复验|待定位及复核|
 |334|StudioTransformOrientation（世界／局部坐标切换）|通过|通过|世界与局部坐标切换 1.1.2。工具栏图标“局部”、父子轴向、移动撤销、选中染色和 F1 中文。|
