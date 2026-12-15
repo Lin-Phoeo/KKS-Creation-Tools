@@ -1,5 +1,53 @@
 [
   {
+    "local": "records/plugin-batch-20261216-10/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261216-10/BatchHarness.cs",
+    "localSHA": "a5f711ad0ab0de6c85fcfdfa8efa64f8f5954d4814ab79817ddd55bdff09910a",
+    "retainedSHA": "ad065162544ad175f34fef31c4afda9a8b1a44aa66759df8b71c1ff954ea3357"
+  },
+  {
+    "local": "records/plugin-batch-20261216-10/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261216-10/BatchHarness.csproj",
+    "localSHA": "5c3eec1c452876d7a3a163f026249e3ffd1700e47e3e15ea26691716b9b9e9f0",
+    "retainedSHA": "cb82255a592e3a7bb6976fd852ef7e0da69c8a6124a2a5fc057b97f9142db06e"
+  },
+  {
+    "local": "records/plugin-batch-20261216-10/Checks.cs",
+    "retained": "source/plugin-batch-20261216-10/Checks.cs",
+    "localSHA": "4eff513b45bd49bb17e9af6e4a3385e3fba385515f1c8e65af5170fab68d210c",
+    "retainedSHA": "bef2718e91df28e450f7e24969f26a2dbcfe9db31c497899c3d2e6b616844963"
+  },
+  {
+    "local": "records/plugin-batch-20261216-10/Logic.cs",
+    "retained": "source/plugin-batch-20261216-10/Logic.cs",
+    "localSHA": "3a6c39c399b1e39856669bf82a1b2a3989c492d4efc9f4422ba424d1970c1449",
+    "retainedSHA": "08b892d293e0e2ea648d9522ac2339399fb08ab95ca7e1eb5f9abb4226dce12e"
+  },
+  {
+    "local": "records/plugin-batch-20261216-10/A12Acceptance.cs",
+    "retained": "source/plugin-batch-20261216-10/A12Acceptance.cs",
+    "localSHA": "d633fb2ba7f25bcf107cc40c6e39f34dc93f3ded8e0d933f84e81249f650c6eb",
+    "retainedSHA": "acd3f29a7dc0ffa62e12bd2c20ec62da23c535870694c35091e88d6826f1f7b6"
+  },
+  {
+    "local": "records/plugin-batch-20261216-10/skeleton/SkeletonChecks.cs",
+    "retained": "source/plugin-batch-20261216-10/skeleton/SkeletonChecks.cs",
+    "localSHA": "9c4ac29ee710f79aaa7bcf13682720fb7c0283018d6e9dee90c93759d68ec215",
+    "retainedSHA": "9c4ac29ee710f79aaa7bcf13682720fb7c0283018d6e9dee90c93759d68ec215"
+  },
+  {
+    "local": "records/plugin-batch-20261216-10/PatchSlots.ps1",
+    "retained": "source/plugin-batch-20261216-10/PatchSlots.ps1",
+    "localSHA": "a8b0b5f4f24a9c0b9efcd71440703049ada208cdab80af75159258d9b065feb1",
+    "retainedSHA": "4c3a8c7dbefbc1455dd5e06fbd984af7f72a62d6b3e8399cf63444418c831f36"
+  },
+  {
+    "local": "records/plugin-batch-20261216-10/terms.json",
+    "retained": "source/plugin-batch-20261216-10/terms.json",
+    "localSHA": "add68e48d84c9ec781bcd2609ce804aec3129f19d58e9760fc33f6cdbc1d9efb",
+    "retainedSHA": "9e5583d157b21edd3f74b856460ab6af5dc79568a0e79cb8adfd981cdcee299d"
+  },
+  {
     "local": "records/plugin-batch-20261216-09/BatchHarness.cs",
     "retained": "source/plugin-batch-20261216-09/BatchHarness.cs",
     "localSHA": "f55376a6051083858809d978c24c62f4e68f6665768d699abd9df4cffd05de82",

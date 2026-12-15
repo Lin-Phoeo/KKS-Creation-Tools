@@ -1,0 +1,42 @@
+[
+  {
+    "pluginGuid": "com.shallty.blendshapecreator",
+    "kind": "setting",
+    "section": "MAIN",
+    "settingKey": "Allow converting static meshes",
+    "source": "Allow converting static meshes",
+    "value": "允许转换静态网格"
+  },
+  {
+    "pluginGuid": "com.shallty.blendshapecreator",
+    "kind": "description",
+    "section": "MAIN",
+    "settingKey": "Allow converting static meshes",
+    "source": "Allow static meshes (MeshRenderer) to be given a SkinnedMeshRenderer so they can hold BlendShapes. Turning this off hides the convert button and stops saved conversions from being re-applied.",
+    "value": "为静态网格添加蒙皮渲染器，使其支持混合形状。关闭后隐藏转换按钮，已保存的转换也不会重新应用。"
+  },
+  {
+    "pluginGuid": "com.shallty.blendshapecreator",
+    "kind": "setting",
+    "section": "MAIN",
+    "settingKey": "Conversion One Bone Skinning",
+    "source": "Conversion One Bone Skinning",
+    "value": "转换时使用单骨骼蒙皮"
+  },
+  {
+    "pluginGuid": "com.shallty.blendshapecreator",
+    "kind": "description",
+    "section": "MAIN",
+    "settingKey": "Conversion One Bone Skinning",
+    "source": "Give converted static meshes a single bone so tools that need real bone weights (e.g. BlendShapeEditor) can work on them. Turn off only to fall back to a bone-less conversion, e.g. for troubleshooting.",
+    "value": "给转换后的静态网格绑定一根骨骼，供需要骨骼权重的工具使用。排查问题时可关闭并改用无骨骼转换。"
+  },
+  {
+    "pluginGuid": "com.shallty.blendshapecreator",
+    "kind": "header",
+    "section": null,
+    "settingKey": null,
+    "source": "BlendshapeCreator 2.0",
+    "value": "混合形状创建器 / BlendshapeCreator 2.0"
+  }
+]

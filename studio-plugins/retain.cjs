@@ -4,6 +4,14 @@ const out=__dirname;
 const game=fs.realpathSync(process.argv[3]);
 const sha=b=>crypto.createHash("sha256").update(b).digest("hex");
 const input=[
+"plugin-batch-20261216-10/BatchHarness.cs",
+"plugin-batch-20261216-10/BatchHarness.csproj",
+"plugin-batch-20261216-10/Checks.cs",
+"plugin-batch-20261216-10/Logic.cs",
+"plugin-batch-20261216-10/A12Acceptance.cs",
+"plugin-batch-20261216-10/skeleton/SkeletonChecks.cs",
+"plugin-batch-20261216-10/PatchSlots.ps1",
+"plugin-batch-20261216-10/terms.json",
 "plugin-batch-20261216-09/BatchHarness.cs",
 "plugin-batch-20261216-09/BatchHarness.csproj",
 "plugin-batch-20261216-09/Checks.cs",
