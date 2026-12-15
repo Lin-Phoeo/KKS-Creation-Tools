@@ -1,5 +1,7 @@
 # KKS Creation Tools — private source retention
 
+[AIR · KKS Studio 插件交接与 338 项清单](studio-plugins/README.md)
+
 This repository retains the reviewed code for the KKS production workflow. It does not contain the game, character cards, textures, credentials, user audio/video, runtime logs or connection descriptors.
 
 | Directory | Contents |

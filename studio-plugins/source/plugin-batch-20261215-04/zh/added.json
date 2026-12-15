@@ -1,0 +1,154 @@
+[
+  {
+    "pluginGuid": "local.koikatsu.j694bindingrestore",
+    "kind": "header",
+    "section": null,
+    "settingKey": null,
+    "source": "J694 Binding Restore 1.3.0",
+    "value": "换装碰撞绑定恢复 / J694 1.3.0"
+  },
+  {
+    "pluginGuid": "local.koikatsu.j694bindingrestore",
+    "kind": "category",
+    "section": null,
+    "settingKey": null,
+    "source": "Bindings",
+    "value": "碰撞绑定"
+  },
+  {
+    "pluginGuid": "local.koikatsu.j694bindingrestore",
+    "kind": "setting",
+    "section": "Bindings",
+    "settingKey": "Enable Automatic Restore",
+    "source": "Enable Automatic Restore",
+    "value": "换装后自动恢复绑定"
+  },
+  {
+    "pluginGuid": "local.koikatsu.j694bindingrestore",
+    "kind": "description",
+    "section": "Bindings",
+    "settingKey": "Enable Automatic Restore",
+    "source": "中文｜开启后，换角色或换装时恢复读卡时的 J694 绑定。关闭会立即停止自动恢复，已经应用的绑定会保留。\nEnglish | Restores J694 bindings from scene load after character or outfit changes. Turning it off stops automatic restoration immediately. Existing bindings stay as they are.\n日本語｜オンにすると、キャラや衣装の変更後にシーン読込時の J694 のバインドを復元します。オフにすると自動復元がすぐに停止し、現在のバインドはそのままです。",
+    "value": "换角色或换装后，恢复读取场景时的 J694 碰撞绑定。关闭后立即停止自动恢复，保留当前绑定。"
+  },
+  {
+    "pluginGuid": "local.koikatsu.j694bindingrestore",
+    "kind": "setting",
+    "section": "Bindings",
+    "settingKey": "Keep New Bones Unchecked",
+    "source": "Keep New Bones Unchecked",
+    "value": "新增骨骼默认不勾选"
+  },
+  {
+    "pluginGuid": "local.koikatsu.j694bindingrestore",
+    "kind": "description",
+    "section": "Bindings",
+    "settingKey": "Keep New Bones Unchecked",
+    "source": "中文｜自动恢复开启时，让读卡时没有的骨骼保持不勾选，例如新发型、衣服或饰品的骨骼。\nEnglish | While automatic restoration is on, keeps bones absent at scene load unchecked, including new hair, outfit, and accessory bones.\n日本語｜自動復元がオンのとき、シーン読込時になかった髪型・衣装・アクセサリーなどのボーンを未選択にします。",
+    "value": "自动恢复时，不勾选读入场景后新增的发型、衣物和饰品骨骼。"
+  },
+  {
+    "pluginGuid": "meinabox.meinastitch",
+    "kind": "header",
+    "section": null,
+    "settingKey": null,
+    "source": "MeinaStitch 1.2.1",
+    "value": "衣物遮罩与形变 / MeinaStitch 1.2.1"
+  },
+  {
+    "pluginGuid": "meinabox.meinastitch",
+    "kind": "category",
+    "section": null,
+    "settingKey": null,
+    "source": "Clothes",
+    "value": "衣物"
+  },
+  {
+    "pluginGuid": "meinabox.meinastitch",
+    "kind": "category",
+    "section": null,
+    "settingKey": null,
+    "source": "General",
+    "value": "常规"
+  },
+  {
+    "pluginGuid": "meinabox.meinastitch",
+    "kind": "setting",
+    "section": "Clothes",
+    "settingKey": "Body mask follows the item",
+    "source": "Body mask follows the item",
+    "value": "身体遮罩随衣物变化"
+  },
+  {
+    "pluginGuid": "meinabox.meinastitch",
+    "kind": "description",
+    "section": "Clothes",
+    "settingKey": "Body mask follows the item",
+    "source": "Show the body only where the item really uncovers it: the body mask changes with the item's blend shapes (a zipper, slipping off).",
+    "value": "拉动拉链或调整衣物形变时，身体遮罩同步变化，只显示未被衣物遮住的部分。"
+  },
+  {
+    "pluginGuid": "meinabox.meinastitch",
+    "kind": "setting",
+    "section": "Clothes",
+    "settingKey": "Hide the bra while covered",
+    "source": "Hide the bra while covered",
+    "value": "完全遮住时隐藏内衣"
+  },
+  {
+    "pluginGuid": "meinabox.meinastitch",
+    "kind": "description",
+    "section": "Clothes",
+    "settingKey": "Hide the bra while covered",
+    "source": "Do not draw the bra while the item covers it completely (when the item asks for it).",
+    "value": "衣物支持此功能且完全遮住胸罩时，隐藏胸罩。"
+  },
+  {
+    "pluginGuid": "meinabox.meinastitch",
+    "kind": "setting",
+    "section": "Clothes",
+    "settingKey": "Follow the body",
+    "source": "Follow the body",
+    "value": "衣物形变跟随身体"
+  },
+  {
+    "pluginGuid": "meinabox.meinastitch",
+    "kind": "description",
+    "section": "Clothes",
+    "settingKey": "Follow the body",
+    "source": "The item's skin weights and helper shapes follow its blend shapes (slipping off, the zipper slider), so it moves with the arms and the body in any pose.",
+    "value": "让蒙皮权重和辅助形变随拉链位置、衣物滑落程度变化，保持衣物贴合身体和手臂。"
+  },
+  {
+    "pluginGuid": "meinabox.meinastitch",
+    "kind": "setting",
+    "section": "General",
+    "settingKey": "Enabled",
+    "source": "Enabled",
+    "value": "启用衣物适配"
+  },
+  {
+    "pluginGuid": "meinabox.meinastitch",
+    "kind": "description",
+    "section": "General",
+    "settingKey": "Enabled",
+    "source": "Passive support for meinabox items. MeinaStitch acts only on an item that ships MeinaStitch data and leaves everything else untouched. Off: supported items look and move as without the plugin.",
+    "value": "只处理包含 MeinaStitch 数据的衣物。关闭后，这些衣物将按原有方式显示和运动。"
+  },
+  {
+    "pluginGuid": "meinabox.meinastitch",
+    "kind": "setting",
+    "section": "General",
+    "settingKey": "Remove older versions",
+    "source": "Remove older versions",
+    "value": "启动时将旧版移入回收站"
+  },
+  {
+    "pluginGuid": "meinabox.meinastitch",
+    "kind": "description",
+    "section": "General",
+    "settingKey": "Remove older versions",
+    "source": "At startup, older MeinaStitch_<version>.dll files in this plugin's own folder (BepInEx/plugins/MeinaStitch) go to the Recycle Bin. Only MeinaStitch builds older than this one are touched, nothing else.",
+    "value": "仅将插件自身目录中版本较旧的 MeinaStitch_<版本>.dll 移入回收站。"
+  }
+]

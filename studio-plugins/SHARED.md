@@ -1,0 +1,18 @@
+# 共享文件影响范围
+
+按实机签核引用归组。每次换文件先确认 SHA，再按关联编号查使用路径。此表只覆盖记录中已引用的文件，不是全部运行依赖。
+
+|文件|涉及选项|编号|SHA-256|
+|---|---:|---|---|
+|BepInEx/plugins/Codex.StudioConfigLocalization.dll|32|005, 007, 008, 056, 101, 108, 110, 111, 113, 114, 115, 116, 123, 128, 130, 131, 133, 137, 139, 140, 145, 147, 159, 164, 165, 166, 171, 219, 220, 268, 302, 334|ee16d852accf1ada082d385138dd9c7984da26e525583d3bb76d22c867e0e0b9|
+|BepInEx/plugins/KKS_Plugins/KKS_MaterialEditor.dll|5|026, 033, 128, 145, 267|9e72d250ca262df8a3c3aa93922113e3cdc0103ca1b22ee6cf9c44b04981278b|
+|BepInEx/plugins/KKSAPI.dll|4|007, 008, 109, 111|866464809d1bd04450a35850c23f9d17a0d1e5a166ed9f5dc525c506fc04ef01|
+|BepInEx/plugins/KKSPE.dll|3|010, 123, 163|1c8e2b66ccd613b0a0fb6cb794fb0221b8bc427356c5f30724ba50cf0a4ee92f|
+|BepInEx/plugins/Timeline.dll|3|115, 123, 159|c34eb9b0ef35bf02928cb475f16f28a529a2a07f97c2550c2ce2098353504e7a|
+|BepInEx/plugins/Codex.PresetItemZh.dll|2|005, 080|199a652a285789c2388e2a657e7543f9d7b9da92c28ebe4c99b36a83798983c9|
+|BepInEx/plugins/Codex.ShoeQuickZh.dll|2|007, 008|a51970fde0be17edfa385a1e8ca6bb52d804e6267dba9e50889d4f4500c81d6c|
+|BepInEx/plugins/ziglo_StudioFixes_KKS.dll|2|104, 131|98153465951a6c76de5d86efd2e7fcc7fdcc4abe430561ff5efacd6c9f99248a|
+|BepInEx/plugins/KoikatsuSunshineLightingSuite/KoikatsuSunshineLightingSuite.dll|2|147, 171|5ad109be818b63c6797d8abbe8392ce7c9abc1cbc69f21cd22e7ea61fc0baa5a|
+|BepInEx/plugins/OverlayMods/KKS_OverlayMods.dll|2|150, 256|1b662467a4c5c5be062e3c64c56eeb33555b92011a987e2bda0f44e1fcd93bd4|
+|BepInEx/plugins/KKS_Kokyu.dll|2|159, 251|52a24a99d9825e630f48a341a24a1be9a4de2c81dbcd3349a5f0de57ffb68029|
+|BepInEx/plugins/Codex.KKSWorkflowZh.dll|2|335, 336|65dfa06a256f9914971775ed4706989633e918644c55c9cd2d2a6013c3bda7f0|
