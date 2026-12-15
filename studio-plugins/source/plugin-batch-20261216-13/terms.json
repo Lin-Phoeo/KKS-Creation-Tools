@@ -1,0 +1,250 @@
+[
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "header",
+    "section": null,
+    "settingKey": null,
+    "source": "KKS_VideoPlate 1.1.2",
+    "value": "视频底板 / KKS_VideoPlate 1.1.2"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "category",
+    "section": null,
+    "settingKey": null,
+    "source": "_General_",
+    "value": "常规"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "category",
+    "section": null,
+    "settingKey": null,
+    "source": "Keyboard Shorcuts",
+    "value": "播放快捷键"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "setting",
+    "section": "_General_",
+    "settingKey": "Open UI Shortcut",
+    "source": "Open UI Shortcut",
+    "value": "打开视频面板"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "description",
+    "section": "_General_",
+    "settingKey": "Open UI Shortcut",
+    "source": "Keyboard Shortcut to open the UI",
+    "value": "打开或关闭视频底板面板。"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "setting",
+    "section": "_General_",
+    "settingKey": "Default Directory",
+    "source": "Default Directory",
+    "value": "默认目录"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "description",
+    "section": "_General_",
+    "settingKey": "Default Directory",
+    "source": "directory to open the open file dialogue in",
+    "value": "选择视频文件时默认打开的文件夹。"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "setting",
+    "section": "_General_",
+    "settingKey": "Hotkeys Active",
+    "source": "Hotkeys Active",
+    "value": "启用播放快捷键"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "description",
+    "section": "_General_",
+    "settingKey": "Hotkeys Active",
+    "source": "Turn the keyboard shortcuts on or off",
+    "value": "开启或关闭播放控制键，不影响打开面板。"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "setting",
+    "section": "Keyboard Shorcuts",
+    "settingKey": "Play/Pause",
+    "source": "Play/Pause",
+    "value": "播放或暂停"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "description",
+    "section": "Keyboard Shorcuts",
+    "settingKey": "Play/Pause",
+    "source": "Plays/Pauses the selected player",
+    "value": "播放或暂停所选视频。"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "setting",
+    "section": "Keyboard Shorcuts",
+    "settingKey": "Play/Pause (Global)",
+    "source": "Play/Pause (Global)",
+    "value": "全部播放或暂停"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "description",
+    "section": "Keyboard Shorcuts",
+    "settingKey": "Play/Pause (Global)",
+    "source": "Plays/Pauses all players",
+    "value": "播放或暂停所有视频。"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "setting",
+    "section": "Keyboard Shorcuts",
+    "settingKey": "Stop",
+    "source": "Stop",
+    "value": "停止"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "description",
+    "section": "Keyboard Shorcuts",
+    "settingKey": "Stop",
+    "source": "Stops the selected player",
+    "value": "停止所选视频并返回首帧。"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "setting",
+    "section": "Keyboard Shorcuts",
+    "settingKey": "Stop (Global)",
+    "source": "Stop (Global)",
+    "value": "全部停止"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "description",
+    "section": "Keyboard Shorcuts",
+    "settingKey": "Stop (Global)",
+    "source": "Stops all players",
+    "value": "停止全部视频并返回首帧。"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "setting",
+    "section": "Keyboard Shorcuts",
+    "settingKey": "Next Frame",
+    "source": "Next Frame",
+    "value": "下一帧"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "description",
+    "section": "Keyboard Shorcuts",
+    "settingKey": "Next Frame",
+    "source": "Jumps forward one frame on the selected player",
+    "value": "让所选视频前进一帧。"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "setting",
+    "section": "Keyboard Shorcuts",
+    "settingKey": "Next Frame (Global)",
+    "source": "Next Frame (Global)",
+    "value": "全部前进一帧"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "description",
+    "section": "Keyboard Shorcuts",
+    "settingKey": "Next Frame (Global)",
+    "source": "Jumps forward one frame on all players",
+    "value": "让全部视频前进一帧。"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "setting",
+    "section": "Keyboard Shorcuts",
+    "settingKey": "Previous Frame",
+    "source": "Previous Frame",
+    "value": "上一帧"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "description",
+    "section": "Keyboard Shorcuts",
+    "settingKey": "Previous Frame",
+    "source": "Jumps backwards one frame on the selected player",
+    "value": "让所选视频后退一帧。"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "setting",
+    "section": "Keyboard Shorcuts",
+    "settingKey": "Previous Frame (Global)",
+    "source": "Previous Frame (Global)",
+    "value": "全部后退一帧"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "description",
+    "section": "Keyboard Shorcuts",
+    "settingKey": "Previous Frame (Global)",
+    "source": "Jumps backwards one frame on all players",
+    "value": "让全部视频后退一帧。"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "setting",
+    "section": "Keyboard Shorcuts",
+    "settingKey": "Volume Up",
+    "source": "Volume Up",
+    "value": "增大音量"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "description",
+    "section": "Keyboard Shorcuts",
+    "settingKey": "Volume Up",
+    "source": "Increases the volume on the selected player",
+    "value": "提高所选视频音量。"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "setting",
+    "section": "Keyboard Shorcuts",
+    "settingKey": "Volume Down",
+    "source": "Volume Down",
+    "value": "降低音量"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "description",
+    "section": "Keyboard Shorcuts",
+    "settingKey": "Volume Down",
+    "source": "Decreases the volume on the selected player",
+    "value": "降低所选视频音量。"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "setting",
+    "section": "Keyboard Shorcuts",
+    "settingKey": "Toggle Timelinemode",
+    "source": "Toggle Timelinemode",
+    "value": "切换时间轴模式"
+  },
+  {
+    "pluginGuid": "org.njaecha.plugins.VideoPlate",
+    "kind": "description",
+    "section": "Keyboard Shorcuts",
+    "settingKey": "Toggle Timelinemode",
+    "source": "Enables/Disables Timelinemode on the selected player",
+    "value": "切换所选视频是否跟随时间轴。"
+  }
+]

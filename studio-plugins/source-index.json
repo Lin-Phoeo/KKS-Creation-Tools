@@ -1,5 +1,53 @@
 [
   {
+    "local": "records/plugin-batch-20261216-13/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261216-13/BatchHarness.cs",
+    "localSHA": "e93088530709cbc5963df62a8dbe34e6972db11dfa2fb9a4b26ccaa509bd7b8a",
+    "retainedSHA": "aa0a738db73e132bb638f3726a73d8a857bf1295a5d1b21ff3b72603e859287d"
+  },
+  {
+    "local": "records/plugin-batch-20261216-13/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261216-13/BatchHarness.csproj",
+    "localSHA": "e302edb8e08ad5fa509676d53932828436589bf17521ab99f6e1afb0368dab5a",
+    "retainedSHA": "bf900d0b5c7ce6c6823af9cb9f9a173fd5a4a93babff80300ae8921a387af7b7"
+  },
+  {
+    "local": "records/plugin-batch-20261216-13/Checks.cs",
+    "retained": "source/plugin-batch-20261216-13/Checks.cs",
+    "localSHA": "1e2f0e534bed425eddb1d9a1bbc466357ad01a46c276faa97d7a61539af54da9",
+    "retainedSHA": "73808f48421a4f9d9edd47c13e4418f9b66e61c623e3f0aea877f5c25a26ff13"
+  },
+  {
+    "local": "records/plugin-batch-20261216-13/PatchGrey.ps1",
+    "retained": "source/plugin-batch-20261216-13/PatchGrey.ps1",
+    "localSHA": "10fdb1d0b4ccee0752c7c1177ec2c7a705121cd6d2746d860ed2d59ec5af0caa",
+    "retainedSHA": "ee7e0470637dc42412c9fdc38e1bf327bedd8f14482a65d2d790b07a85ceba33"
+  },
+  {
+    "local": "records/plugin-batch-20261216-13/PatchVideo.ps1",
+    "retained": "source/plugin-batch-20261216-13/PatchVideo.ps1",
+    "localSHA": "a6d8884517da4075ddd42295e4dd3a06cef22970c0af4449901f877ff6be7364",
+    "retainedSHA": "a05bb732df02e74238ab4e747cd8f442fc64abbf8eb580a6bf98c63609841b85"
+  },
+  {
+    "local": "records/plugin-batch-20261216-13/legacy/LegacyChecks.cs",
+    "retained": "source/plugin-batch-20261216-13/legacy/LegacyChecks.cs",
+    "localSHA": "f81b125bf9c8d4407236f4b847d4678b815aa6bcf28afb1c17c2f62f110aaf39",
+    "retainedSHA": "f81b125bf9c8d4407236f4b847d4678b815aa6bcf28afb1c17c2f62f110aaf39"
+  },
+  {
+    "local": "records/plugin-batch-20261216-13/media/MediaChecks.cs",
+    "retained": "source/plugin-batch-20261216-13/media/MediaChecks.cs",
+    "localSHA": "9d1140584313b7d6df0831071b00e8e18902938076684255d78acd10c3d7e69c",
+    "retainedSHA": "f76337109b3acfaf3d08ce024cf916896ac16a9764b9c692a30d818c75e4cd4d"
+  },
+  {
+    "local": "records/plugin-batch-20261216-13/terms.json",
+    "retained": "source/plugin-batch-20261216-13/terms.json",
+    "localSHA": "8d1576d7e230ddbea24f88abeb5f92e5c0a05e2b4e79ac70fe50accf4e2c41fd",
+    "retainedSHA": "9085482bafd3e62360ee5ffba38afeb3cf29a748c6b8417617eebb93caf6b501"
+  },
+  {
     "local": "records/plugin-batch-20261216-12/BatchHarness.cs",
     "retained": "source/plugin-batch-20261216-12/BatchHarness.cs",
     "localSHA": "cb0a3b94cc352e2c6d37e0d99a2897402969366101e11d77e58da9362918845a",

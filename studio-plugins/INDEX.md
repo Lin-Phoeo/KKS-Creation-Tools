@@ -15,7 +15,7 @@
 |009|KKS Scene Browser|通过|通过|场景浏览器 0.7.18。改善搜索框对比度，验证排序、筛选、空结果、清空、关闭及用户数据恢复。|
 |010|KKS KKPE Deform|通过|通过|同值缩放登记、仅本角色清理及恢复通过，未验真实形变。|
 |011|J694 Binding Restore|跳过|待复验|文件已核，待实际操作|
-|012|KKS Dan Manual|候选|待复验|文件已核，待实际操作|
+|012|KKS Dan Manual|下一批|待复验|文件已核，待实际操作|
 |013|半脱衣物控制|通过|通过|修正左右方向，隐藏左袜后只保留右腿网格。还原后索引及原网格一致，F1 中文 9/9。未覆盖不可读的鞋网格。|
 |014|同名骨骼保护|通过|通过|装入同名骨骼保护并改为直接定位 KKS 类型。四类衣物保留原同名骨，独有骨与衬衫路径通过。真实场景同步 9 次。另有旧空引用数据，未修复。|
 |015|Studio Decensor|跳过|待复验|文件已核，待实际操作|
@@ -94,8 +94,8 @@
 |088|KKS FreeHAutoPlay与TrackingCamera|暂缓|待复验|文件已核，待实际操作|
 |089|FYUV / UV Editor|暂缓|待复验|文件已核，待实际操作|
 |090|衣物遮罩与形变|通过|通过|实穿 Meina 连帽衫，检测到形变网格与描述数据，换回后原上衣及三个子部件编号一致。未遍历所有形变。 F1 中文设置 5/5 已实显。|
-|091|LiquidFluid|候选|待复验|文件已核，待实际操作|
-|092|SoftFlesh|候选|待复验|文件已核，待实际操作|
+|091|LiquidFluid|下一批|待复验|文件已核，待实际操作|
+|092|SoftFlesh|下一批|待复验|文件已核，待实际操作|
 |093|KK Scene Timeline Info|暂缓|待复验|文件已核，待实际操作|
 |094|Vanilla Plus (V+) Shaders|通过|通过|Vanilla Plus KKS 1.7.2 实测 SkinPlus 主贴图、法线绑定回读。|
 |095|ScenePlayer|通过|通过|ScenePlayer 在 4 秒相机测试卡调用播放、停止归零与跳至 1 秒通过，未验完整窗口与场景管理。|
@@ -123,14 +123,14 @@
 |117|[KK/KKS] CloXray - X-Ray Womb & Reactive Liquid|候选|待复验|文件已核，待实际操作|
 |118|MMD Director|通过|通过|MMD Director 与 CharaAnime 初始化、区间、前进一帧、回退一秒、限制和归零通过，未加载外部 VMD。|
 |119|饰品位置调整|跳过|跳过|Acc Mover 仅适用于主游戏角色编辑器。|
-|120|BreastPhysicsController|候选|待复验|文件已核，待实际操作|
+|120|BreastPhysicsController|下一批|待复验|文件已核，待实际操作|
 |121|VN Game Engine (VNGE)  release|通过|通过|VNGE 45.2 实例计时器单次触发、释放和取消通过。|
 |122|BepisPlugins ( BGMLoader , ColorCorrector , ExtendedSave , Screencap , Sideloader , SliderUnlocker )|暂缓|待复验|文件已核，待实际操作|
 |123|时间轴与视频导出|通过|通过|Timeline 定位和复原、VideoExport 2.1.1 内置抓帧成功，得到 1920×1080 非空帧。未核完整视频及逐帧显隐同步。|
 |124|ClothingStateMenu|跳过|跳过|两个组件均限定游戏本体进程，跳过 Studio 加载。|
 |125|额外操作轴 PLUS|通过|通过|58 项检查通过，包括右下角操作轴、选择与撤销、两项 F1 中文和恢复。|
 |126|姿势插值|暂缓|待复验|已撤回。插值采样后 FK/IK、分组、表情和暂停状态综合恢复检查失败。共存时两次启动报 Timeline 空引用，撤回后一次未复现，因果未证。|
-|127|Mune Restoration Plugin|候选|待复验|文件已核，待实际操作|
+|127|Mune Restoration Plugin|下一批|待复验|文件已核，待实际操作|
 |128|批量材质编辑|通过|通过|R3 修复空筛选组扩大命中、复制队列反写及角色复制返回值丢失。道具和角色实测读取正确，队列及 ME 保存值保持原样。|
 |129|ExpressionControl (v0.3.0)|通过|通过|已适配嘴型与开度独立锁定，扰动和恢复通过。已部署 29 条翻译，未逐屏验。|
 |130|Light Settings (v1.3.0)|通过|通过|Light Settings 1.3.0.11 本地修复。空场景与三灯保存、独立冷读、13 个中文标题、下拉框与强度回调。|
@@ -151,16 +151,16 @@
 |145|法线贴图修复|通过|通过|KKUTSitem 的 NormalMap 空槽补图和已有图保留通过。当前场景未覆盖 BumpMap 或 KKUSS，未比较最终像素。|
 |146|KoikDaisy Essentials v1.0|跳过|待复验|文件已核，待实际操作|
 |147|Light Toggler (v1.0.0)|通过|通过|Light Toggler 1.0.0.12 本地修复。快速切选、三层分组、内嵌灯、KLS 刷新、中文开关、保存和冷读。|
-|148|WTFix (WhatTheFix)|下一批|待复验|文件已核，待实际操作|
+|148|WTFix (WhatTheFix)|通过|通过|自造旧规则两次转换衣装第 2 槽，另 19 槽不变。未测第三方 GUID 与实际材质迁移。 F1 中文实显 2 项。|
 |149|SexFaces|暂缓|待复验|文件已核，待实际操作|
 |150|角色叠加纹理|通过|通过|通过实际导入协程写入面部与上衣，两者均 4096/4096 像素匹配，含透明和半透明。|
 |151|NightDarkener 1.3|暂缓|待复验|文件已核，待实际操作|
 |152|KKS_CrossFader|跳过|跳过|普通版仅支持游戏本体，VR 版只支持 VR 进程，Studio 跳过。|
-|153|Grey Mesh Exporter|下一批|待复验|文件已核，待实际操作|
+|153|Grey Mesh Exporter|通过|通过|导出改为左 Ctrl 加小键盘减号。修复 F1 无设置，实测打开关闭与临时立方体导出，FBX 含顶点和面索引。 F1 中文实显 8 项。|
 |154|表情预设|通过|通过|临时表情预设眼嘴开度应用、释放与恢复通过，未验序列和持久化。|
 |155|Az Debug|通过|通过|AZ Debug 材质主贴图和线宽读写。未核对所有可视化模式。|
 |156|EZ Lights|通过|通过|EZ Lights 修复版已装。中键打开聚光灯面板，调整颜色、强度，保留范围 123.5，关闭后恢复目标线。 F1 中文设置实显 1 项。|
-|157|StripTease2 Lite|下一批|待复验|文件已核，待实际操作|
+|157|StripTease2 Lite|通过|通过|Lite 读回两帧三角形形变数据，合并不影响对照录制且拒绝越界帧。未验可见衣物回放。|
 |158|相机景深与雾效槽|通过|通过|通过景深、雾色和显隐的独立内存槽保存及回读，恢复原数据。未测整个场景跨进程重载。|
 |159|DragDoll PLUS|通过|通过|0.2.42 本机修复；已装版 175/175。连续撤销、呼吸、改肩及 Timeline 保护，中文配置实显。进程内指针。|
 |160|AntiGravity V2.1|通过|通过|AntiGravity 指定部位受力、释放与解算输入恢复通过。|
@@ -185,7 +185,7 @@
 |179|PoseLibrary|通过|通过|检索姿势并解码预览 PNG；未验应用。|
 |180|TOHYK|通过|通过|TOHYK 对所选道具清除位置、旋转和缩放，原生撤销重做及状态恢复通过。 F1 中文实显 35 项。|
 |181|Compositor|通过|通过|合成器 16×8 RGBA 像素对照通过，含曝光、旁路、图层换序和内存工作流重建。 F1 中文设置实显 9 项。|
-|182|ColliderSound|候选|待复验|待定位及复核|
+|182|ColliderSound|下一批|待复验|待定位及复核|
 |183|Box Select|通过|通过|框选插件处理真实角色 FK，扩选、缩选、重复、清空和恢复通过。 F1 中文实显 1 项。|
 |184|CardImageReplacer|暂缓|待复验|待定位及复核|
 |185|KK Log-Based Mod Conflict Manager|暂缓|待复验|待定位及复核|
@@ -232,10 +232,10 @@
 |226|Life hack for animators (Timeline & KKPE Advance mode)|跳过|待复验|待定位及复核|
 |227|成片效果捕获|跳过|跳过|按无 ReShade 的制作规则保留停用。KKReshade.addon 在盘，主程序未加载，未验收效果捕获。|
 |228|网格编辑与退出异常|通过|通过|修复形变编辑器相机控制引用失效。切换两名角色、失效项后禁用及恢复相机通过，两次退出没有旧空引用。未验手动画笔。|
-|229|Runtime Unity Editor - Debugging and Modding Tool|下一批|待复验|待定位及复核|
-|230|ConfigurationManager|下一批|待复验|待定位及复核|
-|231|BetterPenetration|候选|待复验|待定位及复核|
-|232|RopeThis|候选|待复验|待定位及复核|
+|229|Runtime Unity Editor - Debugging and Modding Tool|通过|通过|对象浏览器和 Inspector 定位同一临时 Transform，关闭后清理。|
+|230|ConfigurationManager|通过|通过|F1 打开、筛选、展开网格导出器并恢复原搜索和显隐。|
+|231|BetterPenetration|下一批|待复验|待定位及复核|
+|232|RopeThis|下一批|待复验|待定位及复核|
 |233|BepInEx - plugin loader|暂缓|待复验|待定位及复核|
 |234|AnimQuickPause|跳过|待复验|待定位及复核|
 |235|StudioVoice|通过|通过|StudioVoice 时间轴音量插值至 0.35 并恢复。无活动音源，未测口型。新增 24 条配置译文及 3 条操作译文，操作按钮未逐屏核实。 F1 中文实显 8 项。|
@@ -260,7 +260,7 @@
 |254|Anisotropic Morph|通过|通过|形变插件在临时节点的线性弹簧位移、复位通过。按实际配置键核对中文名，未核对全部说明或角色动态表现。 F1 中文实显 59 项。|
 |255|CheatTools - Trainer for games by Illusion/Illgames|暂缓|待复验|待定位及复核|
 |256|人物与衣装覆盖图|通过|通过|皮肤和服装开关、隐藏底图与恢复通过，原图字节、开关和服装坐标复核一致。|
-|257|ComponentUtil|下一批|待复验|待定位及复核|
+|257|ComponentUtil|通过|通过|组件面板选中临时聚光灯并列出属性，关闭后移除灯光。 F1 中文实显 11 项。|
 |258|VideoExport v1.9.9 历史分支|跳过|待复验|待定位及复核|
 |259|IllusionMods GitGoon 镜像与 GitHub 上游|跳过|待复验|待定位及复核|
 |260|StudioItemIK (v0.2.0)|通过|通过|24 骨链道具末端三段 IK 跟随目标，骨长保持，移除和清理通过。 F1 中文实显 2 项。|
@@ -274,14 +274,14 @@
 |268|Studio Node Tweaks|通过|通过|节点调整 1.2。修正提示框出界，复验四角、脉动、中文提示、选择切换和左右手 IK 高亮恢复。|
 |269|KineMod|跳过|待复验|待定位及复核|
 |270|SkinEffects - Additional Skin Effects mod|通过|通过|脸和身体汗水等级联动及复原。13 个配置项仅在主游戏注册，Studio 无对应 F1 项。|
-|271|HeightBar - Measure height and width|下一批|待复验|待定位及复核|
+|271|HeightBar - Measure height and width|跳过|跳过|仅角色编辑器可用，跳过 Studio 验收。|
 |272|BepInEx.SplashScreen - Loading Progress Splash Screen|暂缓|待复验|待定位及复核|
 |273|KKRagdollRevamp|暂缓|待复验|待定位及复核|
 |274|DynamicBoneDistributionEditor (DBDE)|通过|通过|衣装动态骨重力、重开绑定与恢复通过，未验分布曲线。|
 |275|RealPOV (Koikatu Studio VR Fix Fork)|跳过|待复验|待定位及复核|
 |276|FK Node Hider|通过|通过|角色身体 FK 控制点及连接线的隐藏和恢复通过。 F1 中文实显 1 项。|
 |277|StudioItemSkeleton|通过|通过|FK 骨架线跟随旋转，截图前隐藏、截图后恢复。核对绘制顶点，未核对成图像素。 F1 中文实显 1 项。|
-|278|Butt Physics Editor|候选|待复验|待定位及复核|
+|278|Butt Physics Editor|下一批|待复验|待定位及复核|
 |279|TimelineVoiceControl|通过|通过|时间轴三类语音轨道与角色匹配，单轨、多轨取值及 XML 往返通过。静音载入语音，停止后立即释放引用，三帧后停止播放。|
 |280|Illusion BetterColorPicker|通过|通过|取色器黑、白和中间色 LUT 校正及 1 项 F1 中文实显。未测物理屏幕取色。|
 |281|PregnancyPlus（准确版本与保存维护说明）|暂缓|待复验|待定位及复核|
@@ -289,16 +289,16 @@
 |283|LiquidShader + LiquidShaderWobble|通过|通过|临时圆柱液位 0.42，移动触发摆动，静止后衰减。|
 |284|MakerAccessorySlotNumbers|暂缓|待复验|待定位及复核|
 |285|AutoTranslator|暂缓|待复验|待定位及复核|
-|286|PictureInPicture|下一批|待复验|待定位及复核|
-|287|RemoveToRecycleBin|下一批|待复验|待定位及复核|
+|286|PictureInPicture|通过|通过|画中画相机注册、图片显示、模拟面板选源、预览渲染、关闭与清理通过。 F1 中文实显 3 项。|
+|287|RemoveToRecycleBin|通过|通过|以专用 PNG 调用回收钩子，从系统回收站复制回测试目录，SHA-256 与原文件一致。未删用户文件。|
 |288|IllusionSFW|跳过|待复验|待定位及复核|
 |289|Unity Projectors|通过|通过|投影器工具验证真实投影器显隐、线框回调注册及临时对象清理。未评判线框画质。 F1 中文设置实显 1 项。|
-|290|Studio Bust Adjuster|候选|待复验|待定位及复核|
+|290|Studio Bust Adjuster|下一批|待复验|待定位及复核|
 |291|GeBoPlugins（KKS翻译配套合集）|暂缓|待复验|待定位及复核|
 |292|Studio Skin Color Control|通过|通过|临时角色主肤色修改、回读与恢复。|
 |293|Pregnancy mod|暂缓|待复验|待定位及复核|
 |294|KKPRim Controller|通过|通过|KKP 边缘光八项参数在 Unity 与材质编辑器中回读并恢复。 F1 中文设置实显 10 项。|
-|295|Videoplate|下一批|待复验|待定位及复核|
+|295|Videoplate|通过|通过|修正可定位视频自动暂停落在中间帧的问题。24 fps 色块视频从红色第 0 帧起播，绿色第 32 帧暂停，单步到 33，停止回到 0。未验透明轨或网络流。 F1 中文实显 14 项。|
 |296|Split Eyebrows Head 1.0 与 MaterialEditor|通过|通过|拆眉头模可独立调左右眉颜色，恢复原头模。首轮 Blink 越界 3 次，补丁复测未再出现。|
 |297|Manual Piston Extravaganza|暂缓|待复验|待定位及复核|
 |298|ShadowColorSwapper|通过|通过|阴影颜色替换保留已编辑项，强制替换可覆盖，结束后恢复。 F1 中文设置实显 6 项。|
