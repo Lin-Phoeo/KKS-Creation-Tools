@@ -1,0 +1,26 @@
+[
+  {
+    "pluginGuid": "ziglo.EZLights",
+    "kind": "category",
+    "section": null,
+    "settingKey": null,
+    "source": "Light Panel",
+    "value": "灯光面板"
+  },
+  {
+    "pluginGuid": "ziglo.EZLights",
+    "kind": "setting",
+    "section": "Light Panel",
+    "settingKey": "Middle Click Opens Light Panel",
+    "source": "Middle Click Opens Light Panel",
+    "value": "中键打开灯光面板"
+  },
+  {
+    "pluginGuid": "ziglo.EZLights",
+    "kind": "description",
+    "section": "Light Panel",
+    "settingKey": "Middle Click Opens Light Panel",
+    "source": "Middle-click a light in the workspace list to open a small window with its most used settings, instead of selecting it and using the manipulate panel.",
+    "value": "在工作区列表中用鼠标中键单击灯光，即可在光标附近调整常用参数，无需先选中灯光再打开操作面板。"
+  }
+]

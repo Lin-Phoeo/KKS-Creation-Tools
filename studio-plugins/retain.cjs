@@ -4,6 +4,13 @@ const out=__dirname;
 const game=fs.realpathSync(process.argv[3]);
 const sha=b=>crypto.createHash("sha256").update(b).digest("hex");
 const input=[
+"plugin-batch-20261215-07/controls/Controls.cs",
+"plugin-batch-20261215-07/fx/FxChecks.cs",
+"plugin-batch-20261215-07/ez/EzChecks.cs",
+"plugin-batch-20261215-07/ez/build/PatchEZLights.cs",
+"plugin-batch-20261215-07/ez/terms.json",
+"plugin-batch-20261215-07/fx/terms.json",
+"plugin-batch-20261215-07/accessory/AccessoryChecks.cs",
 "plugin-intake-20261214/wave4/character-ui/source/ExpressionMouthOpenLockFix.cs",
 "plugin-intake-20261214/click-skirts/helper-fix/StateRepair.cs",
 "plugin-intake-20261214/radial-shallty/timeline-fix/TimelineFix.cs",
@@ -27,7 +34,7 @@ const input=[
 "plugin-batch-20261215-05/GalateaChecks.cs",
 "plugin-batch-20261215-06/clothing/ClothingChecks.cs",
 "plugin-batch-20261215-06/stage/BepInEx/Translation/zh-CN/Text/Plugins/KKS_PseudoMakerExtras/0000_Extras-20261215.zh-CN.txt"];
-for(const i of ["","-02","-03","-04","-05","-06"]){
+for(const i of ["","-02","-03","-04","-05","-06","-07"]){
   const prefix="plugin-batch-20261215"+i+"/";
   for(const f of ["BatchHarness.cs","Checks.cs","BatchHarness.csproj"])if(fs.existsSync(path.join(root,"records",prefix+f)))input.push(prefix+f);
 }

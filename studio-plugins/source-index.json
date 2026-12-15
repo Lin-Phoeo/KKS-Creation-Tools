@@ -1,5 +1,47 @@
 [
   {
+    "local": "records/plugin-batch-20261215-07/controls/Controls.cs",
+    "retained": "source/plugin-batch-20261215-07/controls/Controls.cs",
+    "localSHA": "a621c5b7f08efd53da47e6ea72b4622cca4226fa80780b51ea7b508163a99121",
+    "retainedSHA": "b1407774635e348033a1d265d92f2e2d57be49d0152fdab9f9d078eaf704d773"
+  },
+  {
+    "local": "records/plugin-batch-20261215-07/fx/FxChecks.cs",
+    "retained": "source/plugin-batch-20261215-07/fx/FxChecks.cs",
+    "localSHA": "288760a2a624ee30c60b0b7486c860cc1f63b64b9b18a06bd7d28269048946a3",
+    "retainedSHA": "04cc6b3d74e3970e0d3b54ab1e4dbd6e14fa96f55e614ad65163973ca4a0575d"
+  },
+  {
+    "local": "records/plugin-batch-20261215-07/ez/EzChecks.cs",
+    "retained": "source/plugin-batch-20261215-07/ez/EzChecks.cs",
+    "localSHA": "40992601d2a86a91b9f2aff79a405db483f68d73d5b1c27ccf0b4980890a7a46",
+    "retainedSHA": "40404be9b42ae47ede5281e245e31dae979f7f9240f45ea767ed68bff814ebdb"
+  },
+  {
+    "local": "records/plugin-batch-20261215-07/ez/build/PatchEZLights.cs",
+    "retained": "source/plugin-batch-20261215-07/ez/build/PatchEZLights.cs",
+    "localSHA": "3765e96f74d097bbae0dc24581556823ed774713c100c2b6812cd04b5ef32a5d",
+    "retainedSHA": "545edee05dc84c6b8e755a00f41a216f8aa9d4c4af3724d319c37bc6d2587421"
+  },
+  {
+    "local": "records/plugin-batch-20261215-07/ez/terms.json",
+    "retained": "source/plugin-batch-20261215-07/ez/terms.json",
+    "localSHA": "a61391f8a9831c4c7732e421ac0de547314ac965a043c4ad3d84fa1238d7a1f0",
+    "retainedSHA": "664e9b36d62fbf92da44491840ba362235142d825705f41a1ceb8d301e0ddafe"
+  },
+  {
+    "local": "records/plugin-batch-20261215-07/fx/terms.json",
+    "retained": "source/plugin-batch-20261215-07/fx/terms.json",
+    "localSHA": "cb393fdcf2e883a5db6175ea95b84ab252b32f581a7e436cc95a0190f961d705",
+    "retainedSHA": "70a16b71794dc000730758829b59fb230d4515c322717eff1592b8709bcac6c7"
+  },
+  {
+    "local": "records/plugin-batch-20261215-07/accessory/AccessoryChecks.cs",
+    "retained": "source/plugin-batch-20261215-07/accessory/AccessoryChecks.cs",
+    "localSHA": "208aac2c958b4237744d418833134199a1d8bbc86fc37b68285ba788aaa671e7",
+    "retainedSHA": "208aac2c958b4237744d418833134199a1d8bbc86fc37b68285ba788aaa671e7"
+  },
+  {
     "local": "records/plugin-intake-20261214/wave4/character-ui/source/ExpressionMouthOpenLockFix.cs",
     "retained": "source/plugin-intake-20261214/wave4/character-ui/source/ExpressionMouthOpenLockFix.cs",
     "localSHA": "ea2a848737e5a44e2437543e8b7f8924b3cd9f608d215b502f1d8b3516eb532c",
@@ -244,5 +286,23 @@
     "retained": "source/plugin-batch-20261215-06/BatchHarness.csproj",
     "localSHA": "b765adb98afbeaef8b4158c753efe5c8da9291064a2dd9760d02d14af975f9ff",
     "retainedSHA": "5e900f59821c929dbb6984aff327c532cc2ac780983bfd34b1d7af65d42ca844"
+  },
+  {
+    "local": "records/plugin-batch-20261215-07/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261215-07/BatchHarness.cs",
+    "localSHA": "0275f6babc53c47a57ece64913ad26f78191858836210acaa2481578deaf47d5",
+    "retainedSHA": "d0d87d5e564b1c00a0ef2b5923cd8db087737437ba1c8191f2397872f8b22ee5"
+  },
+  {
+    "local": "records/plugin-batch-20261215-07/Checks.cs",
+    "retained": "source/plugin-batch-20261215-07/Checks.cs",
+    "localSHA": "81fccd78e96dd0afb2199c2e1014fa8d1d4b8a60b3deb32ec46b72ddf0237009",
+    "retainedSHA": "5837cb940fbe7879a313905a1f8eba5009a1aac9f199f8530e27fc26f7f1f128"
+  },
+  {
+    "local": "records/plugin-batch-20261215-07/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261215-07/BatchHarness.csproj",
+    "localSHA": "8b0c40652c193f1d7651e031721bc27f83209bcb09dab3244bc33e83dfad1966",
+    "retainedSHA": "611a53a68a384d95894d8889b9fffa7f3167a3754bdb09700abf08fe259adcae"
   }
 ]
