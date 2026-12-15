@@ -1,5 +1,47 @@
 [
   {
+    "local": "records/plugin-batch-20261216-12/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261216-12/BatchHarness.cs",
+    "localSHA": "cb0a3b94cc352e2c6d37e0d99a2897402969366101e11d77e58da9362918845a",
+    "retainedSHA": "4acf498f024581c6d93db8e64d8646e2d674c484f4fe9d04342a6fc6e1182617"
+  },
+  {
+    "local": "records/plugin-batch-20261216-12/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261216-12/BatchHarness.csproj",
+    "localSHA": "9e9bf91b03fae70e6c9abcd2f7fe8816d9754e94ae66c30f7370114c00c9582f",
+    "retainedSHA": "846da9bac76d07037fa0fc62afaa8cb9d182c92c04f74a75951e2687d09b8f3b"
+  },
+  {
+    "local": "records/plugin-batch-20261216-12/Checks.cs",
+    "retained": "source/plugin-batch-20261216-12/Checks.cs",
+    "localSHA": "515cf12111283868a485f39202ca9e7b7720e6521774a7ea3b7a0aed287b17e3",
+    "retainedSHA": "9826ca45a6567890f710ee0061389206902b6ed14edfb740caa75d09da360160"
+  },
+  {
+    "local": "records/plugin-batch-20261216-12/Extras.cs",
+    "retained": "source/plugin-batch-20261216-12/Extras.cs",
+    "localSHA": "c65b1dd6ad091066ecd194d2565923a6aefe0a4683e5291d1d528a314ed462ca",
+    "retainedSHA": "bde2c067cff971652bad86e22c421f6e82f45f10abf55b856eea73abf10bf177"
+  },
+  {
+    "local": "records/plugin-batch-20261216-12/camera/CameraChecks.cs",
+    "retained": "source/plugin-batch-20261216-12/camera/CameraChecks.cs",
+    "localSHA": "a2498dc8ab6772c16b02f67ff55e4e1dd1ccd4df602acfcedfa84b46f135dd87",
+    "retainedSHA": "5d5b07ef9b88ede03069346c05abb09e70bb9614a73274fa263d01bf1af9e1d2"
+  },
+  {
+    "local": "records/plugin-batch-20261216-12/camera/bindings.json",
+    "retained": "source/plugin-batch-20261216-12/camera/bindings.json",
+    "localSHA": "15a5b584b06ca18e5111d913f60a9d65489dd80dfb8c2a2bad566bf96c4e0cd5",
+    "retainedSHA": "c2045c75e41613691b51a8a14305c4454ba292dc229f7bf33ddb459433e32f98"
+  },
+  {
+    "local": "records/plugin-batch-20261216-12/terms.json",
+    "retained": "source/plugin-batch-20261216-12/terms.json",
+    "localSHA": "3cf182f5ce7d7f813528d51836b6b2f01f5bce4cafe61200c843048ab175c0e8",
+    "retainedSHA": "f89cd7a102ae42735447096bf83541b1aff0aa9e0a48f169f427bd76333ce972"
+  },
+  {
     "local": "records/plugin-batch-20261216-11/BatchHarness.cs",
     "retained": "source/plugin-batch-20261216-11/BatchHarness.cs",
     "localSHA": "e1d5d7b5cf372cef230c0cffaad9f67a850ecad237d78f9d9727865e4e253951",

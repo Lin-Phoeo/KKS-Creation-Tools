@@ -14,6 +14,7 @@
 |BepInEx/plugins/Codex.ShoeQuickZh.dll|2|007, 008|a51970fde0be17edfa385a1e8ca6bb52d804e6267dba9e50889d4f4500c81d6c|
 |BepInEx/plugins/KKS_QuickAccessBox.dll|2|080, 249|97be6ff5d662a3a341a3bd058d316aff7824b13733b1247c15509abb9af08200|
 |BepInEx/plugins/ziglo_StudioFixes_KKS.dll|2|104, 131|98153465951a6c76de5d86efd2e7fcc7fdcc4abe430561ff5efacd6c9f99248a|
+|BepInEx/plugins/RSkoi_ComponentUtil.KKS.dll|2|141, 283|38f4927dfb0ff0fcebc35d312f547a7c436c6f9af71cf1274b35184042bc2392|
 |BepInEx/plugins/KoikatsuSunshineLightingSuite/KoikatsuSunshineLightingSuite.dll|2|147, 171|5ad109be818b63c6797d8abbe8392ce7c9abc1cbc69f21cd22e7ea61fc0baa5a|
 |BepInEx/plugins/OverlayMods/KKS_OverlayMods.dll|2|150, 256|1b662467a4c5c5be062e3c64c56eeb33555b92011a987e2bda0f44e1fcd93bd4|
 |BepInEx/plugins/KKSABMX.dll|2|159, 266|fb0e1fa924a1545458ac71cf1e6f1eeb58cab9267a06cefa374ed313bc7526e1|
