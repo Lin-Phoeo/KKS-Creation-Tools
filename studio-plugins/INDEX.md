@@ -9,14 +9,14 @@
 |003|kPlug|跳过|待复验|文件已核，待实际操作|
 |004|KK CustomFluid|跳过|待复验|文件已核，待实际操作|
 |005|KKS Studio Effect Presets|通过|通过|系统菜单预设按钮可见可点，中文范围开关、保存与重读、四种范围及恢复。Yuppi 关闭辉光显示。|
-|006|工作室换装编辑|下一批|待复验|文件已核，待实际操作|
+|006|工作室换装编辑|通过|通过|仅验现装 Free 派生兼容组件 Dress-Up 1.11.9.2 与 Make-Up 1.0.3.2。共享上衣颜色与脸部参数改动恢复通过。未安装 PLUS 2.2.14。|
 |007|KKS Shoe Angle|通过|通过|左鞋 5°、右鞋不动、复原原网格，动态中文与 F1 六项，快速取消选择和重选。|
 |008|KKS Scene Quick|通过|通过|快捷入口字形、角色显隐与场景树同步、物件回调、隐藏父级与恢复、F1 八项。|
 |009|KKS Scene Browser|通过|通过|场景浏览器 0.7.18。改善搜索框对比度，验证排序、筛选、空结果、清空、关闭及用户数据恢复。|
 |010|KKS KKPE Deform|通过|通过|同值缩放登记、仅本角色清理及恢复通过，未验真实形变。|
 |011|J694 Binding Restore|跳过|待复验|文件已核，待实际操作|
 |012|KKS Dan Manual|候选|待复验|文件已核，待实际操作|
-|013|半脱衣物控制|下一批|待复验|文件已核，待实际操作|
+|013|半脱衣物控制|通过|通过|修正左右方向，隐藏左袜后只保留右腿网格。还原后索引及原网格一致，F1 中文 9/9。未覆盖不可读的鞋网格。|
 |014|同名骨骼保护|通过|通过|装入同名骨骼保护并改为直接定位 KKS 类型。四类衣物保留原同名骨，独有骨与衬衫路径通过。真实场景同步 9 次。另有旧空引用数据，未修复。|
 |015|Studio Decensor|跳过|待复验|文件已核，待实际操作|
 |016|Body Data Clipboard Pro|跳过|待复验|文件已核，待实际操作|
@@ -34,8 +34,8 @@
 |028|Az.Shader.Blur|候选|待复验|文件已核，待实际操作|
 |029|MaterialEditor.Skybox|候选|待复验|文件已核，待实际操作|
 |030|KKLT|跳过|待复验|文件已核，待实际操作|
-|031|Az.Shader.Fur|候选|待复验|文件已核，待实际操作|
-|032|Az.Shader.Matcap|候选|待复验|文件已核，待实际操作|
+|031|Az.Shader.Fur|下一批|待复验|文件已核，待实际操作|
+|032|Az.Shader.Matcap|下一批|待复验|文件已核，待实际操作|
 |033|AZ 标准材质|通过|通过|KKS 5.6.0 原包未改。双角色共 55 个可见材质槽支持 AZ，皮肤抽查阴影强度 1。材质编辑器已读到中文“阴影强度”。|
 |034|Az.Shader.StandardMigrationToV5|候选|待复验|文件已核，待实际操作|
 |035|MMManager|暂缓|待复验|旧路径未找到原包|
@@ -63,10 +63,10 @@
 |057|ADV Scene Editor|暂缓|待复验|文件已核，待实际操作|
 |058|GetTapped|跳过|待复验|文件已核，待实际操作|
 |059|jim60105 KKS工具组|暂缓|待复验|文件已核，待实际操作|
-|060|Particle Editor|候选|待复验|文件已核，待实际操作|
+|060|Particle Editor|下一批|待复验|文件已核，待实际操作|
 |061|MadEvil|暂缓|待复验|文件已核，待实际操作|
 |062|Pandaman MatCap Stockings|候选|待复验|文件已核，待实际操作|
-|063|xukmi FX Shaders|候选|待复验|文件已核，待实际操作|
+|063|xukmi FX Shaders|下一批|待复验|文件已核，待实际操作|
 |064|HarvexARC MatCap Shader|候选|待复验|文件已核，待实际操作|
 |065|MaterialEditor.Misc|跳过|待复验|文件已核，待实际操作|
 |066|Siroari Pose Animation No.02 Free Edition|跳过|待复验|文件已核，待实际操作|
@@ -109,7 +109,7 @@
 |103|KK_Plugins ( MaterialEditor , UncensorSelector , Subtitles , FKIK , ItemBlacklist, Profile , etc. )|暂缓|待复验|文件已核，待实际操作|
 |104|工作室易用性修正|通过|通过|工作区实际生成 12 行，角色、物品、灯光的可见性图标使用对应颜色。|
 |105|[Audio] The Bird of Hermes|候选|待复验|文件已核，待实际操作|
-|106|Studio Pseudo Maker|下一批|待复验|文件已核，待实际操作|
+|106|Studio Pseudo Maker|通过|通过|上衣主色写入后 Vanity 读回一致，恢复成功。首轮测试误用了饰品槽，复验已改为衣物参数。|
 |107|Vanity Studio - Character Editor|跳过|待复验|文件已核，待实际操作|
 |108|Drag-Resize Windows|通过|通过|拖动调整窗口大小 1.5.0。验证三列联动、尺寸下限、画框锁宽、尺寸读回和原配置恢复。中文覆盖 16 个配置名称和说明，实显抽查 4 项。|
 |109|RenameStuff|通过|通过|原样确认与取消、两件物品和角色改名、撤销重做、中文与空格逐字核验、场景重载。|
@@ -127,7 +127,7 @@
 |121|VN Game Engine (VNGE)  release|候选|待复验|文件已核，待实际操作|
 |122|BepisPlugins ( BGMLoader , ColorCorrector , ExtendedSave , Screencap , Sideloader , SliderUnlocker )|暂缓|待复验|文件已核，待实际操作|
 |123|时间轴与视频导出|通过|通过|Timeline 定位和复原、VideoExport 2.1.1 内置抓帧成功，得到 1920×1080 非空帧。未核完整视频及逐帧显隐同步。|
-|124|ClothingStateMenu|下一批|待复验|文件已核，待实际操作|
+|124|ClothingStateMenu|跳过|跳过|两个组件均限定游戏本体进程，跳过 Studio 加载。|
 |125|额外操作轴 PLUS|通过|通过|58 项检查通过，包括右下角操作轴、选择与撤销、两项 F1 中文和恢复。|
 |126|姿势插值|暂缓|待复验|已撤回。插值采样后 FK/IK、分组、表情和暂停状态综合恢复检查失败。共存时两次启动报 Timeline 空引用，撤回后一次未复现，因果未证。|
 |127|Mune Restoration Plugin|候选|待复验|文件已核，待实际操作|
@@ -159,7 +159,7 @@
 |153|Grey Mesh Exporter|候选|待复验|文件已核，待实际操作|
 |154|表情预设|通过|通过|临时表情预设眼嘴开度应用、释放与恢复通过，未验序列和持久化。|
 |155|Az Debug|候选|待复验|文件已核，待实际操作|
-|156|EZ Lights|候选|待复验|文件已核，待实际操作|
+|156|EZ Lights|下一批|待复验|文件已核，待实际操作|
 |157|StripTease2 Lite|候选|待复验|文件已核，待实际操作|
 |158|相机景深与雾效槽|通过|通过|通过景深、雾色和显隐的独立内存槽保存及回读，恢复原数据。未测整个场景跨进程重载。|
 |159|DragDoll PLUS|通过|通过|0.2.42 本机修复；已装版 175/175。连续撤销、呼吸、改肩及 Timeline 保护，中文配置实显。进程内指针。|
@@ -184,12 +184,12 @@
 |178|MeinaForge Full|暂缓|待复验|待定位及复核|
 |179|PoseLibrary|通过|通过|检索姿势并解码预览 PNG；未验应用。|
 |180|TOHYK|候选|待复验|待定位及复核|
-|181|Compositor|候选|待复验|待定位及复核|
+|181|Compositor|下一批|待复验|待定位及复核|
 |182|ColliderSound|候选|待复验|待定位及复核|
 |183|Box Select|候选|待复验|待定位及复核|
 |184|CardImageReplacer|暂缓|待复验|待定位及复核|
 |185|KK Log-Based Mod Conflict Manager|暂缓|待复验|待定位及复核|
-|186|Accessory Lights 角色卡点光源|候选|待复验|待定位及复核|
+|186|Accessory Lights 角色卡点光源|下一批|待复验|待定位及复核|
 |187|KoiLM - Koikatsu List & Manager (v1.2.1)|暂缓|待复验|待定位及复核|
 |188|KKAFIO 2.0.1|暂缓|待复验|待定位及复核|
 |189|Auto Uploader App|暂缓|待复验|待定位及复核|
@@ -212,7 +212,7 @@
 |206|Aligned Placement Helper|候选|待复验|待定位及复核|
 |207|大型人物卡筛选|通过|通过|43 条筛选窗口文本中文化，运行时读取三种中文目录选项。354 张有效卡按文件名命中 2 张，无匹配为 0，清空后恢复 354 张。未逐项看屏。|
 |208|KKS DLL String Extractor|暂缓|待复验|待定位及复核|
-|209|Pseudo Maker Extras|下一批|待复验|待定位及复核|
+|209|Pseudo Maker Extras|通过|通过|现装 1.3.0 已加载。选中角色、虎牙开关及还原通过，新增 21 条中文词条，未逐项实显。|
 |210|KK Cards Classifier|暂缓|待复验|待定位及复核|
 |211|KK Timeline Detector|暂缓|待复验|待定位及复核|
 |212|KKS Studio Default Data|跳过|待复验|待定位及复核|
@@ -225,7 +225,7 @@
 |219|分辨率与抗锯齿|通过|通过|图形设置的像素光源数量与抗锯齿切换后恢复原值，未改日常分辨率。|
 |220|帧率与内存监测|通过|通过|帧率浮窗已显示中文帧耗时和内存，保留小键盘 6 及默认关闭设置。未测逐插件耗时。|
 |221|Advanced Accessories Menu|候选|待复验|待定位及复核|
-|222|Advanced Loader|下一批|待复验|待定位及复核|
+|222|Advanced Loader|通过|通过|从原生卡读取 20 个饰品槽，当前衣装字节未变；未验证整卡覆盖。|
 |223|StudioExtraMoveAxis|跳过|待复验|待定位及复核|
 |224|第一人称相机|候选|待复验|待定位及复核|
 |225|[Library] TextureFactory|跳过|待复验|待定位及复核|
@@ -264,12 +264,12 @@
 |258|VideoExport v1.9.9 历史分支|跳过|待复验|待定位及复核|
 |259|IllusionMods GitGoon 镜像与 GitHub 上游|跳过|待复验|待定位及复核|
 |260|StudioItemIK (v0.2.0)|候选|待复验|待定位及复核|
-|261|Stiletto (high heels plugin)|下一批|待复验|待定位及复核|
+|261|Stiletto (high heels plugin)|通过|通过|鞋高 0.025 使角色根部相应上移并恢复；未验全部高跟鞋。|
 |262|AnimationLoader|候选|待复验|待定位及复核|
 |263|DragAndDrop|候选|待复验|待定位及复核|
-|264|CharacterReplacer|下一批|待复验|待定位及复核|
-|265|ClothCycler|下一批|待复验|待定位及复核|
-|266|ABMX (Advanced Bone Modifier eXtended)|下一批|待复验|待定位及复核|
+|264|CharacterReplacer|跳过|跳过|限定游戏本体进程，跳过 Studio 加载。|
+|265|ClothCycler|通过|通过|衣物循环回调与槽位隔离、恢复通过。沿用用户原设置 Enabled=false，未启用双击交互。|
+|266|ABMX (Advanced Bone Modifier eXtended)|通过|通过|左手 X 缩放到 1.04，实测轴向缩放、修改器清理及恢复通过。|
 |267|材质参数剪贴板|通过|通过|修复 ME5 剪贴板内存记录漏向量、立方体贴图和投影数据，独立副本与仅向量入列回读通过。未扩展磁盘交换格式。 F1 中文设置 5/5 已实显。|
 |268|Studio Node Tweaks|通过|通过|节点调整 1.2。修正提示框出界，复验四角、脉动、中文提示、选择切换和左右手 IK 高亮恢复。|
 |269|KineMod|跳过|待复验|待定位及复核|
@@ -292,16 +292,16 @@
 |286|PictureInPicture|候选|待复验|待定位及复核|
 |287|RemoveToRecycleBin|候选|待复验|待定位及复核|
 |288|IllusionSFW|跳过|待复验|待定位及复核|
-|289|Unity Projectors|候选|待复验|待定位及复核|
+|289|Unity Projectors|下一批|待复验|待定位及复核|
 |290|Studio Bust Adjuster|候选|待复验|待定位及复核|
 |291|GeBoPlugins（KKS翻译配套合集）|暂缓|待复验|待定位及复核|
 |292|Studio Skin Color Control|候选|待复验|待定位及复核|
 |293|Pregnancy mod|暂缓|待复验|待定位及复核|
-|294|KKPRim Controller|候选|待复验|待定位及复核|
+|294|KKPRim Controller|下一批|待复验|待定位及复核|
 |295|Videoplate|候选|待复验|待定位及复核|
 |296|Split Eyebrows Head 1.0 与 MaterialEditor|候选|待复验|待定位及复核|
 |297|Manual Piston Extravaganza|暂缓|待复验|待定位及复核|
-|298|ShadowColorSwapper|候选|待复验|待定位及复核|
+|298|ShadowColorSwapper|下一批|待复验|待定位及复核|
 |299|MakerCameraPresets|暂缓|待复验|待定位及复核|
 |300|SaveCameraObjectFov|通过|通过|相机视角 1.0。两相机独立视角与主相机在保存、冷启动、切换后读回 17°、39°、20°。无独立界面，附中文说明。|
 |301|ResetRotationFix|候选|待复验|待定位及复核|

@@ -24,8 +24,10 @@ const input=[
 "plugin-batch-20261215-04/OverlayChecks.cs",
 "plugin-batch-20261215-05/expression/ExpressionChecks.cs",
 "plugin-batch-20261215-05/features/FeatureChecks.cs",
-"plugin-batch-20261215-05/GalateaChecks.cs"];
-for(const i of ["","-02","-03","-04","-05"]){
+"plugin-batch-20261215-05/GalateaChecks.cs",
+"plugin-batch-20261215-06/clothing/ClothingChecks.cs",
+"plugin-batch-20261215-06/stage/BepInEx/Translation/zh-CN/Text/Plugins/KKS_PseudoMakerExtras/0000_Extras-20261215.zh-CN.txt"];
+for(const i of ["","-02","-03","-04","-05","-06"]){
   const prefix="plugin-batch-20261215"+i+"/";
   for(const f of ["BatchHarness.cs","Checks.cs","BatchHarness.csproj"])if(fs.existsSync(path.join(root,"records",prefix+f)))input.push(prefix+f);
 }

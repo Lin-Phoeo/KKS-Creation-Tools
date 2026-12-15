@@ -14,5 +14,6 @@
 |BepInEx/plugins/ziglo_StudioFixes_KKS.dll|2|104, 131|98153465951a6c76de5d86efd2e7fcc7fdcc4abe430561ff5efacd6c9f99248a|
 |BepInEx/plugins/KoikatsuSunshineLightingSuite/KoikatsuSunshineLightingSuite.dll|2|147, 171|5ad109be818b63c6797d8abbe8392ce7c9abc1cbc69f21cd22e7ea61fc0baa5a|
 |BepInEx/plugins/OverlayMods/KKS_OverlayMods.dll|2|150, 256|1b662467a4c5c5be062e3c64c56eeb33555b92011a987e2bda0f44e1fcd93bd4|
+|BepInEx/plugins/KKSABMX.dll|2|159, 266|fb0e1fa924a1545458ac71cf1e6f1eeb58cab9267a06cefa374ed313bc7526e1|
 |BepInEx/plugins/KKS_Kokyu.dll|2|159, 251|52a24a99d9825e630f48a341a24a1be9a4de2c81dbcd3349a5f0de57ffb68029|
 |BepInEx/plugins/Codex.KKSWorkflowZh.dll|2|335, 336|65dfa06a256f9914971775ed4706989633e918644c55c9cd2d2a6013c3bda7f0|
