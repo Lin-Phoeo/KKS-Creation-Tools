@@ -5,10 +5,11 @@
 |文件|涉及选项|编号|SHA-256|
 |---|---:|---|---|
 |BepInEx/plugins/Codex.StudioConfigLocalization.dll|32|005, 007, 008, 056, 101, 108, 110, 111, 113, 114, 115, 116, 123, 128, 130, 131, 133, 137, 139, 140, 145, 147, 159, 164, 165, 166, 171, 219, 220, 268, 302, 334|ee16d852accf1ada082d385138dd9c7984da26e525583d3bb76d22c867e0e0b9|
+|BepInEx/plugins/Timeline.dll|7|095, 115, 123, 159, 235, 243, 279|c34eb9b0ef35bf02928cb475f16f28a529a2a07f97c2550c2ce2098353504e7a|
 |BepInEx/plugins/KKS_Plugins/KKS_MaterialEditor.dll|5|026, 033, 128, 145, 267|9e72d250ca262df8a3c3aa93922113e3cdc0103ca1b22ee6cf9c44b04981278b|
 |BepInEx/plugins/KKSAPI.dll|4|007, 008, 109, 111|866464809d1bd04450a35850c23f9d17a0d1e5a166ed9f5dc525c506fc04ef01|
 |BepInEx/plugins/KKSPE.dll|3|010, 123, 163|1c8e2b66ccd613b0a0fb6cb794fb0221b8bc427356c5f30724ba50cf0a4ee92f|
-|BepInEx/plugins/Timeline.dll|3|115, 123, 159|c34eb9b0ef35bf02928cb475f16f28a529a2a07f97c2550c2ce2098353504e7a|
+|BepInEx/plugins/Unity.Console.BepInEx.dll|3|095, 118, 121|12c7da0421bd02eb09cac8af568b350da99f4eb3db276ca9adb4f4d5a9818285|
 |BepInEx/plugins/Codex.PresetItemZh.dll|2|005, 080|199a652a285789c2388e2a657e7543f9d7b9da92c28ebe4c99b36a83798983c9|
 |BepInEx/plugins/Codex.ShoeQuickZh.dll|2|007, 008|a51970fde0be17edfa385a1e8ca6bb52d804e6267dba9e50889d4f4500c81d6c|
 |BepInEx/plugins/KKS_QuickAccessBox.dll|2|080, 249|97be6ff5d662a3a341a3bd058d316aff7824b13733b1247c15509abb9af08200|

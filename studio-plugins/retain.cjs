@@ -4,6 +4,12 @@ const out=__dirname;
 const game=fs.realpathSync(process.argv[3]);
 const sha=b=>crypto.createHash("sha256").update(b).digest("hex");
 const input=[
+"plugin-batch-20261216-09/BatchHarness.cs",
+"plugin-batch-20261216-09/BatchHarness.csproj",
+"plugin-batch-20261216-09/Checks.cs",
+"plugin-batch-20261216-09/audio/AudioChecks.cs",
+"plugin-batch-20261216-09/zh/terms.json",
+"plugin-batch-20261216-09/stage/BepInEx/Translation/zh-CN/Text/Plugins/KK_StudioVoice/0000_StudioVoice_20261216.zh-CN.txt",
 "plugin-batch-20261216-08/BatchHarness.cs",
 "plugin-batch-20261216-08/BatchHarness.csproj",
 "plugin-batch-20261216-08/Checks.cs",

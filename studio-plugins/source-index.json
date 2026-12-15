@@ -1,5 +1,41 @@
 [
   {
+    "local": "records/plugin-batch-20261216-09/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261216-09/BatchHarness.cs",
+    "localSHA": "f55376a6051083858809d978c24c62f4e68f6665768d699abd9df4cffd05de82",
+    "retainedSHA": "8f5b9340d6f0436bf1bc82a2b42729899c3fcd932fdbbe839548eea8aa62fe72"
+  },
+  {
+    "local": "records/plugin-batch-20261216-09/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261216-09/BatchHarness.csproj",
+    "localSHA": "9d8560f659e284f43a6e56296c93290b8e07362bca0580095d6d913b032d4642",
+    "retainedSHA": "14fa32e8b89aa832a364f06b37cc550b8f6e250aa8e9fd8ada6074c9e9c391e3"
+  },
+  {
+    "local": "records/plugin-batch-20261216-09/Checks.cs",
+    "retained": "source/plugin-batch-20261216-09/Checks.cs",
+    "localSHA": "151121a3349aa925f29fb25ac0d82531c75f972b0c90295fc44892561dcf9a51",
+    "retainedSHA": "bbb20fe34e474e8f806ade3fd779f51f5d80cbde2784f5f97f70f5a244b93b3d"
+  },
+  {
+    "local": "records/plugin-batch-20261216-09/audio/AudioChecks.cs",
+    "retained": "source/plugin-batch-20261216-09/audio/AudioChecks.cs",
+    "localSHA": "a5779c5240d5dcb65559521ec2e8656ad39ece8652a809a9dd90158e648ec096",
+    "retainedSHA": "a70732f4aca80d1ba0107061125f29b0837dbaf11aac7c2d94b81aa00ca85ca3"
+  },
+  {
+    "local": "records/plugin-batch-20261216-09/zh/terms.json",
+    "retained": "source/plugin-batch-20261216-09/zh/terms.json",
+    "localSHA": "3744b59fa9ab8c260f59b018241618ab8b810109665d257cfe6cbbf01035760f",
+    "retainedSHA": "0864dbcf858b6e9109ca8392ee45f541adbcd6d838677cf07590ce3f36bd9062"
+  },
+  {
+    "local": "records/plugin-batch-20261216-09/stage/BepInEx/Translation/zh-CN/Text/Plugins/KK_StudioVoice/0000_StudioVoice_20261216.zh-CN.txt",
+    "retained": "source/plugin-batch-20261216-09/stage/BepInEx/Translation/zh-CN/Text/Plugins/KK_StudioVoice/0000_StudioVoice_20261216.zh-CN.txt",
+    "localSHA": "6b8f256ebf31e3ab8fa07af89796fade9dfbb57222aa8f6150724b6696e42918",
+    "retainedSHA": "123e6fe7782abaed1763e434304c3e17d65899c3e8ff30fff78aba913637832b"
+  },
+  {
     "local": "records/plugin-batch-20261216-08/BatchHarness.cs",
     "retained": "source/plugin-batch-20261216-08/BatchHarness.cs",
     "localSHA": "b0dccd98ef9b87cf51ecad9911c3be711ea9a3ece6a80868d43eaf59ff72bd3e",
