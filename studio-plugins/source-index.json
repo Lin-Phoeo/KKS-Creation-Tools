@@ -1,5 +1,53 @@
 [
   {
+    "local": "records/plugin-batch-20261216-08/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261216-08/BatchHarness.cs",
+    "localSHA": "b0dccd98ef9b87cf51ecad9911c3be711ea9a3ece6a80868d43eaf59ff72bd3e",
+    "retainedSHA": "8ee3a651229894aaafe72077cedf199ae2d191802c3a7e6eb73b8f7b92d6d485"
+  },
+  {
+    "local": "records/plugin-batch-20261216-08/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261216-08/BatchHarness.csproj",
+    "localSHA": "84a0a27688cdc0b04df15bf9ed6b4f642c5e8e366ef97078d3ee2bca3971b082",
+    "retainedSHA": "55fbd3262d69eff8dcc32bb9636dd4ee22c77ccbeb2a1d62b29cadc82e71c1a3"
+  },
+  {
+    "local": "records/plugin-batch-20261216-08/Checks.cs",
+    "retained": "source/plugin-batch-20261216-08/Checks.cs",
+    "localSHA": "df5e33f0880b7b35ec952aa84ce967184d478e2d3c54e0898f2dd62518d46990",
+    "retainedSHA": "e76702f03c8493d4d2d36a2136f3781bd277b991b01582b9d0d18e95fd49b960"
+  },
+  {
+    "local": "records/plugin-batch-20261216-08/ImportChecks.cs",
+    "retained": "source/plugin-batch-20261216-08/ImportChecks.cs",
+    "localSHA": "f96e608ff974c50888cbbfd7a38ade8a48b09a7d7d13b987f74172bcd3129c31",
+    "retainedSHA": "575674937313359c3c790f8fa72890981dd901dde503c1d79238d3a6ac693bae"
+  },
+  {
+    "local": "records/plugin-batch-20261216-08/BoxSelect183Checks.cs",
+    "retained": "source/plugin-batch-20261216-08/BoxSelect183Checks.cs",
+    "localSHA": "6e7274f08c3b8b0efd0fa74e93a0c8fb613701dfae14772fc44d294fcc57230b",
+    "retainedSHA": "e80fd78a1a24ec1903129f61497f5a2fc7d6a5b5c1e19f8dd883490592b03d59"
+  },
+  {
+    "local": "records/plugin-batch-20261216-08/TohykStudioChecks.cs",
+    "retained": "source/plugin-batch-20261216-08/TohykStudioChecks.cs",
+    "localSHA": "7e7f8c8c3ca2507c4af264823dbcbe49451176ad729f8928cde864bc70571639",
+    "retainedSHA": "7563dd572cba5463614f31ebe493cde9e07814226125eb12cccea8512447c912"
+  },
+  {
+    "local": "records/plugin-batch-20261216-08/search/SearchChecks.cs",
+    "retained": "source/plugin-batch-20261216-08/search/SearchChecks.cs",
+    "localSHA": "c8382407f7e2bca054b4451a22e2347bf8b7ec9df99dc300c66e34fa3f059f36",
+    "retainedSHA": "23e55289df97b5ff78727335bf71f381268ea28f312e601ad6a0587c18c2eef0"
+  },
+  {
+    "local": "records/plugin-batch-20261216-08/Patch8.ps1",
+    "retained": "source/plugin-batch-20261216-08/Patch8.ps1",
+    "localSHA": "6d325d47b6e83543d2c8d6f05dcd0b9d302558a703e460b7234aebc0dee3c44a",
+    "retainedSHA": "687205df19458ffbd57164ff0862464250bc6271aa07f22a0b635068f4591483"
+  },
+  {
     "local": "records/plugin-batch-20261215-07/controls/Controls.cs",
     "retained": "source/plugin-batch-20261215-07/controls/Controls.cs",
     "localSHA": "a621c5b7f08efd53da47e6ea72b4622cca4226fa80780b51ea7b508163a99121",
