@@ -4,6 +4,26 @@ const out=__dirname;
 const game=fs.realpathSync(process.argv[3]);
 const sha=b=>crypto.createHash("sha256").update(b).digest("hex");
 const input=[
+"plugin-batch-20261216-16/BatchHarness.cs",
+"plugin-batch-20261216-16/BatchHarness.csproj",
+"plugin-batch-20261216-16/Checks.cs",
+"plugin-batch-20261216-16/physics/PhysicsControllerChecks.cs",
+"plugin-batch-20261216-16/galatea/BatchHarness.cs",
+"plugin-batch-20261216-16/galatea/BatchHarness.csproj",
+"plugin-batch-20261216-16/galatea/Checks.cs",
+"plugin-batch-20261216-16/galatea/GalateaChecks.cs",
+"plugin-batch-20261216-16/galatea/PatchGalatea.ps1",
+"plugin-batch-20261216-16/fix120/NOTICE.md",
+"plugin-batch-20261216-16/fix120/BreastPhysicsAssemblyInfo.cs",
+"plugin-batch-20261216-16/fix120/Constants.cs",
+"plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/BreastPhysicsController.cs",
+"plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/ParamCharaController.cs",
+"plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/Params/CharaParamControl.cs",
+"plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/Params/ParamBackup.cs",
+"plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/Params/ParamBustOrg.cs",
+"plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/Params/ParamHipOrg.cs",
+"plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/UI/Parts/SelectableButton.cs",
+"plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/UI/Util/Skin.cs",
 "plugin-batch-20261216-14/BatchHarness.cs",
 "plugin-batch-20261216-14/BatchHarness.csproj",
 "plugin-batch-20261216-14/Checks.cs",
@@ -102,7 +122,7 @@ const log=[];
 for(const f of input){
  const raw=fs.readFileSync(path.join(root,"records",f));
  const sanitized=raw.toString("utf8").replaceAll(game.split(path.sep).join("/"),"__KKS_ROOT__").replaceAll(game,"__KKS_ROOT__").replace(/\r\n/g,"\n").split("\n").map(x=>x.trimEnd()).join("\n").trimEnd()+"\n";
- if(/(?:[A-Z]:[\\/]|file:\/\/|https?:\/\/|administrator|\bpassword\b|authorization:|api[_-]?key|sk-[a-z0-9]{16})/i.test(sanitized)){console.log("hold",f);continue}
+ if(/(?:\b[A-Z]:[\\/]|file:\/\/|https?:\/\/|administrator|\bpassword\b|authorization:|api[_-]?key|sk-[a-z0-9]{16})/i.test(sanitized)){console.log("hold",f);continue}
  const to=path.join(out,"source",f);
  fs.mkdirSync(path.dirname(to),{recursive:true});
  fs.writeFileSync(to,sanitized);

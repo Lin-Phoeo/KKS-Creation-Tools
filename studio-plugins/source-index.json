@@ -1,5 +1,125 @@
 [
   {
+    "local": "records/plugin-batch-20261216-16/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261216-16/BatchHarness.cs",
+    "localSHA": "cc9de5f0d59f7fe4d86fd7c1d3471ab2c319e0221895142e66c97a1cecd40e10",
+    "retainedSHA": "c9366b843e8809a9b1e31f4682c315a5912bab9b5cdb892e140af1581cb318b8"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261216-16/BatchHarness.csproj",
+    "localSHA": "89467559f88e64e070fe2bc8af79df7c5dd03d747a82efcebeb0f8d88c922b6a",
+    "retainedSHA": "e247869fca0a98ccd71c7c723f054d6f40f6a1d6bfded5dfef887804d0c1dabb"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/Checks.cs",
+    "retained": "source/plugin-batch-20261216-16/Checks.cs",
+    "localSHA": "82363c6699e1ae20c583a1ceac6270bd49e7b70a016f2582808a78474ea9e84e",
+    "retainedSHA": "5f80437bb317aed28718a147749389cefedc8102181837af139828cfd95619f9"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/physics/PhysicsControllerChecks.cs",
+    "retained": "source/plugin-batch-20261216-16/physics/PhysicsControllerChecks.cs",
+    "localSHA": "1ad466992f6d5b99c7188b9e40310a01c2230bb4bf6cc509e51b77c3a0c59409",
+    "retainedSHA": "0573acbf11307321d20d1129b00aa7852e04f9de6c649b25ad33d545a3f969bd"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/galatea/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261216-16/galatea/BatchHarness.cs",
+    "localSHA": "b3007e6bcf2bfa9ba6c0d4acc09dd5a6e0f55f35bd6fb35fe9b30087f992961f",
+    "retainedSHA": "94b5deb34a504d345fa5976440dabee05ebd6138a075c4dd2d566605f07332eb"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/galatea/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261216-16/galatea/BatchHarness.csproj",
+    "localSHA": "6c075c9070b5eb82fbc932dc43daa3e579d8a5ce0a0204bcf531726c4693140c",
+    "retainedSHA": "258ea047e0b6543aa479880f069179ba5f95e789a0255dabbb519588d5d8cbd0"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/galatea/Checks.cs",
+    "retained": "source/plugin-batch-20261216-16/galatea/Checks.cs",
+    "localSHA": "c4ceb47b06657b868dc9e26fff17469615b933ac68fd0121d23d6c970470471d",
+    "retainedSHA": "976c0b570b0756724ff9526ed4d220e3c24f09eab1b1b9c600a9b04148cbb38e"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/galatea/GalateaChecks.cs",
+    "retained": "source/plugin-batch-20261216-16/galatea/GalateaChecks.cs",
+    "localSHA": "ae38e7ae63264d0464b173618246a6cdf39030808c1ab3d49ae016b7043fb6c9",
+    "retainedSHA": "1ddb6994fbe06603601014a890f590c66414f1c60f806bb0e59170ffd8147569"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/galatea/PatchGalatea.ps1",
+    "retained": "source/plugin-batch-20261216-16/galatea/PatchGalatea.ps1",
+    "localSHA": "89521761d0d789b3753a61f8b3dcd1c0b3b5df8208bd1e01c92da0b99603be42",
+    "retainedSHA": "637ff93de34a4ce782946c26b53a567a860ecfd8a84f5eec06f6c9552560d6f9"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/fix120/NOTICE.md",
+    "retained": "source/plugin-batch-20261216-16/fix120/NOTICE.md",
+    "localSHA": "bf7c955df7e6ee290f2549924d8e4c474977e52894daf48f22f4559b56215722",
+    "retainedSHA": "26dd50774757d6dd3a765cfecb3f834a7a937938a08d7f379349362a02007344"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/fix120/BreastPhysicsAssemblyInfo.cs",
+    "retained": "source/plugin-batch-20261216-16/fix120/BreastPhysicsAssemblyInfo.cs",
+    "localSHA": "d0ccfcf2c17e7376464c790b7f6dd86c7f156504316ba3e1b4c67b29f489af1e",
+    "retainedSHA": "0c02a505d629fa4e50073f40681813245e0e721425240b0bf60e736d7482d135"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/fix120/Constants.cs",
+    "retained": "source/plugin-batch-20261216-16/fix120/Constants.cs",
+    "localSHA": "2d1044fccb7fadef6be0eb5b1233dfd3d2d2a5c42378ab3727cbbdd7e9bdd788",
+    "retainedSHA": "e460dcbeb8def1e45b1b27d63a32312003e2edd4e2b5eaeaae7db31916380081"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/BreastPhysicsController.cs",
+    "retained": "source/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/BreastPhysicsController.cs",
+    "localSHA": "23622e90a06394bad53ad9272d581d942a342081f2735ae4cecd0dbed3c9716d",
+    "retainedSHA": "2cefd2fd67422192eca7926e2f3f2548b944c1b6d7f63720406ff9cfb76fd674"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/ParamCharaController.cs",
+    "retained": "source/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/ParamCharaController.cs",
+    "localSHA": "1fb65d47b1e74876069dd23e4383f7f1763d97da62d50610244b605beb442234",
+    "retainedSHA": "1bd15fd38af32402774acb641cb04542c0cda332f033100fcb0289088e89c6b9"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/Params/CharaParamControl.cs",
+    "retained": "source/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/Params/CharaParamControl.cs",
+    "localSHA": "1ad668d0d0cc536812534828eb7e49b01b3b56e77fda6210ac25a3eae75c32a1",
+    "retainedSHA": "f4244dc9d45901830717a2dc0158e5d85d9c6ea15bc62ec6ee744ec322c20f03"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/Params/ParamBackup.cs",
+    "retained": "source/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/Params/ParamBackup.cs",
+    "localSHA": "8282e6f760ec1878cc48c0ab56f351344e5ab5256e708862abdc4f11af9862c7",
+    "retainedSHA": "d5db51dc7b6d12ac3dddba63d471a7e2b9b6d1d77a71dd844fae12d82a5850ce"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/Params/ParamBustOrg.cs",
+    "retained": "source/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/Params/ParamBustOrg.cs",
+    "localSHA": "ac1883ff9015be2aed8064f372c84cd84f9914d17e444be2e35cb65a7c7869f9",
+    "retainedSHA": "0d2dd59b7078f5135f4baf8cd5fce45037afde63fbc295de4b37942afe225dd6"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/Params/ParamHipOrg.cs",
+    "retained": "source/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/Params/ParamHipOrg.cs",
+    "localSHA": "2a9c9d550466df141ee259decb6700775fca936f841ef036e07e2eb652e0bec1",
+    "retainedSHA": "ef54bb19e16a673e82a3bff587cbe0bfb31d3622842af80732a230bc56fd3418"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/UI/Parts/SelectableButton.cs",
+    "retained": "source/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/UI/Parts/SelectableButton.cs",
+    "localSHA": "c57c8b499f11c8496d4224ebbfe26cb8b147e81c72f827f5123988f30325d3c2",
+    "retainedSHA": "d405e2ad9b785604b8b266eff5c682e93cc0bde945680682c2f7acf4fce5c4f1"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/UI/Util/Skin.cs",
+    "retained": "source/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/UI/Util/Skin.cs",
+    "localSHA": "285345d52c49972f9ec9fd22ffb550eef5f87fce84b789b45cf34e3aec147424",
+    "retainedSHA": "7cec751cf6977319411f325382f8a6da21893e6c372a81b3517d0ad357a45917"
+  },
+  {
     "local": "records/plugin-batch-20261216-14/BatchHarness.cs",
     "retained": "source/plugin-batch-20261216-14/BatchHarness.cs",
     "localSHA": "c13105cc0f275c9ea408c24b3538057855ab3792471191f72233dec7d46308ec",
