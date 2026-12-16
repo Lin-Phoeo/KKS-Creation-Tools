@@ -1,8 +1,10 @@
 # AIR 交接 · KKS Studio 插件
 
-截至 2026-12-16，清单 338 项，162 项按限定功能签核。接手先读 [逐项索引](INDEX.md)，再用 [ledger.json](ledger.json) 的 n 和 id 关联本机记录。本批优先清单已清空，内存允许后按第十九批安排实机检查，每批至多 10 项。当前暂缓 94 项，跳过分区 82 项。用户回传的次序优先。签核、是否已安装、排期三者独立。未逐项核验全部中文界面。
+截至 2026-12-16，清单 338 项，162 项按限定功能签核。接手先读 [逐项索引](INDEX.md)，再用 [ledger.json](ledger.json) 的 n 和 id 关联本机记录。历史清单保留，当前只接续材质、灯光、整场性能。当前暂缓 94 项，跳过分区 82 项。用户回传的次序优先。签核、是否已安装、排期三者独立。未逐项核验全部中文界面。
 
-第二十一批完成 10 项离线处理。[#184 中文角色卡工具](source/plugin-batch-20261216-21/card-preview/README.md)已有独立回读结果。原版工具保持独立，KKS 游戏内重载待验。[#213 投影线框](source/plugin-batch-20261216-21/projector/README.md)与 #177 MeinaForge Lite 1.4 需要进 Studio 复测。#175 归类为开发工具。其他六项缺对应版本。[核对记录](source/plugin-batch-20261216-21/official/verified.json)可追溯发行件和候选指纹。低内存任务从 #210 开始。
+**暂停点 · 2026-12-16**　[最后一轮交接](FINAL-ROUND.md)。网页“待处理”合计含暂缓和跳过，不能作为本轮排期。其余插件、原 #210 队列、动画与 MCP 均搁置。
+
+第二十一批完成 10 项离线处理。[#184 中文角色卡工具](source/plugin-batch-20261216-21/card-preview/README.md)已有独立回读结果。原版工具保持独立，KKS 游戏内重载待验。[#213 投影线框](source/plugin-batch-20261216-21/projector/README.md)与 #177 MeinaForge Lite 1.4 需要进 Studio 复测。#175 归类为开发工具。其他六项缺对应版本。[核对记录](source/plugin-batch-20261216-21/official/verified.json)可追溯发行件和候选指纹。
 
 第二十批完成离线核对。[#273 布娃娃修订](source/plugin-batch-20261216-20/ragdoll/README.md)只在独立目录构建。需要带碰撞地面的临时场景验证激活、停用、换人、失焦和相机恢复。[#188 备份补丁](source/plugin-batch-20261216-20/kkafio/README.md)仅适用于 v2.0.1 源码。真实压缩程序已还原临时样本，原版 EXE 未改。两项均未部署。#049 并入 #254，#048 保留已验的 #270。
 
