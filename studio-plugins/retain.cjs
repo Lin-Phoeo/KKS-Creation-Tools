@@ -4,6 +4,12 @@ const out=__dirname;
 const game=fs.realpathSync(process.argv[3]);
 const sha=b=>crypto.createHash("sha256").update(b).digest("hex");
 const input=[
+"plugin-batch-20261216-19/shadow-profile.json",
+"plugin-batch-20261216-19/timeline051/LoopBoundary.cs",
+"plugin-batch-20261216-19/timeline051/Replay051.ps1",
+"plugin-batch-20261216-19/timeline051/TimelineLoopHarness.cs",
+"plugin-batch-20261216-19/timeline051/Timeline051Checks.cs",
+"plugin-batch-20261216-19/timeline051/Compile051.ps1",
 "plugin-batch-20261216-17/fix/ExitGuard.cs",
 "plugin-batch-20261216-17/fix/ExitGuard.csproj",
 "plugin-batch-20261216-17/Checks.cs",

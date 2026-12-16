@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "selection": "11c172d4c1d9c80769b3a1c153c996082f57c0d82db8be43e9da7aa374179443",
-  "reviewDate": "2026-12-16T03:07:34.208Z",
+  "reviewDate": "2026-12-16T09:38:20.532Z",
   "passed": 162,
   "rows": [
     {
@@ -1241,7 +1241,7 @@
     {
       "n": 51,
       "id": "plugin-timeline-loop",
-      "title": "Timeline Loop",
+      "title": "时间轴循环",
       "selection": "Timeline Loop / 1.2.0.0",
       "group": "共用组件或需先明确版本",
       "topic": "镜头",
@@ -1249,17 +1249,24 @@
       "rank": 7,
       "initial": "target_unresolved",
       "decision": "待复验",
-      "reviewed": null,
-      "scope": "文件已核，待实际操作",
-      "caution": "有旧 Timeline 引用，先核现装 1.5.6 的兼容性。",
+      "reviewed": "2026-12-16",
+      "scope": "旧检查在返回点前因卡顿中断。新判定离线通过，待两次真实回跳、停播恢复及中文菜单复验。",
+      "caution": "尚未观察到返回点。检查候选已更新，未安装。",
       "localized": null,
       "files": [],
-      "proof": []
+      "proof": [
+        "records/plugin-batch-20261216-19/RESULT.md",
+        "records/plugin-batch-20261216-19/timeline051/replay.json",
+        "records/plugin-batch-20261216-19/timeline051/run-1/runtime-result.json",
+        "records/plugin-batch-20261216-19/timeline051/run-2/runtime-result.json",
+        "records/plugin-batch-20261216-19/timeline051/run-2/completion.json",
+        "records/plugin-batch-20261216-19/timeline051/preflight.json"
+      ]
     },
     {
       "n": 52,
       "id": "plugin-shadow-quality-settings",
-      "title": "Shadow Quality Settings",
+      "title": "默认阴影质量",
       "selection": "Shadow Quality Settings / 1.0.0.0",
       "group": "共用组件或需先明确版本",
       "topic": "画面",
@@ -1267,12 +1274,17 @@
       "rank": 4,
       "initial": "conflict_deferred",
       "decision": "待复验",
-      "reviewed": null,
-      "scope": "文件已核，待实际操作",
-      "caution": "与现装 BetterShadow 同写阴影设置。先确定唯一控制者。",
+      "reviewed": "2026-12-16",
+      "scope": "保留 Better 与 KLS。已设置极高、四级级联、强度 1、偏移 0.001。原版不并装。新灯与重载成色待验。",
+      "caution": "不用原版叠加写入，场景存档可恢复单独的逐灯设置。",
       "localized": null,
       "files": [],
-      "proof": []
+      "proof": [
+        "records/plugin-batch-20261216-19/RESULT.md",
+        "records/plugin-batch-20261216-19/shadow-deployment.json",
+        "records/plugin-batch-20261216-19/shadow-scope.md",
+        "records/plugin-batch-20261216-19/light-priority.md"
+      ]
     },
     {
       "n": 53,
@@ -4865,7 +4877,7 @@
     {
       "n": 176,
       "id": "external-wave19-xiaoxiao921-fixplugintypesserialization",
-      "title": "FixPluginTypesSerialization",
+      "title": "插件类型存档兼容",
       "selection": "FixPluginTypesSerialization / 无发布版本；源码 7b7b2a596c18f1f9bb4ae9ddedfe1eea18cecb7c",
       "group": "共用组件或需先明确版本",
       "topic": "稳定",
@@ -4873,12 +4885,16 @@
       "rank": 8,
       "initial": "target_unresolved",
       "decision": "待复验",
-      "reviewed": null,
-      "scope": "待定位及复核",
-      "caution": "适用目标待核。待条件明确再安排。",
+      "reviewed": "2026-12-16",
+      "scope": "只找到源码和说明。缺本机构建兼容证据和可复现的反序列化错误，暂缓安装。",
+      "caution": "无目标构建的兼容证据。",
       "localized": null,
       "files": [],
-      "proof": []
+      "proof": [
+        "records/plugin-batch-20261216-19/RESULT.md",
+        "records/plugin-batch-20261216-19/file-summary.json",
+        "records/plugin-batch-20261216-19/followup-four.md"
+      ]
     },
     {
       "n": 177,
@@ -6318,7 +6334,7 @@
     {
       "n": 239,
       "id": "card-1552100819464228994",
-      "title": "KKS_PovX",
+      "title": "第一人称镜头",
       "selection": "KKS_PovX · 角色POV与独立自由镜头 / 官方latest / Release 1.0.0；内部插件1.2.1、程序集1.0.0.0；本机为e73f光标修订，非官方原字节。",
       "group": "共用组件或需先明确版本",
       "topic": "镜头",
@@ -6326,12 +6342,16 @@
       "rank": 5,
       "initial": "already_installed_variant_preserved",
       "decision": "待复验",
-      "reviewed": null,
-      "scope": "待定位及复核",
+      "reviewed": "2026-12-16",
+      "scope": "保留现装 1.2.1 光标修订。两个入口键均未绑定，实机与 #224 分开核对镜头切换和退出恢复。",
       "caution": "与 #224 分开测试，保留本地修订。",
       "localized": null,
       "files": [],
-      "proof": []
+      "proof": [
+        "records/plugin-batch-20261216-19/RESULT.md",
+        "records/plugin-batch-20261216-19/file-summary.json",
+        "records/plugin-batch-20261216-19/followup-four.md"
+      ]
     },
     {
       "n": 240,
@@ -6575,7 +6595,7 @@
     {
       "n": 248,
       "id": "card-1464288147020972033",
-      "title": "AccMover and Overlay Mods",
+      "title": "饰品移动与贴图复制",
       "selection": "AccMover and Overlay Mods / 现装Acc Mover 1.3.3.11／Overlay 7.1.3；BitMagnet定制包版本未知",
       "group": "共用组件或需先明确版本",
       "topic": "人物",
@@ -6583,12 +6603,16 @@
       "rank": 6,
       "initial": "already_installed_variant_preserved",
       "decision": "待复验",
-      "reviewed": null,
-      "scope": "待定位及复核",
-      "caution": "AccMover 并到 #119。仅在需要时单独检查 Overlay。",
+      "reviewed": "2026-12-16",
+      "scope": "保留 AccMover 1.3.3.11 和 Overlay 7.1.3。转 Maker 随 #119 核对跨衣装复制、保存和重载。",
+      "caution": "此项要进 Maker，保留较新版本。",
       "localized": null,
       "files": [],
-      "proof": []
+      "proof": [
+        "records/plugin-batch-20261216-19/RESULT.md",
+        "records/plugin-batch-20261216-19/file-summary.json",
+        "records/plugin-batch-20261216-19/followup-four.md"
+      ]
     },
     {
       "n": 249,
@@ -8501,7 +8525,7 @@
     {
       "n": 327,
       "id": "author-jotorola-dbde-lookup-cache",
-      "title": "DBDE Lookup Cache",
+      "title": "骨骼编辑器缓存",
       "selection": "DBDE Lookup Cache · 条件性性能补丁 / v1.2.0；KKS原件已归档，未安装",
       "group": "共用组件或需先明确版本",
       "topic": "性能",
@@ -8509,17 +8533,21 @@
       "rank": 3,
       "initial": "conflict_deferred",
       "decision": "待复验",
-      "reviewed": null,
-      "scope": "待定位及复核",
-      "caution": "目标 DBDE 版本不匹配。先确认有可复现的卡顿。",
+      "reviewed": "2026-12-16",
+      "scope": "DBDE 2.0.0 仅获实验性支持。确认有可复现卡顿后，再比较缓存收益与换装后的刷新。",
+      "caution": "DBDE 2.0.0 仅实验支持。",
       "localized": null,
       "files": [],
-      "proof": []
+      "proof": [
+        "records/plugin-batch-20261216-19/RESULT.md",
+        "records/plugin-batch-20261216-19/file-summary.json",
+        "records/plugin-batch-20261216-19/followup-four.md"
+      ]
     },
     {
       "n": 328,
       "id": "author-jotorola-single-side-clothes",
-      "title": "Single Side Clothes",
+      "title": "单侧衣装",
       "selection": "Single Side Clothes · 单侧衣饰 / v1.4.0；KKS原件已归档，未安装",
       "group": "共用组件或需先明确版本",
       "topic": "人物",
@@ -8527,12 +8555,16 @@
       "rank": 10,
       "initial": "conflict_deferred",
       "decision": "待复验",
-      "reviewed": null,
-      "scope": "待定位及复核",
-      "caution": "与 #013 功能重叠。先核对用户实际需要的单侧衣装。",
+      "reviewed": "2026-12-16",
+      "scope": "保留 #013 已验的单侧袜子功能。两个插件可改同一网格，替代方案需单独验证。",
+      "caution": "不要与 #013 同时改写同一网格。",
       "localized": null,
       "files": [],
-      "proof": []
+      "proof": [
+        "records/plugin-batch-20261216-19/RESULT.md",
+        "records/plugin-batch-20261216-19/file-summary.json",
+        "records/plugin-batch-20261216-19/clothes-pair.md"
+      ]
     },
     {
       "n": 329,
@@ -8571,7 +8603,7 @@
     {
       "n": 330,
       "id": "author-jotorola-kkuts-clothes-redirect",
-      "title": "KKUTS Clothes Redirect",
+      "title": "衣物透明材质重定向",
       "selection": "KKUTS Clothes Redirect · KKS衣物透明适配 / v1.0.0；准确KKS DLL归档，未安装",
       "group": "共用组件或需先明确版本",
       "topic": "画面",
@@ -8579,12 +8611,16 @@
       "rank": 9,
       "initial": "conflict_deferred",
       "decision": "待复验",
-      "reviewed": null,
-      "scope": "待定位及复核",
-      "caution": "缺少对应着色器，先确定实际适用材质。",
+      "reviewed": "2026-12-16",
+      "scope": "6,856 个包的注册清单均未找到 KKUTSclothes 或 KKUTSclothes_Tess。先补依赖，暂不装。",
+      "caution": "先确认两种衣物目标着色器已加载。",
       "localized": null,
       "files": [],
-      "proof": []
+      "proof": [
+        "records/plugin-batch-20261216-19/RESULT.md",
+        "records/plugin-batch-20261216-19/mod-register.json",
+        "records/plugin-batch-20261216-19/clothes-pair.md"
+      ]
     },
     {
       "n": 331,

@@ -54,8 +54,8 @@
 |048|KKS_SkinEffectsPlus|暂缓|待复验|文件已核，待实际操作|
 |049|KKS_AnisotropicMorph|暂缓|待复验|文件已核，待实际操作|
 |050|TitiYure Editor|跳过|待复验|文件已核，待实际操作|
-|051|Timeline Loop|暂缓|待复验|文件已核，待实际操作|
-|052|Shadow Quality Settings|暂缓|待复验|文件已核，待实际操作|
+|051|时间轴循环|暂缓|待复验|旧检查在返回点前因卡顿中断。新判定离线通过，待两次真实回跳、停播恢复及中文菜单复验。|
+|052|默认阴影质量|暂缓|待复验|保留 Better 与 KLS。已设置极高、四级级联、强度 1、偏移 0.001。原版不并装。新灯与重载成色待验。|
 |053|Softer Self Shadowing|跳过|待复验|文件已核，待实际操作|
 |054|Sabakan KKS插件合集|暂缓|待复验|文件已核，待实际操作|
 |055|EditFangs|通过|通过|EditFangs 1.1.1 使用 42 顶点犬齿网格副本，左侧缩放产生顶点变化，已恢复。|
@@ -179,7 +179,7 @@
 |173|FYUV Straight Alpha 修订|通过|通过|双层 GPU 合成后导出 PNG，1536 个像素逐个匹配，含 1430 个半透明像素。|
 |174|Aemeath EXR 修订|通过|通过|用 Aemeath 导出 48×32 RGBA HALF，完整 EXR 文件哈希与已验证样本一致。|
 |175|UnityModExtension|暂缓|待复验|待定位及复核|
-|176|FixPluginTypesSerialization|暂缓|待复验|待定位及复核|
+|176|插件类型存档兼容|暂缓|待复验|只找到源码和说明。缺本机构建兼容证据和可复现的反序列化错误，暂缓安装。|
 |177|MeinaForge Lite|暂缓|待复验|待定位及复核|
 |178|MeinaForge Full|暂缓|待复验|待定位及复核|
 |179|PoseLibrary|通过|通过|检索姿势并解码预览 PNG；未验应用。|
@@ -242,7 +242,7 @@
 |236|KK_StudioToolbarScroll: scroll buttons for CharaStudio's left toolbar|跳过|待复验|待定位及复核|
 |237|KK_ShaderTemplate: one-key Material Editor templates for CharaStudio|跳过|待复验|待定位及复核|
 |238|TimelinePOVSwitchX|通过|通过|保留 KKS 本地移植。四关键帧 XML 往返、跳转换人、回跳和退出，恢复原轨道。|
-|239|KKS_PovX|暂缓|待复验|待定位及复核|
+|239|第一人称镜头|暂缓|待复验|保留现装 1.2.1 光标修订。两个入口键均未绑定，实机与 #224 分开核对镜头切换和退出恢复。|
 |240|IllusionModdingAPI ( KKAPI , KKSAPI , ECAPI )|暂缓|待复验|待定位及复核|
 |241|卡片与场景目录|通过|通过|人物卡目录切换和恢复通过，保留现版及既有中文配置，未覆盖冲突版。|
 |242|BlendshapeCreator|通过|通过|混合形状创建器导入自制同拓扑 DAE，第三个顶点位移正确。补齐静态网格转换和单骨骼蒙皮两项设置及说明，更新 2.0 标题。 F1 中文实显 10 项。|
@@ -251,7 +251,7 @@
 |245|Amazing New Bone Logic (ANBL)|通过|通过|骨骼条件控制器启用、停用和联动手骨 X 轴镜像偏移通过，验证到 ABMX 参数层。 F1 中文实显 8 项。|
 |246|Anim Browser (KKS)|通过|通过|动作浏览器建库 35802 条，临时角色调速至 0.65、拒绝负速并恢复。未逐条播放。 F1 中文实显 4 项。|
 |247|Pose Browser (KKS)|通过|通过|姿势头与收藏筛选、恢复通过，未验保存及备份。|
-|248|AccMover and Overlay Mods|暂缓|待复验|待定位及复核|
+|248|饰品移动与贴图复制|暂缓|待复验|保留 AccMover 1.3.3.11 和 Overlay 7.1.3。转 Maker 随 #119 核对跨衣装复制、保存和重载。|
 |249|QuickAccessBox - Quickly search for studio items|通过|通过|快速搜索能显示结果、排除匹配项并恢复。未验全部分类。初始窗口位置为作者隐藏项。 F1 中文实显 10 项。|
 |250|QuickTools|跳过|待复验|待定位及复核|
 |251|Kokyu|通过|通过|换头时长未初始化或时序回退时沿用原生眨眼值。Kokyu 幅度与 Blink 时长写入、回读、复原通过。|
@@ -330,10 +330,10 @@
 |324|Koikatsu Social Media Mockup|暂缓|待复验|待定位及复核|
 |325|kk-snippets|暂缓|待复验|待定位及复核|
 |326|Koikatu Card Viewer|暂缓|待复验|待定位及复核|
-|327|DBDE Lookup Cache|暂缓|待复验|待定位及复核|
-|328|Single Side Clothes|暂缓|待复验|待定位及复核|
+|327|骨骼编辑器缓存|暂缓|待复验|DBDE 2.0.0 仅获实验性支持。确认有可复现卡顿后，再比较缓存收益与换装后的刷新。|
+|328|单侧衣装|暂缓|待复验|保留 #013 已验的单侧袜子功能。两个插件可改同一网格，替代方案需单独验证。|
 |329|着色器空引用修复|通过|通过|新增着色器空引用保护，已挂接 SetFloatHook。对空对象写 TessMin 返回 false，未抛异常。|
-|330|KKUTS Clothes Redirect|暂缓|待复验|待定位及复核|
+|330|衣物透明材质重定向|暂缓|待复验|6,856 个包的注册清单均未找到 KKUTSclothes 或 KKUTSclothes_Tess。先补依赖，暂不装。|
 |331|KKPE Canine Link|通过|通过|已安装联动和换头修复组件。实测 KKPE 牙齿覆盖驱动犬齿，独立覆盖优先，停止后清理。实测原生网格左右尖端索引 8 和 29，未测异常移植头模。 F1 中文实显 1 项。|
 |332|StudioMCP Maker fork|暂缓|待复验|待定位及复核|
 |333|KKBP Maps|跳过|待复验|待定位及复核|

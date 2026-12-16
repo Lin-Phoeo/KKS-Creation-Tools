@@ -1,5 +1,41 @@
 [
   {
+    "local": "records/plugin-batch-20261216-19/shadow-profile.json",
+    "retained": "source/plugin-batch-20261216-19/shadow-profile.json",
+    "localSHA": "21d8baed7ea91de516ebf34dd4ff623bee27919d694c23cd31af001aeba4d80e",
+    "retainedSHA": "cba8d64e5a11e9c5c5f304869b7deee3dc11806ed23d873bd72787351310c67c"
+  },
+  {
+    "local": "records/plugin-batch-20261216-19/timeline051/LoopBoundary.cs",
+    "retained": "source/plugin-batch-20261216-19/timeline051/LoopBoundary.cs",
+    "localSHA": "6a67b08ac126e3201548344d7ea8f88bf1ce2945d24386af38018dfde95cfae3",
+    "retainedSHA": "5c2282db09b60dd6c70240aeca86a1bcdbd2745bca5c8146ae29c47865aa2214"
+  },
+  {
+    "local": "records/plugin-batch-20261216-19/timeline051/Replay051.ps1",
+    "retained": "source/plugin-batch-20261216-19/timeline051/Replay051.ps1",
+    "localSHA": "7e4f0494cd3d0472b24e2b0b158b9d51dbba4eda1994a450d422a3e6bb6196ba",
+    "retainedSHA": "553499a50fea84388ed8c9c802f16b8bf2f3a33dd02e576e875f7f7e82906e85"
+  },
+  {
+    "local": "records/plugin-batch-20261216-19/timeline051/TimelineLoopHarness.cs",
+    "retained": "source/plugin-batch-20261216-19/timeline051/TimelineLoopHarness.cs",
+    "localSHA": "6020a5607fe0b648570b68267ea4597fe5814b85fc15e6063f5f06ac5cb2ffcc",
+    "retainedSHA": "1592c7e3ac29911cb6676109c3a1cad08d9120551f7ac74a7c412f2e9c91358c"
+  },
+  {
+    "local": "records/plugin-batch-20261216-19/timeline051/Timeline051Checks.cs",
+    "retained": "source/plugin-batch-20261216-19/timeline051/Timeline051Checks.cs",
+    "localSHA": "250e47ab8d772a9cf2c514a78954345dcfd4cc701e73851cdc45fe61ce4cb91f",
+    "retainedSHA": "ab4bc140a3ddff2a62e6a2df9e6885f39e98702924865c5274a2d6ef2f9d3ca0"
+  },
+  {
+    "local": "records/plugin-batch-20261216-19/timeline051/Compile051.ps1",
+    "retained": "source/plugin-batch-20261216-19/timeline051/Compile051.ps1",
+    "localSHA": "5a125019c687d40ef5e69eadbec5fd386c317abe7abcb41bf013846ca2817969",
+    "retainedSHA": "590d2912e9aebbc0705c6806f46fc39e61776a34e33580e9b914c650c35470b9"
+  },
+  {
     "local": "records/plugin-batch-20261216-17/fix/ExitGuard.cs",
     "retained": "source/plugin-batch-20261216-17/fix/ExitGuard.cs",
     "localSHA": "fb8acfcf49d80be717276d64e83df03f442bec7fdb01f28c1ccd42569d9b233b",

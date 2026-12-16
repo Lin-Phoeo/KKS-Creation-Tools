@@ -1,0 +1,31 @@
+{
+  "title": "KKS Studio 默认阴影",
+  "source": "BetterShadowQualitySettings / Light Settings / KLS",
+  "runtime": "pending",
+  "settings": {
+    "GeneralSettings": {
+      "Shadow Resolution": "VeryHigh",
+      "Shadow Type": "All",
+      "Shadow Cascades": 4,
+      "Shadow Distance": 80,
+      "Shadow Projection": "CloseFit"
+    },
+    "CharaLightSettings": {
+      "Default Light Settings Overrides": true,
+      "Shadow Strength": 1,
+      "Shadow Resolution": "VeryHigh",
+      "Shadow Bias": 0.001,
+      "Shadow Normal Bias": 0.04
+    },
+    "2. Default Shadow Resolutions": {
+      "Directional": 8192,
+      "Spot": 8192,
+      "Point": 1024
+    }
+  },
+  "zh": {
+    "CharaLightSettings": "场景灯默认设置",
+    "GeneralSettings": "全局阴影设置",
+    "Default Light Settings Overrides": "新建或载入灯光时应用默认值"
+  }
+}
