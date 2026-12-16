@@ -1,0 +1,89 @@
+{
+  "175": [
+    "Unity 调试扩展",
+    "开发工具，跳过",
+    "VSIX 已核实。面向 Visual Studio 2022 的 17.x，当前检测到 16.x 和 18.x。排除在 Studio 安装队列外。",
+    "保留开发工具原件。",
+    "official/verified.json",
+    "official/receipt.json"
+  ],
+  "177": [
+    "MeinaForge Lite 软体预设",
+    "已取得 KKS 1.4",
+    "已核 KKS 主件、可选 x64 组件及 8 份预设，内置简中。待验开关、换装和网格还原。",
+    "先单独启用，再核与 SoftFlesh 同角色共存。",
+    "official/verified.json",
+    "meina-lite/compatibility.md",
+    "meina-lite/使用说明.md",
+    "official/identity.json",
+    "meina-lite/receipt.json"
+  ],
+  "184": [
+    "角色卡预览替换",
+    "中文工具已交付",
+    "独立工具 CardPreview 可直接用。默认男女卡交换预览后，卡尾逐字节一致。独立解析通过。原版和游戏内载入未验。",
+    "仅接受同尺寸纯 PNG，只能另存新卡。",
+    "card-preview/independent.json",
+    "card-preview/verification.json",
+    "portable.json",
+    "official/verified.json"
+  ],
+  "213": [
+    "投影线框显隐",
+    "中文候选已编译",
+    "已找回 KKS 1.0.0。独立候选使用左 Alt＋左 Shift＋P，临时隐藏线框并保留原透明度。8 项模拟检查通过，实显待验。",
+    "原版右 Ctrl＋P 与 Shader Swapper 撞键，两版互斥。",
+    "projector/offline.json",
+    "projector/README.md",
+    "official/verified.json",
+    "official/identity.json"
+  ],
+  "304": [
+    "StripTease2 创作版",
+    "仅有 Lite 版",
+    "保留已验的 #157 Lite 1.5.0。未取得完整版，编辑与存档未验。",
+    "区分播放版和创作版。",
+    "ziglo/evidence.json",
+    "ziglo/RESULT.md"
+  ],
+  "305": [
+    "截图预命名",
+    "待 KKS 原件",
+    "缺作者原包。现装截图工具可用左 Shift＋F11 调整文件名前缀，保留日期和类型。",
+    "同名覆盖功能未验，避免覆盖原片。",
+    "ziglo/evidence.json",
+    "ziglo/RESULT.md"
+  ],
+  "306": [
+    "手部姿势管理",
+    "KKS 目标待核",
+    "未找到 KKS 原件。已有双手节点提示和姿势检索，左右手姿势互用仍待核。",
+    "先确认 KKS 构建。",
+    "ziglo/evidence.json",
+    "ziglo/RESULT.md"
+  ],
+  "307": [
+    "关节摆姿校正",
+    "KKS 目标待核",
+    "按现名和旧名均未找到 KKS 原件。保留 #159 拖动及撤销，自动校正未验。",
+    "旧名 HandAndFootFixer。",
+    "ziglo/evidence.json",
+    "ziglo/RESULT.md"
+  ],
+  "308": [
+    "快捷保存与另存",
+    "待 KKS 原件",
+    "作者列出 KKS 文件名，未取得原件。#287 只验过回收与恢复，快捷保存和另存仍待验。",
+    "保存时先使用新副本，避免覆盖当前场景。",
+    "ziglo/evidence.json",
+    "ziglo/RESULT.md"
+  ],
+  "310": [
+    "GALATEA Plus 姿势编辑",
+    "仅有 Free 版",
+    "现装 #126 Free 1.2.2 修订版哈希匹配。已有过渡功能记录，未取得 Plus 编辑面板。",
+    "Free 版不能代替 Plus 核验。",
+    "official/verified.json",
+    "official/identity.json"
+  ]
+}

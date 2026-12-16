@@ -1,0 +1,348 @@
+{
+  "task": 184,
+  "verified_date": "2026-12-16",
+  "build": {
+    "compiler": "VS2019 Roslyn 3.11",
+    "framework": ".NET Framework 4.7.2",
+    "platform": "AnyCPU WinExe",
+    "warnings_as_errors": true,
+    "sha256": {
+      "CardPreview.exe": "5c173ff97910eb1130d882562c82de843c80a83f73cc471098b4c95f2ee08d4e",
+      "CardPreview.cs": "ca17630b5eebc69b78ba7fc7dce27cd72ab430e652c413175c369119fde16972",
+      "build.ps1": "db90a447c516cfa76658e2797e00ea60be451dea438dd04a5ef0957a1c714d3f"
+    }
+  },
+  "cli": {
+    "readback": "Independent PNG chunk boundaries and CRC via Python zlib, full RGBA decode via Pillow, byte equality of replacement PNG and original tail. All inputs unchanged.",
+    "default_KKS": [
+      {
+        "case": "male_card_with_female_preview",
+        "exit_code": 0,
+        "dimensions": [
+          252,
+          352
+        ],
+        "preview_bytes": 107244,
+        "tail_bytes": 169519,
+        "new_preview_byte_equal": true,
+        "changed_pixels": true,
+        "decoded_pixels_equal": true,
+        "original_tail_byte_equal": true,
+        "input_files_unchanged": true
+      },
+      {
+        "case": "female_card_with_male_preview",
+        "exit_code": 0,
+        "dimensions": [
+          252,
+          352
+        ],
+        "preview_bytes": 117734,
+        "tail_bytes": 165714,
+        "new_preview_byte_equal": true,
+        "changed_pixels": true,
+        "decoded_pixels_equal": true,
+        "original_tail_byte_equal": true,
+        "input_files_unchanged": true
+      }
+    ],
+    "derived_or_synthetic": [
+      {
+        "case": "embedded_IEND_both_inputs_and_extra_tail",
+        "exit_code": 0,
+        "dimensions": [
+          252,
+          352
+        ],
+        "preview_bytes": 107274,
+        "tail_bytes": 169526,
+        "new_preview_byte_equal": true,
+        "changed_pixels": true,
+        "decoded_pixels_equal": true,
+        "original_tail_byte_equal": true,
+        "input_files_unchanged": true
+      },
+      {
+        "case": "synthetic_KK_header_on_KKS_copy",
+        "exit_code": 0,
+        "dimensions": [
+          252,
+          352
+        ],
+        "preview_bytes": 107244,
+        "tail_bytes": 169516,
+        "new_preview_byte_equal": true,
+        "changed_pixels": true,
+        "decoded_pixels_equal": true,
+        "original_tail_byte_equal": true,
+        "input_files_unchanged": true
+      },
+      {
+        "case": "synthetic_adam7",
+        "exit_code": 0,
+        "dimensions": [
+          252,
+          352
+        ],
+        "preview_bytes": 338,
+        "tail_bytes": 169519,
+        "new_preview_byte_equal": true,
+        "changed_pixels": true,
+        "decoded_pixels_equal": true,
+        "original_tail_byte_equal": true,
+        "input_files_unchanged": true
+      },
+      {
+        "case": "synthetic_rgba",
+        "exit_code": 0,
+        "dimensions": [
+          252,
+          352
+        ],
+        "preview_bytes": 1103,
+        "tail_bytes": 169519,
+        "new_preview_byte_equal": true,
+        "changed_pixels": true,
+        "decoded_pixels_equal": true,
+        "original_tail_byte_equal": true,
+        "input_files_unchanged": true
+      },
+      {
+        "case": "synthetic_indexed",
+        "exit_code": 0,
+        "dimensions": [
+          252,
+          352
+        ],
+        "preview_bytes": 107,
+        "tail_bytes": 169519,
+        "new_preview_byte_equal": true,
+        "changed_pixels": true,
+        "decoded_pixels_equal": true,
+        "original_tail_byte_equal": true,
+        "input_files_unchanged": true
+      }
+    ],
+    "rejections": [
+      {
+        "case": "same_source",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "same_preview",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "existing_target",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "wrong_extension",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "missing_output_directory",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "missing_argument",
+        "exit_code": 2,
+        "files_unchanged": true
+      },
+      {
+        "case": "width_mismatch",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "height_mismatch",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "png_without_card",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "card_as_replacement",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "replacement_trailing_byte",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "wrong_marker",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "misplaced_marker",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "marker_only",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "truncated_card_payload",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "bad_signature",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "source_crc",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "ancillary_crc",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "iend_crc",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "oversize_length",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "truncated_chunk",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "missing_iend",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "nonempty_iend",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "duplicate_ihdr",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "no_idat",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "noncontiguous_idat",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "unknown_critical",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "valid_crc_broken_zlib",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "source_undecodable",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "valid_crc_short_scanlines",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "invalid_adler32",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "trailing_deflate_junk",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "invalid_row_filter",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "extra_scanline_data",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "invalid_card_version",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "invalid_face_length",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "invalid_block_directory",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "alternate_stream",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "aliased_source_case",
+        "exit_code": 1,
+        "files_unchanged": true
+      },
+      {
+        "case": "target_is_directory",
+        "exit_code": 1,
+        "files_unchanged": true
+      }
+    ],
+    "total_passed": 47,
+    "total_failed": 0
+  },
+  "winforms_hidden": {
+    "runtime": "Windows PowerShell 5.1.26100.10248",
+    "hidden": true,
+    "initially_disabled": true,
+    "card_loaded": true,
+    "size_mismatch_disabled": true,
+    "matched_enabled": true,
+    "invalid_reselection_cleared": true
+  },
+  "scope": {
+    "visible_UI_tested": false,
+    "game_loaded": false,
+    "real_KK_card_tested": false,
+    "game_default_files_byte_unchanged": true,
+    "test_workspace_removed": true,
+    "full_character_deserialization": false
+  }
+}

@@ -1,5 +1,77 @@
 [
   {
+    "local": "records/plugin-batch-20261216-21/card-preview/CardPreview.cs",
+    "retained": "source/plugin-batch-20261216-21/card-preview/CardPreview.cs",
+    "localSHA": "ca17630b5eebc69b78ba7fc7dce27cd72ab430e652c413175c369119fde16972",
+    "retainedSHA": "ca17630b5eebc69b78ba7fc7dce27cd72ab430e652c413175c369119fde16972"
+  },
+  {
+    "local": "records/plugin-batch-20261216-21/card-preview/build.ps1",
+    "retained": "source/plugin-batch-20261216-21/card-preview/build.ps1",
+    "localSHA": "db90a447c516cfa76658e2797e00ea60be451dea438dd04a5ef0957a1c714d3f",
+    "retainedSHA": "db90a447c516cfa76658e2797e00ea60be451dea438dd04a5ef0957a1c714d3f"
+  },
+  {
+    "local": "records/plugin-batch-20261216-21/card-preview/verification.json",
+    "retained": "source/plugin-batch-20261216-21/card-preview/verification.json",
+    "localSHA": "75236e3be52cfb6bf03630e9614308eafdcd882d906e3700be293c41a27fcdf1",
+    "retainedSHA": "d33b8f3b4a06a1802942b90a9d5c9bb1b549bdbab24c06ac40646584b27e4ae4"
+  },
+  {
+    "local": "records/plugin-batch-20261216-21/card-preview/independent.json",
+    "retained": "source/plugin-batch-20261216-21/card-preview/independent.json",
+    "localSHA": "3d086953da679544fb47c7a7266a235e0ce39f01f87bb1b60c02cf28b72582dc",
+    "retainedSHA": "041566e4627d81670d616cb0cf870a9e0a720ec8c52d8b029b764cf7cfda02e8"
+  },
+  {
+    "local": "records/plugin-batch-20261216-21/card-preview/README.md",
+    "retained": "source/plugin-batch-20261216-21/card-preview/README.md",
+    "localSHA": "66f1562882b1aa581376918ea6b004a971e376fad6cde906c8543399cd60c7aa",
+    "retainedSHA": "66f1562882b1aa581376918ea6b004a971e376fad6cde906c8543399cd60c7aa"
+  },
+  {
+    "local": "records/plugin-batch-20261216-21/projector/GuideVisibility.cs",
+    "retained": "source/plugin-batch-20261216-21/projector/GuideVisibility.cs",
+    "localSHA": "5176a6aa5c73aa99dcc6b79c5378f4df38039b2ccf4f2112360f27c708b5c865",
+    "retainedSHA": "be94f6bcf2b1100a4d0becde7769274f8c159d1aadb50100cef66c267a4cc527"
+  },
+  {
+    "local": "records/plugin-batch-20261216-21/projector/build.ps1",
+    "retained": "source/plugin-batch-20261216-21/projector/build.ps1",
+    "localSHA": "d225f773b51c62854b704b62a270f4083fa71d643a3e215baf513aa8e8c3f11f",
+    "retainedSHA": "432121a38cdc154c5db4e82610a1d2c14cd83db878e3cdc812584f2da85abfce"
+  },
+  {
+    "local": "records/plugin-batch-20261216-21/projector/verify.ps1",
+    "retained": "source/plugin-batch-20261216-21/projector/verify.ps1",
+    "localSHA": "a1b09c9e6f68dbb69d7fe5afb47c65e94b6954eaca7e29d38ce68bd47770997e",
+    "retainedSHA": "a1b09c9e6f68dbb69d7fe5afb47c65e94b6954eaca7e29d38ce68bd47770997e"
+  },
+  {
+    "local": "records/plugin-batch-20261216-21/projector/offline.json",
+    "retained": "source/plugin-batch-20261216-21/projector/offline.json",
+    "localSHA": "49245f2b81deef4746bfe507c4f929585e2cd7058735bc4a109e2c33a4f87027",
+    "retainedSHA": "e4ec0fa20ac4e40c17f3fc2194b3c67972c70bbbf1f5fd618a576a8dc5c40109"
+  },
+  {
+    "local": "records/plugin-batch-20261216-21/projector/README.md",
+    "retained": "source/plugin-batch-20261216-21/projector/README.md",
+    "localSHA": "b95653b066d3c3a3922bf1230fb6eb8f3609dbf42f2a3703cfaab1adbcdcfe10",
+    "retainedSHA": "7e3675e27ad917f2e556a7a636903b88fc22957253b70001ee5a1e2380e8fa7f"
+  },
+  {
+    "local": "records/plugin-batch-20261216-21/items.json",
+    "retained": "source/plugin-batch-20261216-21/items.json",
+    "localSHA": "fae97eadb914a3fb881ce1b7425fe0463b2b1a4c5aa7d3da1197290e62bbe0a6",
+    "retainedSHA": "afb8bfe237e44b45fe22696bdf72426dc2bb9e0cab3fe3a2b6aedc90ab88f588"
+  },
+  {
+    "local": "records/plugin-batch-20261216-21/official/verified.json",
+    "retained": "source/plugin-batch-20261216-21/official/verified.json",
+    "localSHA": "0566140ced5762fcea975532a275f169bb18391652fb62549a63660bd36636ed",
+    "retainedSHA": "989569d9f4c67d7dfb063f9b16c1900baca36b3cac38f92f29cf5de1e173bd6d"
+  },
+  {
     "local": "records/plugin-batch-20261216-20/kkafio/KKAFIO-v2.0.1.patch",
     "retained": "source/plugin-batch-20261216-20/kkafio/KKAFIO-v2.0.1.patch",
     "localSHA": "ef9a9dba99f8ed19ace488b6ec54cab20cc8e4d5fa61dec5b46fb9ba7ff5989b",

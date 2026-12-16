@@ -4,6 +4,18 @@ const out=__dirname;
 const game=fs.realpathSync(process.argv[3]);
 const sha=b=>crypto.createHash("sha256").update(b).digest("hex");
 const input=[
+"plugin-batch-20261216-21/card-preview/CardPreview.cs",
+"plugin-batch-20261216-21/card-preview/build.ps1",
+"plugin-batch-20261216-21/card-preview/verification.json",
+"plugin-batch-20261216-21/card-preview/independent.json",
+"plugin-batch-20261216-21/card-preview/README.md",
+"plugin-batch-20261216-21/projector/GuideVisibility.cs",
+"plugin-batch-20261216-21/projector/build.ps1",
+"plugin-batch-20261216-21/projector/verify.ps1",
+"plugin-batch-20261216-21/projector/offline.json",
+"plugin-batch-20261216-21/projector/README.md",
+"plugin-batch-20261216-21/items.json",
+"plugin-batch-20261216-21/official/verified.json",
 "plugin-batch-20261216-20/kkafio/KKAFIO-v2.0.1.patch",
 "plugin-batch-20261216-20/kkafio/receipt.json",
 "plugin-batch-20261216-20/kkafio/roundtrip.py",

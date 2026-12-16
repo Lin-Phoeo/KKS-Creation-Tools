@@ -1,0 +1,121 @@
+{
+  "213": {
+    "repository": "RSkoi/ProjectorWireframeHotkeys",
+    "tag": "1.0.0",
+    "name": "RSkoi_ProjectorWireframeHotkeys.KKS.dll",
+    "sha256": "c09994f48d9b00b743bc375b52e833a06ed146910d297f04c6d36231426d3e09",
+    "remote_size": 10240,
+    "remote_id": 197257901,
+    "publisher_digest": null,
+    "verified": "downloaded_bytes_equal",
+    "local": {
+      "scope": "Synthetic renderer and property blocks with candidate Wire, Hide and Restore source methods",
+      "checks": 8,
+      "studio": false,
+      "sha256": "5176a6aa5c73aa99dcc6b79c5378f4df38039b2ccf4f2112360f27c708b5c865",
+      "candidate": "a8e7eca4e243925e0c2d6ef2009ae187fd85d925f09c2a68993a625d38603a5a"
+    },
+    "hotkey": "LeftShift + LeftAlt + P",
+    "clashOriginal": "ShaderSwapper: RightControl + P",
+    "shader_sources": [
+      [
+        "[xukmi][KKS] xukmi FX Shaders v1.0.zipmod",
+        "cea37dd0bfdc4cb2b22fdcc1e786dcf8eff0f6727d5100bfd2188867d5cfaf8f"
+      ],
+      [
+        "[KK_MaterialEditor]Wireframe Shaders v1.0.zipmod",
+        "4dd34e718485c3c926296823cc0f5ddfacfdb1061f68121cad413fb98d67631a"
+      ]
+    ]
+  },
+  "175": {
+    "repository": "xiaoxiao921/UnityModExtension",
+    "tag": "v1.1.0",
+    "name": "UnityModExtension.vsix",
+    "sha256": "0a78a9382b9fa7afad69bd33f94e2f21b249de68f683cf1ec7963732d2518a8e",
+    "remote_size": 10522,
+    "remote_id": 169668168,
+    "publisher_digest": null,
+    "verified": "downloaded_bytes_equal",
+    "target": "Visual Studio 2022 Community 17.x amd64",
+    "found_major": [
+      16,
+      18
+    ],
+    "installed": false
+  },
+  "184": {
+    "repository": "ManlyMarco/RandomPlugins",
+    "tag": "r1",
+    "name": "CardImageReplacer_v1.0.zip",
+    "sha256": "de68bc68c98274addf72a16103a5ed9461ffb95780762fdb62324b5312e62ecd",
+    "remote_size": 7105,
+    "remote_id": 307921369,
+    "publisher_digest": "sha256:de68bc68c98274addf72a16103a5ed9461ffb95780762fdb62324b5312e62ecd",
+    "verified": "release_digest"
+  },
+  "177": {
+    "file": "MeinaForge_Lite_1.4_KKS.zip",
+    "sha256": "dba45f98b977637d9bbc9c05a2f761f8565922312af5193fbca7b396cb494447",
+    "from": "official_public_directory",
+    "fileCount": 11,
+    "presets": [
+      {
+        "id": "0618da6064374e9ca6e5d221e6b7e28c",
+        "name": "Bouncy",
+        "zh": "弹性",
+        "parameters": 52
+      },
+      {
+        "id": "dd7b17f21bd34aad981dd03656796657",
+        "name": "Bouncy2",
+        "zh": "弹性2",
+        "parameters": 52
+      },
+      {
+        "id": "d2309bbb29e94cd99f4237e33b9800e8",
+        "name": "Dance",
+        "zh": "舞蹈",
+        "parameters": 52
+      },
+      {
+        "id": "9ef26011de5a44b1a73f7d5d3f6a7afc",
+        "name": "Dance2",
+        "zh": "舞蹈2",
+        "parameters": 52
+      },
+      {
+        "id": "33aee2e01173453fa5a0ceb6b850494d",
+        "name": "Dance3",
+        "zh": "舞蹈3",
+        "parameters": 52
+      },
+      {
+        "id": "ff7f35528dc74bd88f65c9b179a51f20",
+        "name": "Natural",
+        "zh": "自然",
+        "parameters": 52
+      },
+      {
+        "id": "d0e662bab5cc488d86ced7148c2605a7",
+        "name": "Natural2",
+        "zh": "自然2",
+        "parameters": 52
+      },
+      {
+        "id": "ef3b220a54154a459a05db5cae6402d8",
+        "name": "Soft",
+        "zh": "柔和",
+        "parameters": 52
+      }
+    ],
+    "native": "x64",
+    "nativeOptional": true,
+    "studio": false
+  },
+  "310": {
+    "plusFound": false,
+    "retained": "af981a35df36313194e293d767fc1351082d31ef9021e4e5ab86b9247eacbc15",
+    "edition": "Free, local revision"
+  }
+}

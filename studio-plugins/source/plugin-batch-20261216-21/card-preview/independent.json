@@ -1,0 +1,14 @@
+{
+  "scope": "KKS default sample copied to temp; independent directory and data block parsing",
+  "exe": "5c173ff97910eb1130d882562c82de843c80a83f73cc471098b4c95f2ee08d4e",
+  "parser": "dfc430cd6e22c02bceace42b9f7eeaa4270569c0a0e17579386a0399130dfa63",
+  "before": "parsed",
+  "after": "parsed",
+  "version": "0.0.0",
+  "kind": "character",
+  "same_tail": true,
+  "same_tail_bytes": 169519,
+  "changed_preview": true,
+  "source_unchanged": true,
+  "game_tested": false
+}
