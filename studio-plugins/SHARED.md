@@ -8,6 +8,10 @@
 |BepInEx/plugins/Timeline.dll|7|095, 115, 123, 159, 235, 243, 279|c34eb9b0ef35bf02928cb475f16f28a529a2a07f97c2550c2ce2098353504e7a|
 |BepInEx/plugins/KKS_Plugins/KKS_MaterialEditor.dll|5|026, 033, 128, 145, 267|9e72d250ca262df8a3c3aa93922113e3cdc0103ca1b22ee6cf9c44b04981278b|
 |BepInEx/plugins/KKSAPI.dll|4|007, 008, 109, 111|866464809d1bd04450a35850c23f9d17a0d1e5a166ed9f5dc525c506fc04ef01|
+|BepInEx/plugins/FYUV/FYUV.KKS.dll|4|089, 169, 173, 174|42ad384ca5372364d821903205ffe0a80b99083ccb40e6efd3a4e08f74d185bc|
+|BepInEx/plugins/FYUV/Aemeath.dll|4|089, 169, 173, 174|ba3bdc0f1bd9e1170d598b0874973b0cc9244275a6754eda51caf8debbf8b44a|
+|BepInEx/plugins/FYUV/KKS.FyuvStraightAlpha.dll|4|089, 169, 173, 174|268fc81609bf06051e6e317423445a1ba6d2721d2b38a2749dba873a1006c61f|
+|BepInEx/plugins/FYUV/KKS.AemeathExrFix.dll|4|089, 169, 173, 174|91c3714d9dfc9b4e5637f918acd905af304fd1f2c7b59d13ed9c30a2ea405286|
 |BepInEx/plugins/KKSPE.dll|3|010, 123, 163|1c8e2b66ccd613b0a0fb6cb794fb0221b8bc427356c5f30724ba50cf0a4ee92f|
 |BepInEx/plugins/Unity.Console.BepInEx.dll|3|095, 118, 121|12c7da0421bd02eb09cac8af568b350da99f4eb3db276ca9adb4f4d5a9818285|
 |BepInEx/plugins/RSkoi_ComponentUtil.KKS.dll|3|141, 257, 283|38f4927dfb0ff0fcebc35d312f547a7c436c6f9af71cf1274b35184042bc2392|

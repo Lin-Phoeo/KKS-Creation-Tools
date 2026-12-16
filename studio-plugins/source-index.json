@@ -1,5 +1,113 @@
 [
   {
+    "local": "records/plugin-batch-20261216-14/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261216-14/BatchHarness.cs",
+    "localSHA": "c13105cc0f275c9ea408c24b3538057855ab3792471191f72233dec7d46308ec",
+    "retainedSHA": "1a2803111a92348783e3022c44dd00b998e095afb787128aad716e865e062f06"
+  },
+  {
+    "local": "records/plugin-batch-20261216-14/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261216-14/BatchHarness.csproj",
+    "localSHA": "e6946cd4bf60b6e0b92e04fcc92a190291fb8753a5a602ff3fb3e6b80b3a9b06",
+    "retainedSHA": "bab41590de8cfc899cd98e61f775bac52790b51b3f2911935bd1f21294b55c80"
+  },
+  {
+    "local": "records/plugin-batch-20261216-14/Checks.cs",
+    "retained": "source/plugin-batch-20261216-14/Checks.cs",
+    "localSHA": "2c675454c921947238c2d6a0927b28ed094e99b5e78f596b4fa038bacb1846d2",
+    "retainedSHA": "84372149499ad8fe107e89ddc35f766fe1d8bf67e64b50110860b503c353c240"
+  },
+  {
+    "local": "records/plugin-batch-20261216-14/terms.json",
+    "retained": "source/plugin-batch-20261216-14/terms.json",
+    "localSHA": "3cd82025a8940cb04d4b46e3e1eb844e16acd0d41b745c0243d6665d1fd6c8a5",
+    "retainedSHA": "b6ce503dc0c9a23277a37b27f7e62ac79c9dea2b454f4a3daf276613324053e5"
+  },
+  {
+    "local": "records/plugin-batch-20261216-14/physics/ColliderSound182Checks.cs",
+    "retained": "source/plugin-batch-20261216-14/physics/ColliderSound182Checks.cs",
+    "localSHA": "aa19f23e1cbf7525ceeca2a52ee344a6e546a0c3ba30963fd2f678fc1519473b",
+    "retainedSHA": "67aeb84aecb71f281e62f272d7ec3f2b677c4fd9884093967d65f7688ebbab95"
+  },
+  {
+    "local": "records/plugin-batch-20261216-14/physics/ColliderSound182PhysicsWitness.cs",
+    "retained": "source/plugin-batch-20261216-14/physics/ColliderSound182PhysicsWitness.cs",
+    "localSHA": "c04073ac24e50c398dc54cc920c6b6da5ff8bbdc99460b93ae1239b21aac0515",
+    "retainedSHA": "75ddb91f69cafa7fa39d4a000c9840f92f1c2d8a877afb14f130f724473481b9"
+  },
+  {
+    "local": "records/plugin-batch-20261216-14/physics/PhysicsControllerChecks.cs",
+    "retained": "source/plugin-batch-20261216-14/physics/PhysicsControllerChecks.cs",
+    "localSHA": "5fdb5a082682dcd4034c509112a23d3d0e7c0d4042c6677c4f428a90faae0413",
+    "retainedSHA": "c80768c215cef28c928c9501d3e80034bfb7332154e8cf802c8e88282425edc1"
+  },
+  {
+    "local": "records/plugin-batch-20261216-14/physics/SyntheticWave182.cs",
+    "retained": "source/plugin-batch-20261216-14/physics/SyntheticWave182.cs",
+    "localSHA": "ef0c41a0506cf64790fb0bcfd64b02337834395ca43999193575b1b64f65a956",
+    "retainedSHA": "27b87e6b18bd19e7de87dffaa36ff4bbd7209135d6559e5c8bdfd0267e892bc5"
+  },
+  {
+    "local": "records/plugin-batch-20261216-14/effects/EffectChecks.cs",
+    "retained": "source/plugin-batch-20261216-14/effects/EffectChecks.cs",
+    "localSHA": "8977226a1bdb3982e6cdc043f69d764e8ac9218d26e22d44913ea16e077ae0b9",
+    "retainedSHA": "8977226a1bdb3982e6cdc043f69d764e8ac9218d26e22d44913ea16e077ae0b9"
+  },
+  {
+    "local": "records/plugin-batch-20261216-15/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261216-15/BatchHarness.cs",
+    "localSHA": "5bd61ed53bc1c8dca179a43a8eac840b071da5562bdd201495a9dcf4c3a93021",
+    "retainedSHA": "c57b4dbfcc0ca1a9de563f5f2457921630e00eb3e7db93bc964a135ac6f1cae6"
+  },
+  {
+    "local": "records/plugin-batch-20261216-15/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261216-15/BatchHarness.csproj",
+    "localSHA": "3121013d0998460f166dff8f3f07b883205a6a12fff17dd778e6ed72d4702d9c",
+    "retainedSHA": "fed880da915c984bc4c1672381497317f6837e2bfb50eb3c0b7f552c679588a7"
+  },
+  {
+    "local": "records/plugin-batch-20261216-15/Checks.cs",
+    "retained": "source/plugin-batch-20261216-15/Checks.cs",
+    "localSHA": "1231bf62ceeed14f3030d2355b6932c75abdbcce44ecdf3e7cf3656bfd094f34",
+    "retainedSHA": "e6af5310295976cbe3b7d89def8a9f9f586f6aca9d71f8474038afafa84a2c62"
+  },
+  {
+    "local": "records/plugin-batch-20261216-15/terms.json",
+    "retained": "source/plugin-batch-20261216-15/terms.json",
+    "localSHA": "e22705b12f89b7e6600a60cbc3aa4794b7148bd91cdb630529a7bf03e193da60",
+    "retainedSHA": "19a9e698ee4cf0d2ba819a7c4ce1267c8432fd635b65aa16591413d5a3453b3a"
+  },
+  {
+    "local": "records/plugin-batch-20261216-15/image/ImageChecks.cs",
+    "retained": "source/plugin-batch-20261216-15/image/ImageChecks.cs",
+    "localSHA": "22a7569368c4c867446e837a758d5bb928c14f2c079c2cde4300038956d25172",
+    "retainedSHA": "22a7569368c4c867446e837a758d5bb928c14f2c079c2cde4300038956d25172"
+  },
+  {
+    "local": "records/plugin-batch-20261216-15/fyuv-compat/codec-fix/AemeathExrFix.cs",
+    "retained": "source/plugin-batch-20261216-15/fyuv-compat/codec-fix/AemeathExrFix.cs",
+    "localSHA": "7f31e0557a5cfdf50528f00c19a0777a90768cf444291fda24befbbd6410dc1e",
+    "retainedSHA": "7f31e0557a5cfdf50528f00c19a0777a90768cf444291fda24befbbd6410dc1e"
+  },
+  {
+    "local": "records/plugin-batch-20261216-15/fyuv-compat/color-fix/StraightAlpha.cs",
+    "retained": "source/plugin-batch-20261216-15/fyuv-compat/color-fix/StraightAlpha.cs",
+    "localSHA": "4582da6e440d0a5ee9447f87403863726cf678e8355ae69d52ed2af3986794dc",
+    "retainedSHA": "4582da6e440d0a5ee9447f87403863726cf678e8355ae69d52ed2af3986794dc"
+  },
+  {
+    "local": "records/plugin-batch-20261216-15/fyuv-compat/build.ps1",
+    "retained": "source/plugin-batch-20261216-15/fyuv-compat/build.ps1",
+    "localSHA": "c3847128c255c6952d62bf7f939b67127f8d063fb5a3968db545da6ba03e8982",
+    "retainedSHA": "c3847128c255c6952d62bf7f939b67127f8d063fb5a3968db545da6ba03e8982"
+  },
+  {
+    "local": "records/plugin-batch-20261216-14/bindings.json",
+    "retained": "source/plugin-batch-20261216-14/bindings.json",
+    "localSHA": "98586ff2f0f9352416184eb4ade97c7d00de6f9fc37ecef2b1d9c3fe7b4d8fc0",
+    "retainedSHA": "b092f65bd45fc47345c6ef87c7b921ed0b0faec61a2a42e1a5f1d552d2bff9da"
+  },
+  {
     "local": "records/plugin-batch-20261216-13/BatchHarness.cs",
     "retained": "source/plugin-batch-20261216-13/BatchHarness.cs",
     "localSHA": "e93088530709cbc5963df62a8dbe34e6972db11dfa2fb9a4b26ccaa509bd7b8a",

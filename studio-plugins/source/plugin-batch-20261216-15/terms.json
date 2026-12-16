@@ -1,0 +1,34 @@
+[
+  {
+    "pluginGuid": "com.fox.fuckyouruvs",
+    "kind": "header",
+    "source": "Fuck your UVs 2.0.0",
+    "value": "UV 编辑器 / FYUV 2.0.0",
+    "section": null,
+    "settingKey": null
+  },
+  {
+    "pluginGuid": "com.fox.fuckyouruvs",
+    "kind": "category",
+    "source": "Keyboard shortcuts",
+    "value": "快捷键",
+    "section": null,
+    "settingKey": null
+  },
+  {
+    "pluginGuid": "com.fox.fuckyouruvs",
+    "kind": "setting",
+    "source": "Toggle editor",
+    "value": "显示或隐藏 UV 编辑器",
+    "section": "Keyboard shortcuts",
+    "settingKey": "Toggle editor"
+  },
+  {
+    "pluginGuid": "com.fox.fuckyouruvs",
+    "kind": "description",
+    "source": "Open or close the UV editor.",
+    "value": "打开或关闭 UV 编辑器。",
+    "section": "Keyboard shortcuts",
+    "settingKey": "Toggle editor"
+  }
+]
