@@ -1,0 +1,32 @@
+{
+  "tag": "v2.0.1",
+  "source_sha256_before_equals_after": {
+    "utils/file_manager.py": "ef9a94f6acb84c4e56ae43c0427481e26e151d795af1a9284b65c3ac56218719",
+    "tasks/uninstall_contents.py": "d234578c22b0d061591347ab5fccb8edeee678e67c6f617e117a5e86b6c14be0",
+    "kkafio_cli.py": "8c8e374d738982f18d106dd0ccf495a622b35f249fb8d0e8855f844efa12c972",
+    "tasks/create_backup.py": "73b86e12351126bfa592970ffdf7ba93db3fb82743bc3d46f9400f69bb82f02e"
+  },
+  "patch_sha256": "ef9a9dba99f8ed19ace488b6ec54cab20cc8e4d5fa61dec5b46fb9ba7ff5989b",
+  "git_apply_check": true,
+  "compile": true,
+  "python": "3.14.7",
+  "mode": "in-memory patched definitions, synthetic files, mock 7z/config/logger, no EXE",
+  "passed": [
+    "missing-7z",
+    "no-selection",
+    "missing-dir",
+    "inside",
+    "existing",
+    "launch",
+    "warning",
+    "fatal",
+    "absent",
+    "zero",
+    "bad-test",
+    "race",
+    "ok",
+    "uninstall-cli",
+    "uninstall-task",
+    "uninstall-helper"
+  ]
+}

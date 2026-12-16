@@ -1,0 +1,21 @@
+{
+  "mode": "CIL static only",
+  "studio_tested": false,
+  "original_fixture_replayed": false,
+  "sha256": "0339BD53771281D8144C46A6A93451879BB4186AE9D84FCC760F267194F84FF5",
+  "checks": {
+    "no global sleep setter": true,
+    "no global timestep setter": true,
+    "no layer mutation": true,
+    "reload only requests off": true,
+    "no queued routines": true,
+    "no hierarchy queries in cleanup": true,
+    "no immediate destruction or unowned body lookup": true,
+    "only registered skeleton and private drag creation paths": true,
+    "no FK IK neck cursor or constraint takeover": true,
+    "OnDisable": true,
+    "OnDestroy": true,
+    "OnApplicationQuit": true,
+    "drag release on focus and pause": true
+  }
+}

@@ -4,6 +4,20 @@ const out=__dirname;
 const game=fs.realpathSync(process.argv[3]);
 const sha=b=>crypto.createHash("sha256").update(b).digest("hex");
 const input=[
+"plugin-batch-20261216-20/kkafio/KKAFIO-v2.0.1.patch",
+"plugin-batch-20261216-20/kkafio/receipt.json",
+"plugin-batch-20261216-20/kkafio/roundtrip.py",
+"plugin-batch-20261216-20/kkafio/roundtrip.json",
+"plugin-batch-20261216-20/kkafio/README.md",
+"plugin-batch-20261216-20/ragdoll/Controller.part",
+"plugin-batch-20261216-20/ragdoll/Drag.part",
+"plugin-batch-20261216-20/ragdoll/README.md",
+"plugin-batch-20261216-20/ragdoll/build.py",
+"plugin-batch-20261216-20/ragdoll/verify.ps1",
+"plugin-batch-20261216-20/ragdoll/check-cleanup.ps1",
+"plugin-batch-20261216-20/ragdoll/zh-CN.json",
+"plugin-batch-20261216-20/ragdoll/cleanup-test.json",
+"plugin-batch-20261216-20/ragdoll/offline.json",
 "plugin-batch-20261216-19/shadow-profile.json",
 "plugin-batch-20261216-19/timeline051/LoopBoundary.cs",
 "plugin-batch-20261216-19/timeline051/Replay051.ps1",
@@ -132,7 +146,9 @@ for(const i of ["","-02","-03","-04","-05","-06","-07"]){
 const log=[];
 for(const f of input){
  const raw=fs.readFileSync(path.join(root,"records",f));
- const sanitized=raw.toString("utf8").replaceAll(game.split(path.sep).join("/"),"__KKS_ROOT__").replaceAll(game,"__KKS_ROOT__").replace(/\r\n/g,"\n").split("\n").map(x=>x.trimEnd()).join("\n").trimEnd()+"\n";
+ // Preserve patch context, including whitespace-only lines.
+ const sanitized=f.endsWith(".patch") ? raw.toString("utf8") : raw.toString("utf8").replaceAll(game.split(path.sep).join("/"),"__KKS_ROOT__").replaceAll(game,"__KKS_ROOT__").replace(/\r\n/g,"\n").split("\n").map(x=>x.trimEnd()).join("\n").trimEnd()+"\n";
+ if (f.endsWith(".patch") && sha(raw)!==sha(sanitized)) throw Error("Patch bytes changed: "+f);
  if(/(?:\b[A-Z]:[\\/]|file:\/\/|https?:\/\/|administrator|\bpassword\b|authorization:|api[_-]?key|sk-[a-z0-9]{16})/i.test(sanitized)){console.log("hold",f);continue}
  const to=path.join(out,"source",f);
  fs.mkdirSync(path.dirname(to),{recursive:true});

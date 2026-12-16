@@ -1,5 +1,89 @@
 [
   {
+    "local": "records/plugin-batch-20261216-20/kkafio/KKAFIO-v2.0.1.patch",
+    "retained": "source/plugin-batch-20261216-20/kkafio/KKAFIO-v2.0.1.patch",
+    "localSHA": "ef9a9dba99f8ed19ace488b6ec54cab20cc8e4d5fa61dec5b46fb9ba7ff5989b",
+    "retainedSHA": "ef9a9dba99f8ed19ace488b6ec54cab20cc8e4d5fa61dec5b46fb9ba7ff5989b"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/kkafio/receipt.json",
+    "retained": "source/plugin-batch-20261216-20/kkafio/receipt.json",
+    "localSHA": "88200ce685fef259d64de096b27b25a462fb6795ce912931d7086cfcd390b465",
+    "retainedSHA": "6f1d62ed47e714f397e65a27d82850ac7a0ce15f67d59f85eeb74a00dacbbde5"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/kkafio/roundtrip.py",
+    "retained": "source/plugin-batch-20261216-20/kkafio/roundtrip.py",
+    "localSHA": "82dff7fd246532d57aa3371f23f7dfd10c6450001a2e009392e020ac9cf3be17",
+    "retainedSHA": "82dff7fd246532d57aa3371f23f7dfd10c6450001a2e009392e020ac9cf3be17"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/kkafio/roundtrip.json",
+    "retained": "source/plugin-batch-20261216-20/kkafio/roundtrip.json",
+    "localSHA": "0a5c63e7b0b5b3469e4cb3aba2cdad6d865803de98395986d3a458694473d0e1",
+    "retainedSHA": "0915fe2d577d4e5ca2f7c9b57b6b4f473fc054ef01cf24feec6837cf1fbedb4a"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/kkafio/README.md",
+    "retained": "source/plugin-batch-20261216-20/kkafio/README.md",
+    "localSHA": "8718497d78541f00ffb59ef44adb73395d336308c703021b5094120c7d2154d7",
+    "retainedSHA": "8718497d78541f00ffb59ef44adb73395d336308c703021b5094120c7d2154d7"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/ragdoll/Controller.part",
+    "retained": "source/plugin-batch-20261216-20/ragdoll/Controller.part",
+    "localSHA": "8078724ea1d61478917c2f59e9367f4a8dfeb47fdc37209e667f9d3994ce4c4d",
+    "retainedSHA": "8078724ea1d61478917c2f59e9367f4a8dfeb47fdc37209e667f9d3994ce4c4d"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/ragdoll/Drag.part",
+    "retained": "source/plugin-batch-20261216-20/ragdoll/Drag.part",
+    "localSHA": "db15bc02bc0f39053a699667388d7ead685cbc1b9ddcdb141c3b66fe1db2f4fe",
+    "retainedSHA": "db15bc02bc0f39053a699667388d7ead685cbc1b9ddcdb141c3b66fe1db2f4fe"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/ragdoll/README.md",
+    "retained": "source/plugin-batch-20261216-20/ragdoll/README.md",
+    "localSHA": "91a1270aba38d0cf865932e4a36a40bcb48d7651a99d595d020ec3612c913667",
+    "retainedSHA": "91a1270aba38d0cf865932e4a36a40bcb48d7651a99d595d020ec3612c913667"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/ragdoll/build.py",
+    "retained": "source/plugin-batch-20261216-20/ragdoll/build.py",
+    "localSHA": "14d9a673713e75aa31b0724f7723805ff99346b781af746b67ffad3ec2f7cab0",
+    "retainedSHA": "14d9a673713e75aa31b0724f7723805ff99346b781af746b67ffad3ec2f7cab0"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/ragdoll/verify.ps1",
+    "retained": "source/plugin-batch-20261216-20/ragdoll/verify.ps1",
+    "localSHA": "35593e68e908d580bb9d31958040cd7a461c01c4d7456bb3295875aca155cb03",
+    "retainedSHA": "35593e68e908d580bb9d31958040cd7a461c01c4d7456bb3295875aca155cb03"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/ragdoll/check-cleanup.ps1",
+    "retained": "source/plugin-batch-20261216-20/ragdoll/check-cleanup.ps1",
+    "localSHA": "d3244f6c609a4114255e83aab875ff1600d7e8bcafe6c786c5e80891285acb67",
+    "retainedSHA": "d3244f6c609a4114255e83aab875ff1600d7e8bcafe6c786c5e80891285acb67"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/ragdoll/zh-CN.json",
+    "retained": "source/plugin-batch-20261216-20/ragdoll/zh-CN.json",
+    "localSHA": "5b7b12b23b05b93f619487538e08cd041b42d4e6389b028e28f10f40cb8b8dbb",
+    "retainedSHA": "62e083d10ca8be98210cedc4d4d56c000f567fa447985e6edee4828399f79506"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/ragdoll/cleanup-test.json",
+    "retained": "source/plugin-batch-20261216-20/ragdoll/cleanup-test.json",
+    "localSHA": "f68670988dd33cbad39660fa99bcc035f80bc36d124b51e089a699b78168bd0b",
+    "retainedSHA": "c5e31ac3bda1f39a0741f40036fca70e81c83dc839e6e5bbc5de5c48e2723c03"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/ragdoll/offline.json",
+    "retained": "source/plugin-batch-20261216-20/ragdoll/offline.json",
+    "localSHA": "6a8949078844648e968766c969abfaa78668529dd823192952a28edd42cf502c",
+    "retainedSHA": "2d9fe2cf566dbcf25d11192ec40c901c255f0b505d9faf07994141d45bc058f2"
+  },
+  {
     "local": "records/plugin-batch-20261216-19/shadow-profile.json",
     "retained": "source/plugin-batch-20261216-19/shadow-profile.json",
     "localSHA": "21d8baed7ea91de516ebf34dd4ff623bee27919d694c23cd31af001aeba4d80e",

@@ -1,0 +1,177 @@
+    enum Phase { Idle, Pending, Built, Prepared, Active }
+    Phase phase;
+    float due;
+    Transform rig;
+    readonly List<Component> owned = new List<Component>();
+    readonly List<Behaviour> paused = new List<Behaviour>();
+    bool stopping, rejected;
+
+    public bool fireRagdoll
+    {
+        get => phase != Phase.Idle;
+        set
+        {
+            if (!value) { rejected = false; if (fireRagdoll) Cleanup(); return; }
+            if (stopping || fireRagdoll || rejected || !Available || !isActiveAndEnabled) return;
+            try
+            {
+                rig = transform.Find("BodyTop/p_cf_body_bone");
+                CheckRig();
+                Pending.Add(this);
+                phase = Phase.Pending;
+                due = Time.time + 2f;
+            }
+            catch (Exception e) { Reject(e); }
+        }
+    }
+
+    internal void Toggle()
+    {
+        rejected = false;
+        fireRagdoll = !fireRagdoll;
+    }
+
+    void Reject(Exception e)
+    {
+        rejected = true;
+        Cleanup();
+        Debug.LogWarning("[KKSRagdollRevamp #273] 已停止或拒绝启动：" + e.Message);
+    }
+
+    void CheckRig()
+    {
+        var oci = StudioObjectExtensions.GetOCIChar(ChaControl);
+        if (!rig || !rig.gameObject.activeInHierarchy || transform.Find("BodyTop/p_cf_body_bone") != rig ||
+            oci == null || oci.charInfo != ChaControl || oci.oiCharInfo == null || !oci.fkCtrl || !oci.finalIK)
+            throw new InvalidOperationException("角色或骨架尚未就绪，或已发生更换");
+        if (oci.oiCharInfo.enableFK || oci.oiCharInfo.enableIK || oci.fkCtrl.enabled || oci.finalIK.enabled)
+            throw new InvalidOperationException("请先关闭角色的 FK 和 IK");
+    }
+
+    protected override void OnCardBeingSaved(GameMode mode) { }
+    protected override void OnReload(GameMode mode) { fireRagdoll = false; }
+    void OnDisable() { fireRagdoll = false; }
+    protected override void OnDestroy() { try { Cleanup(); } finally { base.OnDestroy(); } }
+    void OnApplicationQuit() { Cleanup(); }
+
+    protected override void Update()
+    {
+        try
+        {
+            if (!Available) { if (fireRagdoll) Cleanup(); return; }
+            if (Application.isFocused && ActivateRagdollAll.Value.IsDown()) Toggle();
+            if (!fireRagdoll) return;
+            CheckRig();
+            for (int i = 0; i < owned.Count; i++)
+                if (!owned[i]) throw new InvalidOperationException("物理组件已被移除");
+            if (phase == Phase.Active || Time.time < due) return;
+            if (phase == Phase.Pending)
+            {
+                AssignBones();
+                string issue = CheckConsistency();
+                if (issue.Length != 0) throw new InvalidOperationException(issue);
+                CalculateAxes();
+                if (pelvis.GetComponentInParent<Rigidbody>() || pelvis.GetComponentInChildren<Rigidbody>(true) ||
+                    pelvis.GetComponentInChildren<Joint>(true))
+                    throw new InvalidOperationException("骨架已有刚体或关节");
+                foreach (var bone in bones)
+                    if (bone.anchor.GetComponent<Collider>())
+                        throw new InvalidOperationException("骨骼已有碰撞体：" + bone.name);
+                BuildCapsules();
+                AddBreastColliders();
+                AddHeadCollider();
+                BuildBodies();
+                BuildJoints();
+                CalculateMass();
+                phase = Phase.Built;
+                due = Time.time + 1f;
+                return;
+            }
+            if (phase == Phase.Built)
+            {
+                if (StilettoFix.Value) PauseOptional("Stiletto.HeelInfo");
+                if (!fireRagdoll) return;
+                phase = Phase.Prepared;
+                due = Time.time + 0.01f;
+                return;
+            }
+            var animator = rig.GetComponent<Animator>();
+            if (!animator) throw new InvalidOperationException("缺少身体动画控制器");
+            Pause(animator);
+            Pause(rig.GetComponent<ObservableLateUpdateTrigger>());
+            Pause(transform.Find(leftHandName + "/cf_s_hand_L")?.GetComponent<Animator>());
+            Pause(transform.Find(rightHandName + "/cf_s_hand_R")?.GetComponent<Animator>());
+            if (ToggleKKABMX.Value) PauseOptional("KKABMX.Core.BoneController");
+            if (!fireRagdoll) return;
+            CheckRig();
+            foreach (var part in owned) if (part is Collider c) c.enabled = true;
+            var hips = OwnCollider(pelvis);
+            Physics.IgnoreCollision(hips, OwnCollider(leftHips));
+            Physics.IgnoreCollision(hips, OwnCollider(rightHips));
+            foreach (var bone in bones)
+            {
+                bone.body.isKinematic = false;
+                bone.body.useGravity = true;
+            }
+            phase = Phase.Active;
+        }
+        catch (Exception e) { Reject(e); }
+        finally { base.Update(); }
+    }
+
+    Collider OwnCollider(Transform target) => owned.OfType<Collider>().First(c => c.transform == target);
+    internal bool Owns(Rigidbody body) => phase == Phase.Active && body && owned.Contains(body);
+
+    T Create<T>(Transform anchor) where T : Component
+    {
+        T part = anchor.gameObject.AddComponent<T>();
+        if (!part) throw new InvalidOperationException(typeof(T).Name + " 创建失败");
+        owned.Add(part);
+        if (part is Collider collider) collider.enabled = false;
+        return part;
+    }
+
+    void PauseOptional(string fullName)
+    {
+        foreach (var b in GetComponents<Behaviour>())
+            if (b && b.GetType().FullName == fullName) Pause(b);
+    }
+
+    void Pause(Behaviour b)
+    {
+        if (!fireRagdoll || !b || !b.enabled) return;
+        paused.Add(b);
+        b.enabled = false;
+    }
+
+    internal void Cleanup()
+    {
+        if (stopping) return;
+        stopping = true;
+        phase = Phase.Idle;
+        try
+        {
+            Pending.Remove(this);
+            CancelDrag(this);
+            // Reverse build order releases every joint before any rigidbody.
+            for (int i = owned.Count - 1; i >= 0; --i)
+            {
+                var part = owned[i];
+                if (!part) continue;
+                if (part is Rigidbody body) Attempt(() => body.isKinematic = true);
+                if (part is Collider collider) Attempt(() => collider.enabled = false);
+                Attempt(() => Destroy(part));
+            }
+            owned.Clear();
+            for (int i = paused.Count - 1; i >= 0; --i)
+            {
+                var b = paused[i];
+                Attempt(() => { if (b && !b.enabled) b.enabled = true; });
+            }
+            paused.Clear();
+            bones = null;
+            rootBone = null;
+            rig = null;
+        }
+        finally { stopping = false; }
+    }

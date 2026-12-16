@@ -1,0 +1,152 @@
+--- a/utils/file_manager.py
++++ b/utils/file_manager.py
+@@ -97,17 +97,5 @@
+ 
+     def find_and_remove(self, file_type: str, source_path: str | Path, destination_folder: str | Path):
+-        """Remove file if it exists at the destination."""
+-        source_path = Path(source_path)
+-        destination_folder = Path(destination_folder)
+-
+-        base_name = source_path.name
+-        destination_path = destination_folder / base_name
+-
+-        if destination_path.exists():
+-            try:
+-                destination_path.unlink()
+-                logger.removed(file_type, base_name)
+-            except OSError as e:
+-                logger.error(file_type, base_name)
++        raise RuntimeError("已禁用按同名卸载。文件名无法证明归属，永久删除可能误删其他作品或共享模组。")
+ 
+     @staticmethod
+@@ -156,14 +144,17 @@
+     def create_game_archive(self, folders: list[Literal["mods", "UserData", "BepInEx"]], archive_path: Union[str, Path]):
+         """Create an archive of the given folders using 7zip."""
+-        path_to_7zip = self._find_7zip()
++        from tempfile import TemporaryDirectory
++
++        path_to_7zip = self.find_7zip()
+         if not path_to_7zip:
+-            logger.error("SCRIPT", "7zip not found. Unable to create backup")
+-            raise Exception()
+-        
+-        archive_path = Path(archive_path)
+-        archive_path = archive_path.with_suffix(".7z")
+-
+-        if archive_path.exists():
+-            archive_path.unlink()
++            raise RuntimeError("找不到 7-Zip，未创建备份。")
++        folders = [Path(f).resolve() for f in folders]
++        if not folders or not all(f.is_dir() for f in folders):
++            raise ValueError("没有选择备份目录或所选目录不存在。")
++        target = Path(archive_path).with_suffix(".7z").absolute()
++        if target.exists() or target.is_symlink():
++            raise FileExistsError(f"已有同名备份，请另选文件名。{target}")
++        if any(target.resolve().is_relative_to(f) for f in folders):
++            raise ValueError("备份不能写入所选源目录。")
+ 
+         exclude_folders = [
+@@ -179,27 +170,29 @@
+         ]
+ 
+-        cmd = [path_to_7zip, "a", "-t7z", "-bsp1", str(archive_path)]
+-        cmd += [str(f) for f in folders]
+-        cmd += [f"-xr!{folder}" for folder in exclude_folders]
+-
+-        process = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, cwd=self.config.game_path['base'])
+-
+-        self.write_backup_info(archive_path, process.pid)
+-        while True:
+-            line = process.stdout.readline()
+-            if not line:
+-                break
+-            if line.strip():
+-                logger.info("7-Zip", line.strip())
+-
+-        process.wait()
+-
+-        self.backup_info_path.unlink(missing_ok=True)
+-
+-        # Check the return code
+-        if process.returncode not in [0, 1]:
+-            logger.error("7-Zip", f"Exited with return code: {process.returncode}")
+-            raise Exception(f"7-zip exited with return code: {process.returncode}")
+-        
++        with TemporaryDirectory(dir=target.parent) as work:
++            archive_path = Path(work) / "pending.7z"
++            cmd = [path_to_7zip, "a", "-t7z", "-bsp1", str(archive_path)]
++            cmd += [str(f) for f in folders]
++            cmd += [f"-xr!{folder}" for folder in exclude_folders]
++            with subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
++                                  text=True, errors="replace", cwd=self.config.game_path["base"]) as process:
++                try:
++                    self.write_backup_info(archive_path, process.pid)
++                    for line in process.stdout:
++                        if line.strip():
++                            logger.info("7-Zip", line.strip())
++                    if process.wait() != 0:
++                        raise RuntimeError(f"7-Zip 备份未完成，退出码 {process.returncode}")
++                except BaseException:
++                    process.kill()
++                    raise
++                finally:
++                    self.backup_info_path.unlink(missing_ok=True)
++            if not archive_path.is_file() or not archive_path.stat().st_size:
++                raise RuntimeError("没有生成有效的备份文件。")
++            subprocess.run([path_to_7zip, "t", str(archive_path)], check=True)
++            # Windows rename refuses a competing destination.
++            archive_path.rename(target)
++
+     def write_backup_info(self, archive_path: Path, pid: int):
+         with open(self.backup_info_path, "w") as f:
+--- a/tasks/uninstall_contents.py
++++ b/tasks/uninstall_contents.py
+@@ -56,25 +56,4 @@
+ 
+     def run(self):
+-        folder_path = self.input_path
+-        if not str(folder_path).strip() or str(folder_path) == ".":
+-            logger.error("UNINST", "InputPath is not set.")
+-            raise Exception("InputPath is not set")
+-        if not folder_path.exists():
+-            logger.error("UNINST", f"InputPath does not exist: {folder_path}")
+-            raise Exception(f"InputPath does not exist: {folder_path}")
+-        foldername = folder_path.name
+-        logger.line()
+-        logger.info("FOLDER", foldername)
+-
+-        file_list, _ = self.file_manager.find_all_files(folder_path)
+-
+-        for file in file_list:
+-            path, size, extension = file
+-            match extension:
+-                case ".zipmod":
+-                    self.file_manager.find_and_remove("MODS", path, self.game_path["mods"])
+-                case ".png":
+-                    self.resolve_png(path)
+-                case _:
+-                    pass
+-        logger.line()
++        logger.error("UNINST", "已禁用按同名卸载。文件名无法证明归属，永久删除可能误删其他作品或共享模组。")
++        raise RuntimeError("已禁用按同名卸载。文件名无法证明归属，永久删除可能误删其他作品或共享模组。")
+--- a/kkafio_cli.py
++++ b/kkafio_cli.py
+@@ -74,9 +74,6 @@
+ 
+ def run_uninstall_contents(config, file_manager, input_path: str | None = None):
+-    from tasks.uninstall_contents import UninstallContents
+-    from pathlib import Path
+-    if input_path is not None:
+-        config.uninstall_contents["InputPath"] = Path(input_path)
+-    UninstallContents(config, file_manager).run()
++    print("已禁用按同名卸载。文件名无法证明归属，永久删除可能误删其他作品或共享模组。", file=sys.stderr)
++    raise RuntimeError("已禁用按同名卸载。文件名无法证明归属，永久删除可能误删其他作品或共享模组。")
+ 
+ 
+@@ -658,5 +655,5 @@
+ 
+     # uninstall-contents
+-    p = sub.add_parser("uninstall-contents", help="Remove cards / mods from the game")
++    p = sub.add_parser("uninstall-contents", help="已禁用按同名永久删除")
+     p.add_argument("--input", "-i", metavar="DIR", default=None,
+                    help="Folder to scan (default: UninstallContents.InputPath from config)")
