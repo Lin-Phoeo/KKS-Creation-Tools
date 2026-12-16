@@ -4,6 +4,11 @@ const out=__dirname;
 const game=fs.realpathSync(process.argv[3]);
 const sha=b=>crypto.createHash("sha256").update(b).digest("hex");
 const input=[
+"plugin-batch-20261216-17/fix/ExitGuard.cs",
+"plugin-batch-20261216-17/fix/ExitGuard.csproj",
+"plugin-batch-20261216-17/Checks.cs",
+"plugin-batch-20261216-17/BatchHarness.cs",
+"plugin-batch-20261216-17/BatchHarness.csproj",
 "plugin-batch-20261216-16/BatchHarness.cs",
 "plugin-batch-20261216-16/BatchHarness.csproj",
 "plugin-batch-20261216-16/Checks.cs",

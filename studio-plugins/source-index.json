@@ -1,5 +1,35 @@
 [
   {
+    "local": "records/plugin-batch-20261216-17/fix/ExitGuard.cs",
+    "retained": "source/plugin-batch-20261216-17/fix/ExitGuard.cs",
+    "localSHA": "fb8acfcf49d80be717276d64e83df03f442bec7fdb01f28c1ccd42569d9b233b",
+    "retainedSHA": "c68dff6492f2b8db8f7b514029c1021e8d18ac676ee820e5e4c56cd92ca59110"
+  },
+  {
+    "local": "records/plugin-batch-20261216-17/fix/ExitGuard.csproj",
+    "retained": "source/plugin-batch-20261216-17/fix/ExitGuard.csproj",
+    "localSHA": "395563521f4393203bed6d02dfe6cc8faf62f6bea935ae05f4d7ae16b2a38304",
+    "retainedSHA": "90e8b831c7951d9e8789345989df245614dc07e6b3bb8efa4e104718ff07015b"
+  },
+  {
+    "local": "records/plugin-batch-20261216-17/Checks.cs",
+    "retained": "source/plugin-batch-20261216-17/Checks.cs",
+    "localSHA": "81af8d90c07e115330fb259b85b6b1e8294043f163d6c56cba9509ab16a4f6e0",
+    "retainedSHA": "8d259144f65be5c93928855d27bc93d44150269a0a525bd5c3b5df4c60dea731"
+  },
+  {
+    "local": "records/plugin-batch-20261216-17/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261216-17/BatchHarness.cs",
+    "localSHA": "30cf4d071d3b6c5d33377d0b937e4f22f15550f35a3634560552e1e8c90c0c9d",
+    "retainedSHA": "6553a23de7ffea2611d8f815c49c9441036bfe41be4f64fada9dc13f029fc3df"
+  },
+  {
+    "local": "records/plugin-batch-20261216-17/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261216-17/BatchHarness.csproj",
+    "localSHA": "9c265b6e3360e4985bd6beab2d6014c021b5566235c72822c885cf290aae49f5",
+    "retainedSHA": "160de146270270342a19a38bcc5fe82cfa743dfc14036dcdf6b5f71845edbc64"
+  },
+  {
     "local": "records/plugin-batch-20261216-16/BatchHarness.cs",
     "retained": "source/plugin-batch-20261216-16/BatchHarness.cs",
     "localSHA": "cc9de5f0d59f7fe4d86fd7c1d3471ab2c319e0221895142e66c97a1cecd40e10",

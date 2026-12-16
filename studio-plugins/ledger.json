@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "selection": "11c172d4c1d9c80769b3a1c153c996082f57c0d82db8be43e9da7aa374179443",
-  "reviewDate": "2026-12-16T02:21:46.117Z",
+  "reviewDate": "2026-12-16T03:07:34.208Z",
   "passed": 162,
   "rows": [
     {
@@ -719,7 +719,12 @@
         "records/plugin-batch-20261215-04/RESULT.md",
         "records/plugin-batch-20261215-04/deployment.json",
         "records/plugin-batch-20261215-04/run-1/result.json",
-        "records/plugin-batch-20261215-04/run-1/completion.json"
+        "records/plugin-batch-20261215-04/run-1/completion.json",
+        "records/plugin-batch-20261216-17/RESULT.md",
+        "records/plugin-batch-20261216-17/deployment.json",
+        "records/plugin-batch-20261216-17/run-1/completion.json",
+        "records/plugin-batch-20261216-17/run-1/result.json",
+        "records/plugin-batch-20261216-17/run-1/unity.log"
       ]
     },
     {
@@ -4723,7 +4728,12 @@
         "records/plugin-batch-20261215/RESULT.md",
         "records/plugin-batch-20261215/deployment.json",
         "records/plugin-batch-20261215/run-1/result.json",
-        "records/plugin-batch-20261215/run-1/completion.json"
+        "records/plugin-batch-20261215/run-1/completion.json",
+        "records/plugin-batch-20261216-17/RESULT.md",
+        "records/plugin-batch-20261216-17/deployment.json",
+        "records/plugin-batch-20261216-17/run-1/completion.json",
+        "records/plugin-batch-20261216-17/run-1/result.json",
+        "records/plugin-batch-20261216-17/run-1/unity.log"
       ]
     },
     {
