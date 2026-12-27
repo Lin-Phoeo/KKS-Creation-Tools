@@ -1,0 +1,121 @@
+    internal static readonly HashSet<KKRagdollController> Pending = new HashSet<KKRagdollController>();
+    static KKRagdollRevampBase instance;
+    internal static bool Available => instance && instance.isActiveAndEnabled;
+    internal static void Attempt(System.Action action)
+    {
+        try { action(); } catch (System.Exception e) { Debug.LogException(e); }
+    }
+    void OnEnable() { if (StudioAPI.InsideStudio) instance = this; }
+    void OnDisable() { Shutdown(); }
+    void OnDestroy() { Shutdown(); }
+    void OnApplicationQuit() { Shutdown(); }
+    void Shutdown()
+    {
+        EndDrag();
+        if (!ReferenceEquals(instance, this)) return;
+        instance = null;
+        foreach (var c in new List<KKRagdollController>(Pending)) Attempt(c.Cleanup);
+        Pending.Clear();
+    }
+    void OnApplicationFocus(bool focus) { if (!focus) EndDrag(); }
+    void OnApplicationPause(bool pause) { if (pause) EndDrag(); }
+    internal static void CancelDrag(KKRagdollController owner)
+    {
+        if (instance && ReferenceEquals(instance.dragOwner, owner)) instance.EndDrag();
+    }
+    KKRagdollController dragOwner;
+    Camera view;
+    Studio.CameraControl locked;
+    Rigidbody target;
+    GameObject handle;
+    SpringJoint spring;
+    float distance, dragBefore, angularBefore, dragSet, angularSet;
+
+    void Update()
+    {
+        if (!Available || !Application.isFocused) { if (handle) EndDrag(); return; }
+        try
+        {
+            if (ActivateRagdoll.Value.IsDown())
+                foreach (var item in StudioAPI.GetSelectedCharacters())
+                {
+                    var cha = item.GetChaControl();
+                    var ctrl = cha ? cha.GetComponent<KKRagdollController>() : null;
+                    if (ctrl) ctrl.Toggle();
+                }
+            if (!ReferenceEquals(handle, null))
+            {
+                if (!ClickDragToggle.Value || !Input.GetMouseButton(0) || Input.GetMouseButton(1) ||
+                    !dragOwner || !dragOwner.Owns(target) || target.isKinematic || !view || !view.isActiveAndEnabled ||
+                    view != Camera.main || !spring || spring.connectedBody != target ||
+                    (!ReferenceEquals(locked, null) && (!locked || !AutoLockCamera.Value || locked.enabled)))
+                { EndDrag(); return; }
+                distance = Mathf.Max(0.01f, distance + Mathf.Sign(Input.mouseScrollDelta.y) *
+                    (Input.mouseScrollDelta.y == 0f ? 0f : ThrowDistance.Value));
+                spring.transform.position = view.ScreenPointToRay(Input.mousePosition).GetPoint(distance);
+            }
+            else if (Pending.Count > 0 && ClickDragToggle.Value && Input.GetMouseButtonDown(0) && !Input.GetMouseButton(1)
+                     && (!UnityEngine.EventSystems.EventSystem.current || !UnityEngine.EventSystems.EventSystem.current.IsPointerOverGameObject()))
+                BeginDrag();
+        }
+        catch (System.Exception e) { EndDrag(); Debug.LogException(e); }
+    }
+
+    void BeginDrag()
+    {
+        var cam = Camera.main;
+        if (!cam) return;
+        var hits = Physics.RaycastAll(cam.ScreenPointToRay(Input.mousePosition));
+        System.Array.Sort(hits, (a,b) => a.distance.CompareTo(b.distance));
+        foreach (var hit in hits)
+        {
+            var rb = hit.rigidbody;
+            if (!rb || rb.isKinematic) continue;
+            var owner = rb.GetComponentInParent<KKRagdollController>();
+            if (!owner || !owner.Owns(rb)) continue;
+            var visibility = rb.GetComponentInParent<Studio.OptionItemCtrl>();
+            if (visibility && !visibility.outsideVisible) continue;
+            var control = cam.GetComponent<Studio.CameraControl>();
+            if (AutoLockCamera.Value && !control) return;
+            dragOwner = owner;
+            view = cam;
+            distance = hit.distance;
+            handle = new GameObject("KKSRagdollRevamp drag");
+            handle.transform.position = hit.point;
+            handle.AddComponent<Rigidbody>().isKinematic = true;
+            spring = handle.AddComponent<SpringJoint>();
+            spring.spring = k_Spring.Value;
+            spring.damper = k_Damper.Value;
+            spring.maxDistance = k_Distance.Value;
+            spring.connectedBody = rb;
+            dragBefore = rb.drag;
+            angularBefore = rb.angularDrag;
+            dragSet = k_Drag.Value;
+            angularSet = k_AngularDrag.Value;
+            target = rb;
+            rb.drag = dragSet;
+            rb.angularDrag = angularSet;
+            if (AutoLockCamera.Value && control.enabled) { locked = control; control.enabled = false; }
+            break;
+        }
+    }
+
+    void EndDrag()
+    {
+        var cameraControl = locked;
+        var rb = target;
+        var joint = spring;
+        var go = handle;
+        locked = null;
+        target = null;
+        spring = null;
+        handle = null;
+        dragOwner = null;
+        view = null;
+        Attempt(() => { if (cameraControl && !cameraControl.enabled) cameraControl.enabled = true; });
+        Attempt(() => { if (rb && rb.drag == dragSet) rb.drag = dragBefore; });
+        Attempt(() => { if (rb && rb.angularDrag == angularSet) rb.angularDrag = angularBefore; });
+        Attempt(() => { if (joint) joint.connectedBody = null; });
+        Attempt(() => { if (go) Destroy(go); });
+    }
+}

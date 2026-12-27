@@ -1,0 +1,7 @@
+{
+  "checks": 10,
+  "scope": "Extracted candidate C# methods with synthetic Unity objects. No game runtime.",
+  "studio": false,
+  "controller": "AF4A36147E21432C930714CC27D89D702B25DE560844220A10DE82921228C911",
+  "drag": "2E014FD364E50B9BF0011C32E0E494E59720E977A2DB931DC59972E49C49C754"
+}

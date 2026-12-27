@@ -15,7 +15,7 @@ using WebSocketSharp.Server;
 
 namespace StudioMcp.Bridge
 {
-    [BepInPlugin("com.tomtom.studiomcp", "Studio MCP Bridge", "0.2.1")]
+    [BepInPlugin("com.tomtom.studiomcp", "Studio MCP Bridge", "0.2.2")]
     [BepInProcess("CharaStudio.exe")]
     [BepInDependency(PluginAccess.PoseEditorId, BepInDependency.DependencyFlags.SoftDependency)]
     [BepInDependency(PluginAccess.TimelineId, BepInDependency.DependencyFlags.SoftDependency)]
@@ -228,6 +228,23 @@ namespace StudioMcp.Bridge
             if (method == "animation.catalog") return NativeAnimationCommands.Catalog(args);
             if (method == "character.animation_get") return NativeAnimationCommands.Get(Characters.GetCharacter((int)args["objectId"]));
             if (method == "character.animation_set") return NativeAnimationCommands.Set(Characters.GetCharacter((int)args["objectId"]), args);
+            if (method.StartsWith("character.face_", StringComparison.Ordinal) || method.StartsWith("character.gaze_", StringComparison.Ordinal))
+            {
+#if KKS
+                if (args["objectId"] == null || args["objectId"].Type != JTokenType.Integer || (long)args["objectId"] < 0 || (long)args["objectId"] > int.MaxValue)
+                    throw new ArgumentException("objectId must be a non-negative integer.");
+                var character = Characters.GetCharacter((int)args["objectId"]);
+                switch (method)
+                {
+                    case "character.face_catalog": return CharacterFaceCommands.Catalog(character);
+                    case "character.face_get": return CharacterFaceCommands.Face(character);
+                    case "character.face_set": return CharacterFaceCommands.SetFace(character, args);
+                    case "character.gaze_get": return CharacterFaceCommands.Gaze(character);
+                    case "character.gaze_set": return CharacterFaceCommands.SetGaze(character, args);
+                }
+#endif
+                throw new NotSupportedException("This face/gaze operation requires the KKS bridge.");
+            }
             if (method.StartsWith("video_export.", StringComparison.Ordinal)) return VideoExport.Execute(method, args);
             if (method.StartsWith("character.", StringComparison.Ordinal)) return Characters.Execute(method, args);
             if (method.StartsWith("pose.", StringComparison.Ordinal)) return PoseEditor.Execute(method, args);
@@ -268,6 +285,7 @@ namespace StudioMcp.Bridge
                 || method == "object.set_visible" || method == "tonemap.set" || method == "dof_compat.set"
                 || method == "scene.add_folder" || method == "object.set_parent"
                 || method == "character.kinematics" || method == "character.control_set" || method == "character.animation_set"
+                || method == "character.face_set" || method == "character.gaze_set"
                 || method == "pose.bone_set" || method == "pose.bone_reset" || method == "pose.blendshape_set" || method == "pose.blendshape_reset"
                 || method == "timeline.control" || method == "timeline.settings" || method == "timeline.track_create"
                 || method == "timeline.track_set" || method == "timeline.track_remove" || method == "timeline.keyframe_set" || method == "timeline.keyframe_remove"

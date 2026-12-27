@@ -1,0 +1,23 @@
+#set exe CharaStudio
+#enable fallback
+Fang=虎牙
+Left Fang Length=左虎牙长度
+Left Fang Spacing=左虎牙间距
+Right Fang Length=右虎牙长度
+Right Fang Spacing=右虎牙间距
+Single side=单侧显示
+Both=双侧
+Left=左侧
+Right=右侧
+Side to edit=编辑侧
+Split XYZ scale sliders=分开调整 XYZ 缩放
+Move=移动
+Top=上衣
+Bottom=下装
+Gloves=手套
+Pantyhose=连裤袜
+Legwear=袜子
+Indoor Shoes=室内鞋
+Shoes=鞋子
+Bra=胸罩
+Underwear=内裤

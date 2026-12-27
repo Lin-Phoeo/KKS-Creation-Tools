@@ -1,0 +1,18 @@
+{
+  "120": [
+    "Show controller = P",
+    "P + LeftControl + LeftAlt"
+  ],
+  "12": [
+    "HideGizmoHotkey = F9",
+    "F9 + LeftControl"
+  ],
+  "91": [
+    "Toggle UI = L + LeftAlt",
+    "L + LeftControl + LeftShift"
+  ],
+  "92": [
+    "Toggle UI = G + LeftAlt",
+    "G + LeftControl + LeftShift"
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "pluginGuid": "StudioExtraMoveAxis",
+    "kind": "header",
+    "section": null,
+    "settingKey": null,
+    "source": "ExtraMoveAxisPLUS 2.0",
+    "value": "右下角额外操作轴 PLUS 2.0"
+  },
+  {
+    "pluginGuid": "StudioExtraMoveAxis",
+    "kind": "category",
+    "section": null,
+    "settingKey": null,
+    "source": "Extra gizmos",
+    "value": "额外操作控件"
+  },
+  {
+    "pluginGuid": "StudioExtraMoveAxis",
+    "kind": "setting",
+    "section": "Extra gizmos",
+    "settingKey": "Show extra move gizmo",
+    "source": "Show extra move gizmo",
+    "value": "显示右下角额外变换控件"
+  },
+  {
+    "pluginGuid": "StudioExtraMoveAxis",
+    "kind": "description",
+    "section": "Extra gizmos",
+    "settingKey": "Show extra move gizmo",
+    "source": "Show extra set of gizmos in the bottom right corner of the screen. An object must be selected for gizmo to be visible.You can use left toolbar to turn the gizmo on or off.",
+    "value": "在屏幕右下角显示一组额外的变换控件（移动、旋转和缩放）。选中物件后才会显示，也可通过左侧工具栏按钮开关。"
+  },
+  {
+    "pluginGuid": "StudioExtraMoveAxis",
+    "kind": "setting",
+    "section": "Extra gizmos",
+    "settingKey": "Use selected object as reference",
+    "source": "Use selected object as reference",
+    "value": "移动轴以所选物件为参照"
+  },
+  {
+    "pluginGuid": "StudioExtraMoveAxis",
+    "kind": "description",
+    "section": "Extra gizmos",
+    "settingKey": "Use selected object as reference",
+    "source": "If true, using the extra XYZ move gizmo is the same as using the default gizmo on the currently selected object (so direction of the arrow may not be the same as direction of movement).\nIf false, current camera position is used as the reference frame, so using the extra XYZ gizmo will move the object to where the gizmo arrows are actually pointing.\nChange currently selected object to apply the setting.",
+    "value": "启用后，右下角额外 XYZ 移动轴沿用当前所选物件的坐标系，箭头朝向可能与物件实际移动方向不同。关闭后，以当前相机坐标系为参照，物件沿额外移动轴箭头所指方向移动。更改后需切换当前所选物件才会生效。"
+  }
+]

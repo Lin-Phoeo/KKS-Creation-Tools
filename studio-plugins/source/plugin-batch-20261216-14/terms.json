@@ -1,0 +1,50 @@
+[
+  {
+    "pluginGuid": "com.kkstudio.liquidfluid",
+    "kind": "header",
+    "source": "LiquidFluid 1.6.5",
+    "value": "流体模拟 / LiquidFluid 1.6.5",
+    "settingKey": null,
+    "section": null
+  },
+  {
+    "pluginGuid": "com.kkstudio.liquidfluid",
+    "kind": "category",
+    "source": "General",
+    "value": "常规",
+    "settingKey": null,
+    "section": null
+  },
+  {
+    "pluginGuid": "com.kkstudio.liquidfluid",
+    "kind": "setting",
+    "source": "Toggle UI",
+    "value": "显示或隐藏流体模拟面板",
+    "settingKey": "Toggle UI",
+    "section": "General"
+  },
+  {
+    "pluginGuid": "com.kkstudio.softflesh",
+    "kind": "header",
+    "source": "SoftFlesh 1.1.0",
+    "value": "软组织形变 / SoftFlesh 1.1.0",
+    "settingKey": null,
+    "section": null
+  },
+  {
+    "pluginGuid": "com.kkstudio.softflesh",
+    "kind": "category",
+    "source": "General",
+    "value": "常规",
+    "settingKey": null,
+    "section": null
+  },
+  {
+    "pluginGuid": "com.kkstudio.softflesh",
+    "kind": "setting",
+    "source": "Toggle UI",
+    "value": "显示或隐藏软组织形变面板",
+    "settingKey": "Toggle UI",
+    "section": "General"
+  }
+]

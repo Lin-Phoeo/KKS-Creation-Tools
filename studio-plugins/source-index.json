@@ -1,0 +1,1010 @@
+[
+  {
+    "local": "records/plugin-batch-20261216-21/card-preview/CardPreview.cs",
+    "retained": "source/plugin-batch-20261216-21/card-preview/CardPreview.cs",
+    "localSHA": "ca17630b5eebc69b78ba7fc7dce27cd72ab430e652c413175c369119fde16972",
+    "retainedSHA": "ca17630b5eebc69b78ba7fc7dce27cd72ab430e652c413175c369119fde16972"
+  },
+  {
+    "local": "records/plugin-batch-20261216-21/card-preview/build.ps1",
+    "retained": "source/plugin-batch-20261216-21/card-preview/build.ps1",
+    "localSHA": "db90a447c516cfa76658e2797e00ea60be451dea438dd04a5ef0957a1c714d3f",
+    "retainedSHA": "db90a447c516cfa76658e2797e00ea60be451dea438dd04a5ef0957a1c714d3f"
+  },
+  {
+    "local": "records/plugin-batch-20261216-21/card-preview/verification.json",
+    "retained": "source/plugin-batch-20261216-21/card-preview/verification.json",
+    "localSHA": "75236e3be52cfb6bf03630e9614308eafdcd882d906e3700be293c41a27fcdf1",
+    "retainedSHA": "d33b8f3b4a06a1802942b90a9d5c9bb1b549bdbab24c06ac40646584b27e4ae4"
+  },
+  {
+    "local": "records/plugin-batch-20261216-21/card-preview/independent.json",
+    "retained": "source/plugin-batch-20261216-21/card-preview/independent.json",
+    "localSHA": "3d086953da679544fb47c7a7266a235e0ce39f01f87bb1b60c02cf28b72582dc",
+    "retainedSHA": "041566e4627d81670d616cb0cf870a9e0a720ec8c52d8b029b764cf7cfda02e8"
+  },
+  {
+    "local": "records/plugin-batch-20261216-21/card-preview/README.md",
+    "retained": "source/plugin-batch-20261216-21/card-preview/README.md",
+    "localSHA": "66f1562882b1aa581376918ea6b004a971e376fad6cde906c8543399cd60c7aa",
+    "retainedSHA": "66f1562882b1aa581376918ea6b004a971e376fad6cde906c8543399cd60c7aa"
+  },
+  {
+    "local": "records/plugin-batch-20261216-21/projector/GuideVisibility.cs",
+    "retained": "source/plugin-batch-20261216-21/projector/GuideVisibility.cs",
+    "localSHA": "5176a6aa5c73aa99dcc6b79c5378f4df38039b2ccf4f2112360f27c708b5c865",
+    "retainedSHA": "be94f6bcf2b1100a4d0becde7769274f8c159d1aadb50100cef66c267a4cc527"
+  },
+  {
+    "local": "records/plugin-batch-20261216-21/projector/build.ps1",
+    "retained": "source/plugin-batch-20261216-21/projector/build.ps1",
+    "localSHA": "d225f773b51c62854b704b62a270f4083fa71d643a3e215baf513aa8e8c3f11f",
+    "retainedSHA": "432121a38cdc154c5db4e82610a1d2c14cd83db878e3cdc812584f2da85abfce"
+  },
+  {
+    "local": "records/plugin-batch-20261216-21/projector/verify.ps1",
+    "retained": "source/plugin-batch-20261216-21/projector/verify.ps1",
+    "localSHA": "a1b09c9e6f68dbb69d7fe5afb47c65e94b6954eaca7e29d38ce68bd47770997e",
+    "retainedSHA": "a1b09c9e6f68dbb69d7fe5afb47c65e94b6954eaca7e29d38ce68bd47770997e"
+  },
+  {
+    "local": "records/plugin-batch-20261216-21/projector/offline.json",
+    "retained": "source/plugin-batch-20261216-21/projector/offline.json",
+    "localSHA": "49245f2b81deef4746bfe507c4f929585e2cd7058735bc4a109e2c33a4f87027",
+    "retainedSHA": "e4ec0fa20ac4e40c17f3fc2194b3c67972c70bbbf1f5fd618a576a8dc5c40109"
+  },
+  {
+    "local": "records/plugin-batch-20261216-21/projector/README.md",
+    "retained": "source/plugin-batch-20261216-21/projector/README.md",
+    "localSHA": "b95653b066d3c3a3922bf1230fb6eb8f3609dbf42f2a3703cfaab1adbcdcfe10",
+    "retainedSHA": "7e3675e27ad917f2e556a7a636903b88fc22957253b70001ee5a1e2380e8fa7f"
+  },
+  {
+    "local": "records/plugin-batch-20261216-21/items.json",
+    "retained": "source/plugin-batch-20261216-21/items.json",
+    "localSHA": "fae97eadb914a3fb881ce1b7425fe0463b2b1a4c5aa7d3da1197290e62bbe0a6",
+    "retainedSHA": "afb8bfe237e44b45fe22696bdf72426dc2bb9e0cab3fe3a2b6aedc90ab88f588"
+  },
+  {
+    "local": "records/plugin-batch-20261216-21/official/verified.json",
+    "retained": "source/plugin-batch-20261216-21/official/verified.json",
+    "localSHA": "0566140ced5762fcea975532a275f169bb18391652fb62549a63660bd36636ed",
+    "retainedSHA": "989569d9f4c67d7dfb063f9b16c1900baca36b3cac38f92f29cf5de1e173bd6d"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/kkafio/KKAFIO-v2.0.1.patch",
+    "retained": "source/plugin-batch-20261216-20/kkafio/KKAFIO-v2.0.1.patch",
+    "localSHA": "ef9a9dba99f8ed19ace488b6ec54cab20cc8e4d5fa61dec5b46fb9ba7ff5989b",
+    "retainedSHA": "ef9a9dba99f8ed19ace488b6ec54cab20cc8e4d5fa61dec5b46fb9ba7ff5989b"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/kkafio/receipt.json",
+    "retained": "source/plugin-batch-20261216-20/kkafio/receipt.json",
+    "localSHA": "88200ce685fef259d64de096b27b25a462fb6795ce912931d7086cfcd390b465",
+    "retainedSHA": "6f1d62ed47e714f397e65a27d82850ac7a0ce15f67d59f85eeb74a00dacbbde5"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/kkafio/roundtrip.py",
+    "retained": "source/plugin-batch-20261216-20/kkafio/roundtrip.py",
+    "localSHA": "82dff7fd246532d57aa3371f23f7dfd10c6450001a2e009392e020ac9cf3be17",
+    "retainedSHA": "82dff7fd246532d57aa3371f23f7dfd10c6450001a2e009392e020ac9cf3be17"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/kkafio/roundtrip.json",
+    "retained": "source/plugin-batch-20261216-20/kkafio/roundtrip.json",
+    "localSHA": "0a5c63e7b0b5b3469e4cb3aba2cdad6d865803de98395986d3a458694473d0e1",
+    "retainedSHA": "0915fe2d577d4e5ca2f7c9b57b6b4f473fc054ef01cf24feec6837cf1fbedb4a"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/kkafio/README.md",
+    "retained": "source/plugin-batch-20261216-20/kkafio/README.md",
+    "localSHA": "8718497d78541f00ffb59ef44adb73395d336308c703021b5094120c7d2154d7",
+    "retainedSHA": "8718497d78541f00ffb59ef44adb73395d336308c703021b5094120c7d2154d7"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/ragdoll/Controller.part",
+    "retained": "source/plugin-batch-20261216-20/ragdoll/Controller.part",
+    "localSHA": "8078724ea1d61478917c2f59e9367f4a8dfeb47fdc37209e667f9d3994ce4c4d",
+    "retainedSHA": "8078724ea1d61478917c2f59e9367f4a8dfeb47fdc37209e667f9d3994ce4c4d"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/ragdoll/Drag.part",
+    "retained": "source/plugin-batch-20261216-20/ragdoll/Drag.part",
+    "localSHA": "db15bc02bc0f39053a699667388d7ead685cbc1b9ddcdb141c3b66fe1db2f4fe",
+    "retainedSHA": "db15bc02bc0f39053a699667388d7ead685cbc1b9ddcdb141c3b66fe1db2f4fe"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/ragdoll/README.md",
+    "retained": "source/plugin-batch-20261216-20/ragdoll/README.md",
+    "localSHA": "91a1270aba38d0cf865932e4a36a40bcb48d7651a99d595d020ec3612c913667",
+    "retainedSHA": "91a1270aba38d0cf865932e4a36a40bcb48d7651a99d595d020ec3612c913667"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/ragdoll/build.py",
+    "retained": "source/plugin-batch-20261216-20/ragdoll/build.py",
+    "localSHA": "14d9a673713e75aa31b0724f7723805ff99346b781af746b67ffad3ec2f7cab0",
+    "retainedSHA": "14d9a673713e75aa31b0724f7723805ff99346b781af746b67ffad3ec2f7cab0"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/ragdoll/verify.ps1",
+    "retained": "source/plugin-batch-20261216-20/ragdoll/verify.ps1",
+    "localSHA": "35593e68e908d580bb9d31958040cd7a461c01c4d7456bb3295875aca155cb03",
+    "retainedSHA": "35593e68e908d580bb9d31958040cd7a461c01c4d7456bb3295875aca155cb03"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/ragdoll/check-cleanup.ps1",
+    "retained": "source/plugin-batch-20261216-20/ragdoll/check-cleanup.ps1",
+    "localSHA": "d3244f6c609a4114255e83aab875ff1600d7e8bcafe6c786c5e80891285acb67",
+    "retainedSHA": "d3244f6c609a4114255e83aab875ff1600d7e8bcafe6c786c5e80891285acb67"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/ragdoll/zh-CN.json",
+    "retained": "source/plugin-batch-20261216-20/ragdoll/zh-CN.json",
+    "localSHA": "5b7b12b23b05b93f619487538e08cd041b42d4e6389b028e28f10f40cb8b8dbb",
+    "retainedSHA": "62e083d10ca8be98210cedc4d4d56c000f567fa447985e6edee4828399f79506"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/ragdoll/cleanup-test.json",
+    "retained": "source/plugin-batch-20261216-20/ragdoll/cleanup-test.json",
+    "localSHA": "f68670988dd33cbad39660fa99bcc035f80bc36d124b51e089a699b78168bd0b",
+    "retainedSHA": "c5e31ac3bda1f39a0741f40036fca70e81c83dc839e6e5bbc5de5c48e2723c03"
+  },
+  {
+    "local": "records/plugin-batch-20261216-20/ragdoll/offline.json",
+    "retained": "source/plugin-batch-20261216-20/ragdoll/offline.json",
+    "localSHA": "6a8949078844648e968766c969abfaa78668529dd823192952a28edd42cf502c",
+    "retainedSHA": "2d9fe2cf566dbcf25d11192ec40c901c255f0b505d9faf07994141d45bc058f2"
+  },
+  {
+    "local": "records/plugin-batch-20261216-19/shadow-profile.json",
+    "retained": "source/plugin-batch-20261216-19/shadow-profile.json",
+    "localSHA": "21d8baed7ea91de516ebf34dd4ff623bee27919d694c23cd31af001aeba4d80e",
+    "retainedSHA": "cba8d64e5a11e9c5c5f304869b7deee3dc11806ed23d873bd72787351310c67c"
+  },
+  {
+    "local": "records/plugin-batch-20261216-19/timeline051/LoopBoundary.cs",
+    "retained": "source/plugin-batch-20261216-19/timeline051/LoopBoundary.cs",
+    "localSHA": "6a67b08ac126e3201548344d7ea8f88bf1ce2945d24386af38018dfde95cfae3",
+    "retainedSHA": "5c2282db09b60dd6c70240aeca86a1bcdbd2745bca5c8146ae29c47865aa2214"
+  },
+  {
+    "local": "records/plugin-batch-20261216-19/timeline051/Replay051.ps1",
+    "retained": "source/plugin-batch-20261216-19/timeline051/Replay051.ps1",
+    "localSHA": "7e4f0494cd3d0472b24e2b0b158b9d51dbba4eda1994a450d422a3e6bb6196ba",
+    "retainedSHA": "553499a50fea84388ed8c9c802f16b8bf2f3a33dd02e576e875f7f7e82906e85"
+  },
+  {
+    "local": "records/plugin-batch-20261216-19/timeline051/TimelineLoopHarness.cs",
+    "retained": "source/plugin-batch-20261216-19/timeline051/TimelineLoopHarness.cs",
+    "localSHA": "6020a5607fe0b648570b68267ea4597fe5814b85fc15e6063f5f06ac5cb2ffcc",
+    "retainedSHA": "1592c7e3ac29911cb6676109c3a1cad08d9120551f7ac74a7c412f2e9c91358c"
+  },
+  {
+    "local": "records/plugin-batch-20261216-19/timeline051/Timeline051Checks.cs",
+    "retained": "source/plugin-batch-20261216-19/timeline051/Timeline051Checks.cs",
+    "localSHA": "250e47ab8d772a9cf2c514a78954345dcfd4cc701e73851cdc45fe61ce4cb91f",
+    "retainedSHA": "ab4bc140a3ddff2a62e6a2df9e6885f39e98702924865c5274a2d6ef2f9d3ca0"
+  },
+  {
+    "local": "records/plugin-batch-20261216-19/timeline051/Compile051.ps1",
+    "retained": "source/plugin-batch-20261216-19/timeline051/Compile051.ps1",
+    "localSHA": "5a125019c687d40ef5e69eadbec5fd386c317abe7abcb41bf013846ca2817969",
+    "retainedSHA": "590d2912e9aebbc0705c6806f46fc39e61776a34e33580e9b914c650c35470b9"
+  },
+  {
+    "local": "records/plugin-batch-20261216-17/fix/ExitGuard.cs",
+    "retained": "source/plugin-batch-20261216-17/fix/ExitGuard.cs",
+    "localSHA": "fb8acfcf49d80be717276d64e83df03f442bec7fdb01f28c1ccd42569d9b233b",
+    "retainedSHA": "c68dff6492f2b8db8f7b514029c1021e8d18ac676ee820e5e4c56cd92ca59110"
+  },
+  {
+    "local": "records/plugin-batch-20261216-17/fix/ExitGuard.csproj",
+    "retained": "source/plugin-batch-20261216-17/fix/ExitGuard.csproj",
+    "localSHA": "395563521f4393203bed6d02dfe6cc8faf62f6bea935ae05f4d7ae16b2a38304",
+    "retainedSHA": "90e8b831c7951d9e8789345989df245614dc07e6b3bb8efa4e104718ff07015b"
+  },
+  {
+    "local": "records/plugin-batch-20261216-17/Checks.cs",
+    "retained": "source/plugin-batch-20261216-17/Checks.cs",
+    "localSHA": "81af8d90c07e115330fb259b85b6b1e8294043f163d6c56cba9509ab16a4f6e0",
+    "retainedSHA": "8d259144f65be5c93928855d27bc93d44150269a0a525bd5c3b5df4c60dea731"
+  },
+  {
+    "local": "records/plugin-batch-20261216-17/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261216-17/BatchHarness.cs",
+    "localSHA": "30cf4d071d3b6c5d33377d0b937e4f22f15550f35a3634560552e1e8c90c0c9d",
+    "retainedSHA": "6553a23de7ffea2611d8f815c49c9441036bfe41be4f64fada9dc13f029fc3df"
+  },
+  {
+    "local": "records/plugin-batch-20261216-17/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261216-17/BatchHarness.csproj",
+    "localSHA": "9c265b6e3360e4985bd6beab2d6014c021b5566235c72822c885cf290aae49f5",
+    "retainedSHA": "160de146270270342a19a38bcc5fe82cfa743dfc14036dcdf6b5f71845edbc64"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261216-16/BatchHarness.cs",
+    "localSHA": "cc9de5f0d59f7fe4d86fd7c1d3471ab2c319e0221895142e66c97a1cecd40e10",
+    "retainedSHA": "c9366b843e8809a9b1e31f4682c315a5912bab9b5cdb892e140af1581cb318b8"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261216-16/BatchHarness.csproj",
+    "localSHA": "89467559f88e64e070fe2bc8af79df7c5dd03d747a82efcebeb0f8d88c922b6a",
+    "retainedSHA": "e247869fca0a98ccd71c7c723f054d6f40f6a1d6bfded5dfef887804d0c1dabb"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/Checks.cs",
+    "retained": "source/plugin-batch-20261216-16/Checks.cs",
+    "localSHA": "82363c6699e1ae20c583a1ceac6270bd49e7b70a016f2582808a78474ea9e84e",
+    "retainedSHA": "5f80437bb317aed28718a147749389cefedc8102181837af139828cfd95619f9"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/physics/PhysicsControllerChecks.cs",
+    "retained": "source/plugin-batch-20261216-16/physics/PhysicsControllerChecks.cs",
+    "localSHA": "1ad466992f6d5b99c7188b9e40310a01c2230bb4bf6cc509e51b77c3a0c59409",
+    "retainedSHA": "0573acbf11307321d20d1129b00aa7852e04f9de6c649b25ad33d545a3f969bd"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/galatea/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261216-16/galatea/BatchHarness.cs",
+    "localSHA": "b3007e6bcf2bfa9ba6c0d4acc09dd5a6e0f55f35bd6fb35fe9b30087f992961f",
+    "retainedSHA": "94b5deb34a504d345fa5976440dabee05ebd6138a075c4dd2d566605f07332eb"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/galatea/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261216-16/galatea/BatchHarness.csproj",
+    "localSHA": "6c075c9070b5eb82fbc932dc43daa3e579d8a5ce0a0204bcf531726c4693140c",
+    "retainedSHA": "258ea047e0b6543aa479880f069179ba5f95e789a0255dabbb519588d5d8cbd0"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/galatea/Checks.cs",
+    "retained": "source/plugin-batch-20261216-16/galatea/Checks.cs",
+    "localSHA": "c4ceb47b06657b868dc9e26fff17469615b933ac68fd0121d23d6c970470471d",
+    "retainedSHA": "976c0b570b0756724ff9526ed4d220e3c24f09eab1b1b9c600a9b04148cbb38e"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/galatea/GalateaChecks.cs",
+    "retained": "source/plugin-batch-20261216-16/galatea/GalateaChecks.cs",
+    "localSHA": "ae38e7ae63264d0464b173618246a6cdf39030808c1ab3d49ae016b7043fb6c9",
+    "retainedSHA": "1ddb6994fbe06603601014a890f590c66414f1c60f806bb0e59170ffd8147569"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/galatea/PatchGalatea.ps1",
+    "retained": "source/plugin-batch-20261216-16/galatea/PatchGalatea.ps1",
+    "localSHA": "89521761d0d789b3753a61f8b3dcd1c0b3b5df8208bd1e01c92da0b99603be42",
+    "retainedSHA": "637ff93de34a4ce782946c26b53a567a860ecfd8a84f5eec06f6c9552560d6f9"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/fix120/NOTICE.md",
+    "retained": "source/plugin-batch-20261216-16/fix120/NOTICE.md",
+    "localSHA": "bf7c955df7e6ee290f2549924d8e4c474977e52894daf48f22f4559b56215722",
+    "retainedSHA": "26dd50774757d6dd3a765cfecb3f834a7a937938a08d7f379349362a02007344"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/fix120/BreastPhysicsAssemblyInfo.cs",
+    "retained": "source/plugin-batch-20261216-16/fix120/BreastPhysicsAssemblyInfo.cs",
+    "localSHA": "d0ccfcf2c17e7376464c790b7f6dd86c7f156504316ba3e1b4c67b29f489af1e",
+    "retainedSHA": "0c02a505d629fa4e50073f40681813245e0e721425240b0bf60e736d7482d135"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/fix120/Constants.cs",
+    "retained": "source/plugin-batch-20261216-16/fix120/Constants.cs",
+    "localSHA": "2d1044fccb7fadef6be0eb5b1233dfd3d2d2a5c42378ab3727cbbdd7e9bdd788",
+    "retainedSHA": "e460dcbeb8def1e45b1b27d63a32312003e2edd4e2b5eaeaae7db31916380081"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/BreastPhysicsController.cs",
+    "retained": "source/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/BreastPhysicsController.cs",
+    "localSHA": "23622e90a06394bad53ad9272d581d942a342081f2735ae4cecd0dbed3c9716d",
+    "retainedSHA": "2cefd2fd67422192eca7926e2f3f2548b944c1b6d7f63720406ff9cfb76fd674"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/ParamCharaController.cs",
+    "retained": "source/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/ParamCharaController.cs",
+    "localSHA": "1fb65d47b1e74876069dd23e4383f7f1763d97da62d50610244b605beb442234",
+    "retainedSHA": "1bd15fd38af32402774acb641cb04542c0cda332f033100fcb0289088e89c6b9"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/Params/CharaParamControl.cs",
+    "retained": "source/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/Params/CharaParamControl.cs",
+    "localSHA": "1ad668d0d0cc536812534828eb7e49b01b3b56e77fda6210ac25a3eae75c32a1",
+    "retainedSHA": "f4244dc9d45901830717a2dc0158e5d85d9c6ea15bc62ec6ee744ec322c20f03"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/Params/ParamBackup.cs",
+    "retained": "source/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/Params/ParamBackup.cs",
+    "localSHA": "8282e6f760ec1878cc48c0ab56f351344e5ab5256e708862abdc4f11af9862c7",
+    "retainedSHA": "d5db51dc7b6d12ac3dddba63d471a7e2b9b6d1d77a71dd844fae12d82a5850ce"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/Params/ParamBustOrg.cs",
+    "retained": "source/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/Params/ParamBustOrg.cs",
+    "localSHA": "ac1883ff9015be2aed8064f372c84cd84f9914d17e444be2e35cb65a7c7869f9",
+    "retainedSHA": "0d2dd59b7078f5135f4baf8cd5fce45037afde63fbc295de4b37942afe225dd6"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/Params/ParamHipOrg.cs",
+    "retained": "source/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/Params/ParamHipOrg.cs",
+    "localSHA": "2a9c9d550466df141ee259decb6700775fca936f841ef036e07e2eb652e0bec1",
+    "retainedSHA": "ef54bb19e16a673e82a3bff587cbe0bfb31d3622842af80732a230bc56fd3418"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/UI/Parts/SelectableButton.cs",
+    "retained": "source/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/UI/Parts/SelectableButton.cs",
+    "localSHA": "c57c8b499f11c8496d4224ebbfe26cb8b147e81c72f827f5123988f30325d3c2",
+    "retainedSHA": "d405e2ad9b785604b8b266eff5c682e93cc0bde945680682c2f7acf4fce5c4f1"
+  },
+  {
+    "local": "records/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/UI/Util/Skin.cs",
+    "retained": "source/plugin-batch-20261216-16/fix120/Core_BreastPhysicsController/UI/Util/Skin.cs",
+    "localSHA": "285345d52c49972f9ec9fd22ffb550eef5f87fce84b789b45cf34e3aec147424",
+    "retainedSHA": "7cec751cf6977319411f325382f8a6da21893e6c372a81b3517d0ad357a45917"
+  },
+  {
+    "local": "records/plugin-batch-20261216-14/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261216-14/BatchHarness.cs",
+    "localSHA": "c13105cc0f275c9ea408c24b3538057855ab3792471191f72233dec7d46308ec",
+    "retainedSHA": "1a2803111a92348783e3022c44dd00b998e095afb787128aad716e865e062f06"
+  },
+  {
+    "local": "records/plugin-batch-20261216-14/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261216-14/BatchHarness.csproj",
+    "localSHA": "e6946cd4bf60b6e0b92e04fcc92a190291fb8753a5a602ff3fb3e6b80b3a9b06",
+    "retainedSHA": "bab41590de8cfc899cd98e61f775bac52790b51b3f2911935bd1f21294b55c80"
+  },
+  {
+    "local": "records/plugin-batch-20261216-14/Checks.cs",
+    "retained": "source/plugin-batch-20261216-14/Checks.cs",
+    "localSHA": "2c675454c921947238c2d6a0927b28ed094e99b5e78f596b4fa038bacb1846d2",
+    "retainedSHA": "84372149499ad8fe107e89ddc35f766fe1d8bf67e64b50110860b503c353c240"
+  },
+  {
+    "local": "records/plugin-batch-20261216-14/terms.json",
+    "retained": "source/plugin-batch-20261216-14/terms.json",
+    "localSHA": "3cd82025a8940cb04d4b46e3e1eb844e16acd0d41b745c0243d6665d1fd6c8a5",
+    "retainedSHA": "b6ce503dc0c9a23277a37b27f7e62ac79c9dea2b454f4a3daf276613324053e5"
+  },
+  {
+    "local": "records/plugin-batch-20261216-14/physics/ColliderSound182Checks.cs",
+    "retained": "source/plugin-batch-20261216-14/physics/ColliderSound182Checks.cs",
+    "localSHA": "aa19f23e1cbf7525ceeca2a52ee344a6e546a0c3ba30963fd2f678fc1519473b",
+    "retainedSHA": "67aeb84aecb71f281e62f272d7ec3f2b677c4fd9884093967d65f7688ebbab95"
+  },
+  {
+    "local": "records/plugin-batch-20261216-14/physics/ColliderSound182PhysicsWitness.cs",
+    "retained": "source/plugin-batch-20261216-14/physics/ColliderSound182PhysicsWitness.cs",
+    "localSHA": "c04073ac24e50c398dc54cc920c6b6da5ff8bbdc99460b93ae1239b21aac0515",
+    "retainedSHA": "75ddb91f69cafa7fa39d4a000c9840f92f1c2d8a877afb14f130f724473481b9"
+  },
+  {
+    "local": "records/plugin-batch-20261216-14/physics/PhysicsControllerChecks.cs",
+    "retained": "source/plugin-batch-20261216-14/physics/PhysicsControllerChecks.cs",
+    "localSHA": "5fdb5a082682dcd4034c509112a23d3d0e7c0d4042c6677c4f428a90faae0413",
+    "retainedSHA": "c80768c215cef28c928c9501d3e80034bfb7332154e8cf802c8e88282425edc1"
+  },
+  {
+    "local": "records/plugin-batch-20261216-14/physics/SyntheticWave182.cs",
+    "retained": "source/plugin-batch-20261216-14/physics/SyntheticWave182.cs",
+    "localSHA": "ef0c41a0506cf64790fb0bcfd64b02337834395ca43999193575b1b64f65a956",
+    "retainedSHA": "27b87e6b18bd19e7de87dffaa36ff4bbd7209135d6559e5c8bdfd0267e892bc5"
+  },
+  {
+    "local": "records/plugin-batch-20261216-14/effects/EffectChecks.cs",
+    "retained": "source/plugin-batch-20261216-14/effects/EffectChecks.cs",
+    "localSHA": "8977226a1bdb3982e6cdc043f69d764e8ac9218d26e22d44913ea16e077ae0b9",
+    "retainedSHA": "8977226a1bdb3982e6cdc043f69d764e8ac9218d26e22d44913ea16e077ae0b9"
+  },
+  {
+    "local": "records/plugin-batch-20261216-15/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261216-15/BatchHarness.cs",
+    "localSHA": "5bd61ed53bc1c8dca179a43a8eac840b071da5562bdd201495a9dcf4c3a93021",
+    "retainedSHA": "c57b4dbfcc0ca1a9de563f5f2457921630e00eb3e7db93bc964a135ac6f1cae6"
+  },
+  {
+    "local": "records/plugin-batch-20261216-15/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261216-15/BatchHarness.csproj",
+    "localSHA": "3121013d0998460f166dff8f3f07b883205a6a12fff17dd778e6ed72d4702d9c",
+    "retainedSHA": "fed880da915c984bc4c1672381497317f6837e2bfb50eb3c0b7f552c679588a7"
+  },
+  {
+    "local": "records/plugin-batch-20261216-15/Checks.cs",
+    "retained": "source/plugin-batch-20261216-15/Checks.cs",
+    "localSHA": "1231bf62ceeed14f3030d2355b6932c75abdbcce44ecdf3e7cf3656bfd094f34",
+    "retainedSHA": "e6af5310295976cbe3b7d89def8a9f9f586f6aca9d71f8474038afafa84a2c62"
+  },
+  {
+    "local": "records/plugin-batch-20261216-15/terms.json",
+    "retained": "source/plugin-batch-20261216-15/terms.json",
+    "localSHA": "e22705b12f89b7e6600a60cbc3aa4794b7148bd91cdb630529a7bf03e193da60",
+    "retainedSHA": "19a9e698ee4cf0d2ba819a7c4ce1267c8432fd635b65aa16591413d5a3453b3a"
+  },
+  {
+    "local": "records/plugin-batch-20261216-15/image/ImageChecks.cs",
+    "retained": "source/plugin-batch-20261216-15/image/ImageChecks.cs",
+    "localSHA": "22a7569368c4c867446e837a758d5bb928c14f2c079c2cde4300038956d25172",
+    "retainedSHA": "22a7569368c4c867446e837a758d5bb928c14f2c079c2cde4300038956d25172"
+  },
+  {
+    "local": "records/plugin-batch-20261216-15/fyuv-compat/codec-fix/AemeathExrFix.cs",
+    "retained": "source/plugin-batch-20261216-15/fyuv-compat/codec-fix/AemeathExrFix.cs",
+    "localSHA": "7f31e0557a5cfdf50528f00c19a0777a90768cf444291fda24befbbd6410dc1e",
+    "retainedSHA": "7f31e0557a5cfdf50528f00c19a0777a90768cf444291fda24befbbd6410dc1e"
+  },
+  {
+    "local": "records/plugin-batch-20261216-15/fyuv-compat/color-fix/StraightAlpha.cs",
+    "retained": "source/plugin-batch-20261216-15/fyuv-compat/color-fix/StraightAlpha.cs",
+    "localSHA": "4582da6e440d0a5ee9447f87403863726cf678e8355ae69d52ed2af3986794dc",
+    "retainedSHA": "4582da6e440d0a5ee9447f87403863726cf678e8355ae69d52ed2af3986794dc"
+  },
+  {
+    "local": "records/plugin-batch-20261216-15/fyuv-compat/build.ps1",
+    "retained": "source/plugin-batch-20261216-15/fyuv-compat/build.ps1",
+    "localSHA": "c3847128c255c6952d62bf7f939b67127f8d063fb5a3968db545da6ba03e8982",
+    "retainedSHA": "c3847128c255c6952d62bf7f939b67127f8d063fb5a3968db545da6ba03e8982"
+  },
+  {
+    "local": "records/plugin-batch-20261216-14/bindings.json",
+    "retained": "source/plugin-batch-20261216-14/bindings.json",
+    "localSHA": "98586ff2f0f9352416184eb4ade97c7d00de6f9fc37ecef2b1d9c3fe7b4d8fc0",
+    "retainedSHA": "b092f65bd45fc47345c6ef87c7b921ed0b0faec61a2a42e1a5f1d552d2bff9da"
+  },
+  {
+    "local": "records/plugin-batch-20261216-13/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261216-13/BatchHarness.cs",
+    "localSHA": "e93088530709cbc5963df62a8dbe34e6972db11dfa2fb9a4b26ccaa509bd7b8a",
+    "retainedSHA": "aa0a738db73e132bb638f3726a73d8a857bf1295a5d1b21ff3b72603e859287d"
+  },
+  {
+    "local": "records/plugin-batch-20261216-13/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261216-13/BatchHarness.csproj",
+    "localSHA": "e302edb8e08ad5fa509676d53932828436589bf17521ab99f6e1afb0368dab5a",
+    "retainedSHA": "bf900d0b5c7ce6c6823af9cb9f9a173fd5a4a93babff80300ae8921a387af7b7"
+  },
+  {
+    "local": "records/plugin-batch-20261216-13/Checks.cs",
+    "retained": "source/plugin-batch-20261216-13/Checks.cs",
+    "localSHA": "1e2f0e534bed425eddb1d9a1bbc466357ad01a46c276faa97d7a61539af54da9",
+    "retainedSHA": "73808f48421a4f9d9edd47c13e4418f9b66e61c623e3f0aea877f5c25a26ff13"
+  },
+  {
+    "local": "records/plugin-batch-20261216-13/PatchGrey.ps1",
+    "retained": "source/plugin-batch-20261216-13/PatchGrey.ps1",
+    "localSHA": "10fdb1d0b4ccee0752c7c1177ec2c7a705121cd6d2746d860ed2d59ec5af0caa",
+    "retainedSHA": "ee7e0470637dc42412c9fdc38e1bf327bedd8f14482a65d2d790b07a85ceba33"
+  },
+  {
+    "local": "records/plugin-batch-20261216-13/PatchVideo.ps1",
+    "retained": "source/plugin-batch-20261216-13/PatchVideo.ps1",
+    "localSHA": "a6d8884517da4075ddd42295e4dd3a06cef22970c0af4449901f877ff6be7364",
+    "retainedSHA": "a05bb732df02e74238ab4e747cd8f442fc64abbf8eb580a6bf98c63609841b85"
+  },
+  {
+    "local": "records/plugin-batch-20261216-13/legacy/LegacyChecks.cs",
+    "retained": "source/plugin-batch-20261216-13/legacy/LegacyChecks.cs",
+    "localSHA": "f81b125bf9c8d4407236f4b847d4678b815aa6bcf28afb1c17c2f62f110aaf39",
+    "retainedSHA": "f81b125bf9c8d4407236f4b847d4678b815aa6bcf28afb1c17c2f62f110aaf39"
+  },
+  {
+    "local": "records/plugin-batch-20261216-13/media/MediaChecks.cs",
+    "retained": "source/plugin-batch-20261216-13/media/MediaChecks.cs",
+    "localSHA": "9d1140584313b7d6df0831071b00e8e18902938076684255d78acd10c3d7e69c",
+    "retainedSHA": "f76337109b3acfaf3d08ce024cf916896ac16a9764b9c692a30d818c75e4cd4d"
+  },
+  {
+    "local": "records/plugin-batch-20261216-13/terms.json",
+    "retained": "source/plugin-batch-20261216-13/terms.json",
+    "localSHA": "8d1576d7e230ddbea24f88abeb5f92e5c0a05e2b4e79ac70fe50accf4e2c41fd",
+    "retainedSHA": "9085482bafd3e62360ee5ffba38afeb3cf29a748c6b8417617eebb93caf6b501"
+  },
+  {
+    "local": "records/plugin-batch-20261216-12/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261216-12/BatchHarness.cs",
+    "localSHA": "cb0a3b94cc352e2c6d37e0d99a2897402969366101e11d77e58da9362918845a",
+    "retainedSHA": "4acf498f024581c6d93db8e64d8646e2d674c484f4fe9d04342a6fc6e1182617"
+  },
+  {
+    "local": "records/plugin-batch-20261216-12/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261216-12/BatchHarness.csproj",
+    "localSHA": "9e9bf91b03fae70e6c9abcd2f7fe8816d9754e94ae66c30f7370114c00c9582f",
+    "retainedSHA": "846da9bac76d07037fa0fc62afaa8cb9d182c92c04f74a75951e2687d09b8f3b"
+  },
+  {
+    "local": "records/plugin-batch-20261216-12/Checks.cs",
+    "retained": "source/plugin-batch-20261216-12/Checks.cs",
+    "localSHA": "515cf12111283868a485f39202ca9e7b7720e6521774a7ea3b7a0aed287b17e3",
+    "retainedSHA": "9826ca45a6567890f710ee0061389206902b6ed14edfb740caa75d09da360160"
+  },
+  {
+    "local": "records/plugin-batch-20261216-12/Extras.cs",
+    "retained": "source/plugin-batch-20261216-12/Extras.cs",
+    "localSHA": "c65b1dd6ad091066ecd194d2565923a6aefe0a4683e5291d1d528a314ed462ca",
+    "retainedSHA": "bde2c067cff971652bad86e22c421f6e82f45f10abf55b856eea73abf10bf177"
+  },
+  {
+    "local": "records/plugin-batch-20261216-12/camera/CameraChecks.cs",
+    "retained": "source/plugin-batch-20261216-12/camera/CameraChecks.cs",
+    "localSHA": "a2498dc8ab6772c16b02f67ff55e4e1dd1ccd4df602acfcedfa84b46f135dd87",
+    "retainedSHA": "5d5b07ef9b88ede03069346c05abb09e70bb9614a73274fa263d01bf1af9e1d2"
+  },
+  {
+    "local": "records/plugin-batch-20261216-12/camera/bindings.json",
+    "retained": "source/plugin-batch-20261216-12/camera/bindings.json",
+    "localSHA": "15a5b584b06ca18e5111d913f60a9d65489dd80dfb8c2a2bad566bf96c4e0cd5",
+    "retainedSHA": "c2045c75e41613691b51a8a14305c4454ba292dc229f7bf33ddb459433e32f98"
+  },
+  {
+    "local": "records/plugin-batch-20261216-12/terms.json",
+    "retained": "source/plugin-batch-20261216-12/terms.json",
+    "localSHA": "3cf182f5ce7d7f813528d51836b6b2f01f5bce4cafe61200c843048ab175c0e8",
+    "retainedSHA": "f89cd7a102ae42735447096bf83541b1aff0aa9e0a48f169f427bd76333ce972"
+  },
+  {
+    "local": "records/plugin-batch-20261216-11/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261216-11/BatchHarness.cs",
+    "localSHA": "e1d5d7b5cf372cef230c0cffaad9f67a850ecad237d78f9d9727865e4e253951",
+    "retainedSHA": "ebfae40921564ecdf2ead5d7bb419db4002c88d8e675d2d54564040c0a8d5b3c"
+  },
+  {
+    "local": "records/plugin-batch-20261216-11/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261216-11/BatchHarness.csproj",
+    "localSHA": "9acb729462f09df9e56cebf2e321a5140b0927d5c838604656acf4f38efb3352",
+    "retainedSHA": "57915561fa2ce842f1e9e44ebc029e5c68d0c8be96e01275915e6d4ebfe3dc33"
+  },
+  {
+    "local": "records/plugin-batch-20261216-11/Checks.cs",
+    "retained": "source/plugin-batch-20261216-11/Checks.cs",
+    "localSHA": "d498b7d1b1c91c87e630c99835cf7d7ca4b57fe3349abd7851cacefb7a7707b1",
+    "retainedSHA": "9d9630211f10bad047ba7ff8358d8d6ff0210269cec89a1fe41bf358d6c5cea0"
+  },
+  {
+    "local": "records/plugin-batch-20261216-11/BlinkRegression.cs",
+    "retained": "source/plugin-batch-20261216-11/BlinkRegression.cs",
+    "localSHA": "718497dd98a0768c8a81c27050f2632f4ac94d2c230f478dbbefa9de016a8cd6",
+    "retainedSHA": "4d2cb47e4886d9cdcbbd3a5b7fa7a816a9a51f084929bf65db0f7ea46790d6f7"
+  },
+  {
+    "local": "records/plugin-batch-20261216-11/PatchBlink.ps1",
+    "retained": "source/plugin-batch-20261216-11/PatchBlink.ps1",
+    "localSHA": "5d12db810d9cb6f0cf80f26d19af28b68b1685534c909fa0c34827c27b39c497",
+    "retainedSHA": "c2f6de688ff6b2592a2b43648f2b899bd36f35e7d1c2ef39d32618ba4fa015d9"
+  },
+  {
+    "local": "records/plugin-batch-20261216-10/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261216-10/BatchHarness.cs",
+    "localSHA": "a5f711ad0ab0de6c85fcfdfa8efa64f8f5954d4814ab79817ddd55bdff09910a",
+    "retainedSHA": "ad065162544ad175f34fef31c4afda9a8b1a44aa66759df8b71c1ff954ea3357"
+  },
+  {
+    "local": "records/plugin-batch-20261216-10/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261216-10/BatchHarness.csproj",
+    "localSHA": "5c3eec1c452876d7a3a163f026249e3ffd1700e47e3e15ea26691716b9b9e9f0",
+    "retainedSHA": "cb82255a592e3a7bb6976fd852ef7e0da69c8a6124a2a5fc057b97f9142db06e"
+  },
+  {
+    "local": "records/plugin-batch-20261216-10/Checks.cs",
+    "retained": "source/plugin-batch-20261216-10/Checks.cs",
+    "localSHA": "4eff513b45bd49bb17e9af6e4a3385e3fba385515f1c8e65af5170fab68d210c",
+    "retainedSHA": "bef2718e91df28e450f7e24969f26a2dbcfe9db31c497899c3d2e6b616844963"
+  },
+  {
+    "local": "records/plugin-batch-20261216-10/Logic.cs",
+    "retained": "source/plugin-batch-20261216-10/Logic.cs",
+    "localSHA": "3a6c39c399b1e39856669bf82a1b2a3989c492d4efc9f4422ba424d1970c1449",
+    "retainedSHA": "08b892d293e0e2ea648d9522ac2339399fb08ab95ca7e1eb5f9abb4226dce12e"
+  },
+  {
+    "local": "records/plugin-batch-20261216-10/A12Acceptance.cs",
+    "retained": "source/plugin-batch-20261216-10/A12Acceptance.cs",
+    "localSHA": "d633fb2ba7f25bcf107cc40c6e39f34dc93f3ded8e0d933f84e81249f650c6eb",
+    "retainedSHA": "acd3f29a7dc0ffa62e12bd2c20ec62da23c535870694c35091e88d6826f1f7b6"
+  },
+  {
+    "local": "records/plugin-batch-20261216-10/skeleton/SkeletonChecks.cs",
+    "retained": "source/plugin-batch-20261216-10/skeleton/SkeletonChecks.cs",
+    "localSHA": "9c4ac29ee710f79aaa7bcf13682720fb7c0283018d6e9dee90c93759d68ec215",
+    "retainedSHA": "9c4ac29ee710f79aaa7bcf13682720fb7c0283018d6e9dee90c93759d68ec215"
+  },
+  {
+    "local": "records/plugin-batch-20261216-10/PatchSlots.ps1",
+    "retained": "source/plugin-batch-20261216-10/PatchSlots.ps1",
+    "localSHA": "a8b0b5f4f24a9c0b9efcd71440703049ada208cdab80af75159258d9b065feb1",
+    "retainedSHA": "4c3a8c7dbefbc1455dd5e06fbd984af7f72a62d6b3e8399cf63444418c831f36"
+  },
+  {
+    "local": "records/plugin-batch-20261216-10/terms.json",
+    "retained": "source/plugin-batch-20261216-10/terms.json",
+    "localSHA": "add68e48d84c9ec781bcd2609ce804aec3129f19d58e9760fc33f6cdbc1d9efb",
+    "retainedSHA": "9e5583d157b21edd3f74b856460ab6af5dc79568a0e79cb8adfd981cdcee299d"
+  },
+  {
+    "local": "records/plugin-batch-20261216-09/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261216-09/BatchHarness.cs",
+    "localSHA": "f55376a6051083858809d978c24c62f4e68f6665768d699abd9df4cffd05de82",
+    "retainedSHA": "8f5b9340d6f0436bf1bc82a2b42729899c3fcd932fdbbe839548eea8aa62fe72"
+  },
+  {
+    "local": "records/plugin-batch-20261216-09/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261216-09/BatchHarness.csproj",
+    "localSHA": "9d8560f659e284f43a6e56296c93290b8e07362bca0580095d6d913b032d4642",
+    "retainedSHA": "14fa32e8b89aa832a364f06b37cc550b8f6e250aa8e9fd8ada6074c9e9c391e3"
+  },
+  {
+    "local": "records/plugin-batch-20261216-09/Checks.cs",
+    "retained": "source/plugin-batch-20261216-09/Checks.cs",
+    "localSHA": "151121a3349aa925f29fb25ac0d82531c75f972b0c90295fc44892561dcf9a51",
+    "retainedSHA": "bbb20fe34e474e8f806ade3fd779f51f5d80cbde2784f5f97f70f5a244b93b3d"
+  },
+  {
+    "local": "records/plugin-batch-20261216-09/audio/AudioChecks.cs",
+    "retained": "source/plugin-batch-20261216-09/audio/AudioChecks.cs",
+    "localSHA": "a5779c5240d5dcb65559521ec2e8656ad39ece8652a809a9dd90158e648ec096",
+    "retainedSHA": "a70732f4aca80d1ba0107061125f29b0837dbaf11aac7c2d94b81aa00ca85ca3"
+  },
+  {
+    "local": "records/plugin-batch-20261216-09/zh/terms.json",
+    "retained": "source/plugin-batch-20261216-09/zh/terms.json",
+    "localSHA": "3744b59fa9ab8c260f59b018241618ab8b810109665d257cfe6cbbf01035760f",
+    "retainedSHA": "0864dbcf858b6e9109ca8392ee45f541adbcd6d838677cf07590ce3f36bd9062"
+  },
+  {
+    "local": "records/plugin-batch-20261216-09/stage/BepInEx/Translation/zh-CN/Text/Plugins/KK_StudioVoice/0000_StudioVoice_20261216.zh-CN.txt",
+    "retained": "source/plugin-batch-20261216-09/stage/BepInEx/Translation/zh-CN/Text/Plugins/KK_StudioVoice/0000_StudioVoice_20261216.zh-CN.txt",
+    "localSHA": "6b8f256ebf31e3ab8fa07af89796fade9dfbb57222aa8f6150724b6696e42918",
+    "retainedSHA": "123e6fe7782abaed1763e434304c3e17d65899c3e8ff30fff78aba913637832b"
+  },
+  {
+    "local": "records/plugin-batch-20261216-08/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261216-08/BatchHarness.cs",
+    "localSHA": "b0dccd98ef9b87cf51ecad9911c3be711ea9a3ece6a80868d43eaf59ff72bd3e",
+    "retainedSHA": "8ee3a651229894aaafe72077cedf199ae2d191802c3a7e6eb73b8f7b92d6d485"
+  },
+  {
+    "local": "records/plugin-batch-20261216-08/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261216-08/BatchHarness.csproj",
+    "localSHA": "84a0a27688cdc0b04df15bf9ed6b4f642c5e8e366ef97078d3ee2bca3971b082",
+    "retainedSHA": "55fbd3262d69eff8dcc32bb9636dd4ee22c77ccbeb2a1d62b29cadc82e71c1a3"
+  },
+  {
+    "local": "records/plugin-batch-20261216-08/Checks.cs",
+    "retained": "source/plugin-batch-20261216-08/Checks.cs",
+    "localSHA": "df5e33f0880b7b35ec952aa84ce967184d478e2d3c54e0898f2dd62518d46990",
+    "retainedSHA": "e76702f03c8493d4d2d36a2136f3781bd277b991b01582b9d0d18e95fd49b960"
+  },
+  {
+    "local": "records/plugin-batch-20261216-08/ImportChecks.cs",
+    "retained": "source/plugin-batch-20261216-08/ImportChecks.cs",
+    "localSHA": "f96e608ff974c50888cbbfd7a38ade8a48b09a7d7d13b987f74172bcd3129c31",
+    "retainedSHA": "575674937313359c3c790f8fa72890981dd901dde503c1d79238d3a6ac693bae"
+  },
+  {
+    "local": "records/plugin-batch-20261216-08/BoxSelect183Checks.cs",
+    "retained": "source/plugin-batch-20261216-08/BoxSelect183Checks.cs",
+    "localSHA": "6e7274f08c3b8b0efd0fa74e93a0c8fb613701dfae14772fc44d294fcc57230b",
+    "retainedSHA": "e80fd78a1a24ec1903129f61497f5a2fc7d6a5b5c1e19f8dd883490592b03d59"
+  },
+  {
+    "local": "records/plugin-batch-20261216-08/TohykStudioChecks.cs",
+    "retained": "source/plugin-batch-20261216-08/TohykStudioChecks.cs",
+    "localSHA": "7e7f8c8c3ca2507c4af264823dbcbe49451176ad729f8928cde864bc70571639",
+    "retainedSHA": "7563dd572cba5463614f31ebe493cde9e07814226125eb12cccea8512447c912"
+  },
+  {
+    "local": "records/plugin-batch-20261216-08/search/SearchChecks.cs",
+    "retained": "source/plugin-batch-20261216-08/search/SearchChecks.cs",
+    "localSHA": "c8382407f7e2bca054b4451a22e2347bf8b7ec9df99dc300c66e34fa3f059f36",
+    "retainedSHA": "23e55289df97b5ff78727335bf71f381268ea28f312e601ad6a0587c18c2eef0"
+  },
+  {
+    "local": "records/plugin-batch-20261216-08/Patch8.ps1",
+    "retained": "source/plugin-batch-20261216-08/Patch8.ps1",
+    "localSHA": "6d325d47b6e83543d2c8d6f05dcd0b9d302558a703e460b7234aebc0dee3c44a",
+    "retainedSHA": "687205df19458ffbd57164ff0862464250bc6271aa07f22a0b635068f4591483"
+  },
+  {
+    "local": "records/plugin-batch-20261215-07/controls/Controls.cs",
+    "retained": "source/plugin-batch-20261215-07/controls/Controls.cs",
+    "localSHA": "a621c5b7f08efd53da47e6ea72b4622cca4226fa80780b51ea7b508163a99121",
+    "retainedSHA": "b1407774635e348033a1d265d92f2e2d57be49d0152fdab9f9d078eaf704d773"
+  },
+  {
+    "local": "records/plugin-batch-20261215-07/fx/FxChecks.cs",
+    "retained": "source/plugin-batch-20261215-07/fx/FxChecks.cs",
+    "localSHA": "288760a2a624ee30c60b0b7486c860cc1f63b64b9b18a06bd7d28269048946a3",
+    "retainedSHA": "04cc6b3d74e3970e0d3b54ab1e4dbd6e14fa96f55e614ad65163973ca4a0575d"
+  },
+  {
+    "local": "records/plugin-batch-20261215-07/ez/EzChecks.cs",
+    "retained": "source/plugin-batch-20261215-07/ez/EzChecks.cs",
+    "localSHA": "40992601d2a86a91b9f2aff79a405db483f68d73d5b1c27ccf0b4980890a7a46",
+    "retainedSHA": "40404be9b42ae47ede5281e245e31dae979f7f9240f45ea767ed68bff814ebdb"
+  },
+  {
+    "local": "records/plugin-batch-20261215-07/ez/build/PatchEZLights.cs",
+    "retained": "source/plugin-batch-20261215-07/ez/build/PatchEZLights.cs",
+    "localSHA": "3765e96f74d097bbae0dc24581556823ed774713c100c2b6812cd04b5ef32a5d",
+    "retainedSHA": "545edee05dc84c6b8e755a00f41a216f8aa9d4c4af3724d319c37bc6d2587421"
+  },
+  {
+    "local": "records/plugin-batch-20261215-07/ez/terms.json",
+    "retained": "source/plugin-batch-20261215-07/ez/terms.json",
+    "localSHA": "a61391f8a9831c4c7732e421ac0de547314ac965a043c4ad3d84fa1238d7a1f0",
+    "retainedSHA": "664e9b36d62fbf92da44491840ba362235142d825705f41a1ceb8d301e0ddafe"
+  },
+  {
+    "local": "records/plugin-batch-20261215-07/fx/terms.json",
+    "retained": "source/plugin-batch-20261215-07/fx/terms.json",
+    "localSHA": "cb393fdcf2e883a5db6175ea95b84ab252b32f581a7e436cc95a0190f961d705",
+    "retainedSHA": "70a16b71794dc000730758829b59fb230d4515c322717eff1592b8709bcac6c7"
+  },
+  {
+    "local": "records/plugin-batch-20261215-07/accessory/AccessoryChecks.cs",
+    "retained": "source/plugin-batch-20261215-07/accessory/AccessoryChecks.cs",
+    "localSHA": "208aac2c958b4237744d418833134199a1d8bbc86fc37b68285ba788aaa671e7",
+    "retainedSHA": "208aac2c958b4237744d418833134199a1d8bbc86fc37b68285ba788aaa671e7"
+  },
+  {
+    "local": "records/plugin-intake-20261214/wave4/character-ui/source/ExpressionMouthOpenLockFix.cs",
+    "retained": "source/plugin-intake-20261214/wave4/character-ui/source/ExpressionMouthOpenLockFix.cs",
+    "localSHA": "ea2a848737e5a44e2437543e8b7f8924b3cd9f608d215b502f1d8b3516eb532c",
+    "retainedSHA": "ea2a848737e5a44e2437543e8b7f8924b3cd9f608d215b502f1d8b3516eb532c"
+  },
+  {
+    "local": "records/plugin-intake-20261214/click-skirts/helper-fix/StateRepair.cs",
+    "retained": "source/plugin-intake-20261214/click-skirts/helper-fix/StateRepair.cs",
+    "localSHA": "738ed3c1c7711b77c18f79970255ba635af15b11004b8873dd187ee484658a61",
+    "retainedSHA": "32370312e002049d552ee82697f594e8b71e8843447bf7065f432af8cea7f6b4"
+  },
+  {
+    "local": "records/plugin-intake-20261214/radial-shallty/timeline-fix/TimelineFix.cs",
+    "retained": "source/plugin-intake-20261214/radial-shallty/timeline-fix/TimelineFix.cs",
+    "localSHA": "d1fb81e225cf84adf419a97d8bcb215be579a7c203e041f76d6b240b1342414c",
+    "retainedSHA": "d1fb81e225cf84adf419a97d8bcb215be579a7c203e041f76d6b240b1342414c"
+  },
+  {
+    "local": "records/plugin-intake-20261214/lighting-joint/Save130.cs",
+    "retained": "source/plugin-intake-20261214/lighting-joint/Save130.cs",
+    "localSHA": "2720411b1a38f356c030a0196cc43c0dfcfff9166ddddb67df391778aff05c73",
+    "retainedSHA": "3cf20b0a5783eb825c40015d00b93dfad0a5e43276865f9334050084f6b6b3c2"
+  },
+  {
+    "local": "records/plugin-intake-20261214/axis125-live/Axis125Checks.cs",
+    "retained": "source/plugin-intake-20261214/axis125-live/Axis125Checks.cs",
+    "localSHA": "ab875b51dbca780c58d37d73f73305d187cc930c56d0a0b35d4e45a0bf3e4fe3",
+    "retainedSHA": "ab875b51dbca780c58d37d73f73305d187cc930c56d0a0b35d4e45a0bf3e4fe3"
+  },
+  {
+    "local": "records/plugin-intake-20261214/axis125-live/localization.add.zh-CN.json",
+    "retained": "source/plugin-intake-20261214/axis125-live/localization.add.zh-CN.json",
+    "localSHA": "a39707a1be56cc5dc8c7ca8de48dd89ceaff6ef7e4dc934194ed9b68e426cdce",
+    "retainedSHA": "a39707a1be56cc5dc8c7ca8de48dd89ceaff6ef7e4dc934194ed9b68e426cdce"
+  },
+  {
+    "local": "records/plugin-intake-20261214/batch-runtime-wave3/antigravity/AntiGravityChecks.cs",
+    "retained": "source/plugin-intake-20261214/batch-runtime-wave3/antigravity/AntiGravityChecks.cs",
+    "localSHA": "40c22dd1062d2bc4a93a1c67add8622599385644fa0ee6cd34b8e7757e2cc30b",
+    "retainedSHA": "816d0c458f524bb79091ed5ddae651cff9b76fa644126fb56644afeb846508a0"
+  },
+  {
+    "local": "records/plugin-intake-20261214/wave4/modbone-guard/source/ModBoneGuardChecks.cs",
+    "retained": "source/plugin-intake-20261214/wave4/modbone-guard/source/ModBoneGuardChecks.cs",
+    "localSHA": "ef989911144208ad565d246c38972a71f56e73f1ae00204cfd3b8af1eee047c0",
+    "retainedSHA": "ef989911144208ad565d246c38972a71f56e73f1ae00204cfd3b8af1eee047c0"
+  },
+  {
+    "local": "records/plugin-intake-20261214/wave4/modbone-guard/source/CharacterAlphaMaskChecks.cs",
+    "retained": "source/plugin-intake-20261214/wave4/modbone-guard/source/CharacterAlphaMaskChecks.cs",
+    "localSHA": "1ca2a4fac72c86bad2bc91da1fe98bd2a57bc7bbee6ca2cdc4d4f76149f0b0a7",
+    "retainedSHA": "1ca2a4fac72c86bad2bc91da1fe98bd2a57bc7bbee6ca2cdc4d4f76149f0b0a7"
+  },
+  {
+    "local": "records/plugin-batch-20261215-03/blend/source/build.ps1",
+    "retained": "source/plugin-batch-20261215-03/blend/source/build.ps1",
+    "localSHA": "3cfd0add1e90fad8eb0183e8a26d65ad0dfea94e8b9cedd2bd9a974feec731b9",
+    "retainedSHA": "c485f23e785c17ecb6a7285984d1867a7bb1726112cf1f708d6643ad115a3173"
+  },
+  {
+    "local": "records/plugin-batch-20261215-03/optimize-guard.ps1",
+    "retained": "source/plugin-batch-20261215-03/optimize-guard.ps1",
+    "localSHA": "ab968b73489bea2bb2809f3d309cb0c35fc9e7a89213b383227baf08f32404bb",
+    "retainedSHA": "408d05f042028fc4b33d692a39573384df1a247fccb0cfd3540c69ad1792726f"
+  },
+  {
+    "local": "records/plugin-batch-20261215-03/filter.ps1",
+    "retained": "source/plugin-batch-20261215-03/filter.ps1",
+    "localSHA": "51ba3dbe44a869feaa9e4293485a94f863fa58092d564cdd7fd0d65a7d75d07d",
+    "retainedSHA": "2f501f12067c64c21d3e31bc66cb43674ac436d05bae26645d14f12ed22f43ea"
+  },
+  {
+    "local": "records/plugin-batch-20261215-04/clipboard/Copy.cs",
+    "retained": "source/plugin-batch-20261215-04/clipboard/Copy.cs",
+    "localSHA": "d6c2648741693786c7bdb1ff0a019834efdd78914dda75f8cf3596025d2cac1d",
+    "retainedSHA": "d6c2648741693786c7bdb1ff0a019834efdd78914dda75f8cf3596025d2cac1d"
+  },
+  {
+    "local": "records/plugin-batch-20261215-04/clipboard/Copy.csproj",
+    "retained": "source/plugin-batch-20261215-04/clipboard/Copy.csproj",
+    "localSHA": "ad2ff832831f4bc6a1a1db65dd3fd781741f1502b81d48e0b839a332d50580cd",
+    "retainedSHA": "2b0fda1fda8a6919a521b04a7c00cbb4e40f3ddf7022be23422ee5387d69fe8a"
+  },
+  {
+    "local": "records/plugin-batch-20261215-04/clipboard/patch.ps1",
+    "retained": "source/plugin-batch-20261215-04/clipboard/patch.ps1",
+    "localSHA": "cf34f65ae34b499b048f98d482311d95ae7ee28fa299e6ebe04ece81f556539b",
+    "retainedSHA": "1b6de1bc1d335abe43fd1452ce7f68ef159a94e4117e652969ea7ec4d6446dbe"
+  },
+  {
+    "local": "records/plugin-batch-20261215-04/zh/added.json",
+    "retained": "source/plugin-batch-20261215-04/zh/added.json",
+    "localSHA": "7cbd8a194bf8106ef5f80cb38962f614ff31a606ef6636a40e83f850e853267b",
+    "retainedSHA": "7cbd8a194bf8106ef5f80cb38962f614ff31a606ef6636a40e83f850e853267b"
+  },
+  {
+    "local": "records/plugin-batch-20261215-04/cloth/ClothChecks.cs",
+    "retained": "source/plugin-batch-20261215-04/cloth/ClothChecks.cs",
+    "localSHA": "d7cd9839291d957b6d9cf7f2702d76acea8c28df23a0d5aee101fd0214d17b7d",
+    "retainedSHA": "d7cd9839291d957b6d9cf7f2702d76acea8c28df23a0d5aee101fd0214d17b7d"
+  },
+  {
+    "local": "records/plugin-batch-20261215-04/OverlayChecks.cs",
+    "retained": "source/plugin-batch-20261215-04/OverlayChecks.cs",
+    "localSHA": "7700560a26dfcd70ed9bf316bf10b27d4402370cdc81441fbca92a7e29788843",
+    "retainedSHA": "7700560a26dfcd70ed9bf316bf10b27d4402370cdc81441fbca92a7e29788843"
+  },
+  {
+    "local": "records/plugin-batch-20261215-05/expression/ExpressionChecks.cs",
+    "retained": "source/plugin-batch-20261215-05/expression/ExpressionChecks.cs",
+    "localSHA": "5a52926fd77ea4e24e47b6d4ec2f54ce08ec0dd6736c1b8247b83dfd4415e1c3",
+    "retainedSHA": "5a52926fd77ea4e24e47b6d4ec2f54ce08ec0dd6736c1b8247b83dfd4415e1c3"
+  },
+  {
+    "local": "records/plugin-batch-20261215-05/features/FeatureChecks.cs",
+    "retained": "source/plugin-batch-20261215-05/features/FeatureChecks.cs",
+    "localSHA": "7d153c5e903b1c57b5834ff9d4dd264d3c949a795d8514674d61b739f8c3b91d",
+    "retainedSHA": "7d153c5e903b1c57b5834ff9d4dd264d3c949a795d8514674d61b739f8c3b91d"
+  },
+  {
+    "local": "records/plugin-batch-20261215-05/GalateaChecks.cs",
+    "retained": "source/plugin-batch-20261215-05/GalateaChecks.cs",
+    "localSHA": "cfa2f718a3f6c11dffd3425d4b3f73f7ac5eb315c620897eb2d47bff515feb77",
+    "retainedSHA": "cfa2f718a3f6c11dffd3425d4b3f73f7ac5eb315c620897eb2d47bff515feb77"
+  },
+  {
+    "local": "records/plugin-batch-20261215-06/clothing/ClothingChecks.cs",
+    "retained": "source/plugin-batch-20261215-06/clothing/ClothingChecks.cs",
+    "localSHA": "953b8c03a2102f2ba60a237754045c58b7506a01f53ecd99c6f2b57b6fc3ac6f",
+    "retainedSHA": "953b8c03a2102f2ba60a237754045c58b7506a01f53ecd99c6f2b57b6fc3ac6f"
+  },
+  {
+    "local": "records/plugin-batch-20261215-06/stage/BepInEx/Translation/zh-CN/Text/Plugins/KKS_PseudoMakerExtras/0000_Extras-20261215.zh-CN.txt",
+    "retained": "source/plugin-batch-20261215-06/stage/BepInEx/Translation/zh-CN/Text/Plugins/KKS_PseudoMakerExtras/0000_Extras-20261215.zh-CN.txt",
+    "localSHA": "2828bfb9105265130a8a9ec2647d0e275778b78a54243cea1af0bf1b16ba86fd",
+    "retainedSHA": "2828bfb9105265130a8a9ec2647d0e275778b78a54243cea1af0bf1b16ba86fd"
+  },
+  {
+    "local": "records/plugin-batch-20261215/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261215/BatchHarness.cs",
+    "localSHA": "ad02de703c206b5494310f3c242de9409bad38de5d429bce092b2699f2c51573",
+    "retainedSHA": "c9f0caac3d4f6057a37e2d894d01c9253e5cf64b8fcfdbb00bf35c9eb41b73f3"
+  },
+  {
+    "local": "records/plugin-batch-20261215/Checks.cs",
+    "retained": "source/plugin-batch-20261215/Checks.cs",
+    "localSHA": "a4d9b77d0ece2058e8ac6b9cf880956a2e883a0eec62c4717db37af2f44e24c1",
+    "retainedSHA": "b8ec43c8216e81bbcf4adedd29061b01498e83c93726a7ff9057c3e4fafd4664"
+  },
+  {
+    "local": "records/plugin-batch-20261215/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261215/BatchHarness.csproj",
+    "localSHA": "6997cd8c33773f383bbd970cf251ea01e7fb84e41923b4b97619b6f1da99e824",
+    "retainedSHA": "e8968e65ceda6858b3d7de16a8ef4a9e2eaa76ed823d9696806f7036e92f60b3"
+  },
+  {
+    "local": "records/plugin-batch-20261215-02/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261215-02/BatchHarness.cs",
+    "localSHA": "b07d05c70d75961c111062069d5554a0dce0fe047cae5c6f55d8ced5dfde38f7",
+    "retainedSHA": "b07d05c70d75961c111062069d5554a0dce0fe047cae5c6f55d8ced5dfde38f7"
+  },
+  {
+    "local": "records/plugin-batch-20261215-02/Checks.cs",
+    "retained": "source/plugin-batch-20261215-02/Checks.cs",
+    "localSHA": "eca1f623b3894150472aaf52c6cfa47ef6bd5b44c61c98c58a6a0dcacb841fb7",
+    "retainedSHA": "eca1f623b3894150472aaf52c6cfa47ef6bd5b44c61c98c58a6a0dcacb841fb7"
+  },
+  {
+    "local": "records/plugin-batch-20261215-02/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261215-02/BatchHarness.csproj",
+    "localSHA": "410b326e683613f8507272df3ba288766b05013c70c4f3b2f1bcdbf0591e8863",
+    "retainedSHA": "6307e8ee2a57e76ec83f0db38c32ef2866a1d2fb1376977e4dfa15a2f003814f"
+  },
+  {
+    "local": "records/plugin-batch-20261215-03/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261215-03/BatchHarness.cs",
+    "localSHA": "ad724f744c93716b78a41228fac5d915ae9abd1f79ccca60e52f276776145826",
+    "retainedSHA": "ad724f744c93716b78a41228fac5d915ae9abd1f79ccca60e52f276776145826"
+  },
+  {
+    "local": "records/plugin-batch-20261215-03/Checks.cs",
+    "retained": "source/plugin-batch-20261215-03/Checks.cs",
+    "localSHA": "70b05227e5d9621dbe6566278e0769edab6d1a8ab87226035399a3993742da15",
+    "retainedSHA": "70b05227e5d9621dbe6566278e0769edab6d1a8ab87226035399a3993742da15"
+  },
+  {
+    "local": "records/plugin-batch-20261215-03/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261215-03/BatchHarness.csproj",
+    "localSHA": "1a2afdd33eac68e4dd933e072086b9dae7f2494e622cabc50684812d4158937d",
+    "retainedSHA": "f718a9f17f4bfc04b09110a204e2d08a180c6dba810e3d4e99413b2b0ae12e4c"
+  },
+  {
+    "local": "records/plugin-batch-20261215-04/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261215-04/BatchHarness.cs",
+    "localSHA": "d5deec1f8bc5acadd139c4a2b52829af6838f5159116358aec977a60fb96c55a",
+    "retainedSHA": "d5deec1f8bc5acadd139c4a2b52829af6838f5159116358aec977a60fb96c55a"
+  },
+  {
+    "local": "records/plugin-batch-20261215-04/Checks.cs",
+    "retained": "source/plugin-batch-20261215-04/Checks.cs",
+    "localSHA": "0799a6864a8a301a4af7e509c85db9b4e246a1c02b8d73491313895e210b99a6",
+    "retainedSHA": "0799a6864a8a301a4af7e509c85db9b4e246a1c02b8d73491313895e210b99a6"
+  },
+  {
+    "local": "records/plugin-batch-20261215-04/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261215-04/BatchHarness.csproj",
+    "localSHA": "4528e928679f205522fc7f0031047bf5dd3f8eda9e682f88588d38cf66337c7f",
+    "retainedSHA": "c800e36bb93b3818815e5bf4ca4136c9a585f9809044bcb7d56b07b3068340a3"
+  },
+  {
+    "local": "records/plugin-batch-20261215-05/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261215-05/BatchHarness.cs",
+    "localSHA": "b9806025f50e31718c25e56ad237329344abc1adf7392d57643d5a15827fee50",
+    "retainedSHA": "b9806025f50e31718c25e56ad237329344abc1adf7392d57643d5a15827fee50"
+  },
+  {
+    "local": "records/plugin-batch-20261215-05/Checks.cs",
+    "retained": "source/plugin-batch-20261215-05/Checks.cs",
+    "localSHA": "61ffd1ed2d68acf3a5fd7005c84ecd91be7730909831897e1e0a05ee2c547b7f",
+    "retainedSHA": "61ffd1ed2d68acf3a5fd7005c84ecd91be7730909831897e1e0a05ee2c547b7f"
+  },
+  {
+    "local": "records/plugin-batch-20261215-05/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261215-05/BatchHarness.csproj",
+    "localSHA": "56a09566f6c9e6cf53140bd8bbf0863757c1640feefa30e082916a1b11e772fb",
+    "retainedSHA": "337c785a48413ee7e2177c2286c1c1ac259fe6d516b36608af31843955d28457"
+  },
+  {
+    "local": "records/plugin-batch-20261215-06/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261215-06/BatchHarness.cs",
+    "localSHA": "e3d23b43a0fd737d811c8fcadd541a2c7076458f29b3d25860c9030b5b783159",
+    "retainedSHA": "e3d23b43a0fd737d811c8fcadd541a2c7076458f29b3d25860c9030b5b783159"
+  },
+  {
+    "local": "records/plugin-batch-20261215-06/Checks.cs",
+    "retained": "source/plugin-batch-20261215-06/Checks.cs",
+    "localSHA": "be01714eb9d6c307d8cc58406d64150e5237602950e4fe08d9c61c4ee3a94ab8",
+    "retainedSHA": "be01714eb9d6c307d8cc58406d64150e5237602950e4fe08d9c61c4ee3a94ab8"
+  },
+  {
+    "local": "records/plugin-batch-20261215-06/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261215-06/BatchHarness.csproj",
+    "localSHA": "b765adb98afbeaef8b4158c753efe5c8da9291064a2dd9760d02d14af975f9ff",
+    "retainedSHA": "5e900f59821c929dbb6984aff327c532cc2ac780983bfd34b1d7af65d42ca844"
+  },
+  {
+    "local": "records/plugin-batch-20261215-07/BatchHarness.cs",
+    "retained": "source/plugin-batch-20261215-07/BatchHarness.cs",
+    "localSHA": "0275f6babc53c47a57ece64913ad26f78191858836210acaa2481578deaf47d5",
+    "retainedSHA": "d0d87d5e564b1c00a0ef2b5923cd8db087737437ba1c8191f2397872f8b22ee5"
+  },
+  {
+    "local": "records/plugin-batch-20261215-07/Checks.cs",
+    "retained": "source/plugin-batch-20261215-07/Checks.cs",
+    "localSHA": "81fccd78e96dd0afb2199c2e1014fa8d1d4b8a60b3deb32ec46b72ddf0237009",
+    "retainedSHA": "5837cb940fbe7879a313905a1f8eba5009a1aac9f199f8530e27fc26f7f1f128"
+  },
+  {
+    "local": "records/plugin-batch-20261215-07/BatchHarness.csproj",
+    "retained": "source/plugin-batch-20261215-07/BatchHarness.csproj",
+    "localSHA": "8b0c40652c193f1d7651e031721bc27f83209bcb09dab3244bc33e83dfad1966",
+    "retainedSHA": "611a53a68a384d95894d8889b9fffa7f3167a3754bdb09700abf08fe259adcae"
+  }
+]

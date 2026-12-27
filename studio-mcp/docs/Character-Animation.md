@@ -1,5 +1,9 @@
 # Character posing and Timeline
 
+Local KKS 0.2.2 adds five [native face and gaze tools](Character-Face.md). The local host
+now exposes 75 tools, including the earlier native animation and VideoExport additions.
+The release-series qualification below describes the original RC2, not all local extensions.
+
 The 0.2.0 release series adds 20 character/animation tools to the original 40. With the three
 hierarchy tools in RC2, the host exposes 63 tools. Update both the host and game bridge and refresh
 the client's tool list. The 0.1.0 RC1 packages do not contain these additions.

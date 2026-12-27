@@ -1,0 +1,10 @@
+{
+  "orange.spork.moarcamzplugin.cfg": {
+    "Next Set Camera": "KeypadPlus",
+    "Prev Set Camera": "KeypadMinus"
+  },
+  "starstorm.viewpointswitching.cfg": {
+    "Zoom in": "KeypadPlus + LeftShift",
+    "Zoom out": "KeypadMinus + LeftShift"
+  }
+}

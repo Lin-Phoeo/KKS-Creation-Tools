@@ -1,0 +1,13 @@
+{
+  "source": "KKAFIO v2.0.1",
+  "mode": "patched CLI, test-only logger and explicit archiver location, synthetic KKS directory, no packaged EXE",
+  "sha256_7z": "3a48b1cb3d10cb76271625913c64ced4fa91f62c5c430af36fb567704b01b12f",
+  "patch": "ef9a9dba99f8ed19ace488b6ec54cab20cc8e4d5fa61dec5b46fb9ba7ff5989b",
+  "restoredFiles": 5,
+  "exactBytesAndPaths": true,
+  "modpackExcluded": true,
+  "archiveCollisionRefused": true,
+  "uninstallRefused": true,
+  "patchReversible": true,
+  "studioStarted": false
+}

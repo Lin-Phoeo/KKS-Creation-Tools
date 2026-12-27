@@ -1,0 +1,34 @@
+[
+  {
+    "pluginGuid": "com.rskoi.particleeditor",
+    "kind": "header",
+    "section": null,
+    "settingKey": null,
+    "source": "Particle Editor 1.0.1",
+    "value": "粒子编辑器 / Particle Editor 1.0.1"
+  },
+  {
+    "pluginGuid": "com.rskoi.particleeditor",
+    "kind": "category",
+    "section": null,
+    "settingKey": null,
+    "source": "Keyboard Shortcuts",
+    "value": "快捷键"
+  },
+  {
+    "pluginGuid": "com.rskoi.particleeditor",
+    "kind": "setting",
+    "section": "Keyboard Shortcuts",
+    "settingKey": "Show ParticleEditor GUI",
+    "source": "Show ParticleEditor GUI",
+    "value": "打开粒子编辑器"
+  },
+  {
+    "pluginGuid": "com.rskoi.particleeditor",
+    "kind": "description",
+    "section": "Keyboard Shortcuts",
+    "settingKey": "Show ParticleEditor GUI",
+    "source": "Bring up the main GUI window of ParticleEditor.",
+    "value": "打开粒子编辑器主窗口。"
+  }
+]

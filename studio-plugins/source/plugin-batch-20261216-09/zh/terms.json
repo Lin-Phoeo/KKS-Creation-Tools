@@ -1,0 +1,194 @@
+[
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "category",
+    "section": null,
+    "settingKey": null,
+    "source": "Default",
+    "value": "默认值"
+  },
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "category",
+    "section": null,
+    "settingKey": null,
+    "source": "General",
+    "value": "常规"
+  },
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "category",
+    "section": null,
+    "settingKey": null,
+    "source": "UI",
+    "value": "界面"
+  },
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "description",
+    "section": "Default",
+    "settingKey": "Excited",
+    "source": "Excited の初期値",
+    "value": "默认是否启用兴奋状态。"
+  },
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "description",
+    "section": "Default",
+    "settingKey": "LipSync",
+    "source": "LipSync の初期値",
+    "value": "默认是否启用口型同步。"
+  },
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "description",
+    "section": "Default",
+    "settingKey": "Voice",
+    "source": "Voice の初期値",
+    "value": "默认是否播放语音。"
+  },
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "description",
+    "section": "Default",
+    "settingKey": "Breath",
+    "source": "Breath の初期値",
+    "value": "默认是否播放呼吸声。"
+  },
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "description",
+    "section": "Default",
+    "settingKey": "Volume",
+    "source": "Volume の初期値（0～100%）",
+    "value": "初始音量（0～100%）。"
+  },
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "description",
+    "section": "General",
+    "settingKey": "Enabled",
+    "source": "プラグインの有効/無効の切り替え",
+    "value": "开启或关闭工作室语音插件。"
+  },
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "description",
+    "section": "General",
+    "settingKey": "Hot Key",
+    "source": "切り替えのショートカットキー",
+    "value": "设置用于切换插件启用状态的快捷键。"
+  },
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "description",
+    "section": "UI",
+    "settingKey": "Option Highlight Enabled",
+    "source": "Optionに選択肢がある際のハイライト表示を有効にする",
+    "value": "当 Option 有可选内容时，高亮显示该选项。"
+  },
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "description",
+    "section": "UI",
+    "settingKey": "WindowPositionX",
+    "source": "UI Window Position",
+    "value": "设置窗口的水平位置。"
+  },
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "description",
+    "section": "UI",
+    "settingKey": "WindowPositionY",
+    "source": "UI Window Position",
+    "value": "设置窗口的垂直位置。"
+  },
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "header",
+    "section": null,
+    "settingKey": null,
+    "source": "KK_StudioVoice 1.3.0",
+    "value": "工作室语音 / KK_StudioVoice 1.3.0"
+  },
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "setting",
+    "section": "Default",
+    "settingKey": "Excited",
+    "source": "Excited",
+    "value": "兴奋状态"
+  },
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "setting",
+    "section": "Default",
+    "settingKey": "LipSync",
+    "source": "LipSync",
+    "value": "口型同步"
+  },
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "setting",
+    "section": "Default",
+    "settingKey": "Voice",
+    "source": "Voice",
+    "value": "语音"
+  },
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "setting",
+    "section": "Default",
+    "settingKey": "Breath",
+    "source": "Breath",
+    "value": "呼吸声"
+  },
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "setting",
+    "section": "Default",
+    "settingKey": "Volume",
+    "source": "Volume",
+    "value": "音量"
+  },
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "setting",
+    "section": "General",
+    "settingKey": "Enabled",
+    "source": "Enabled",
+    "value": "启用插件"
+  },
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "setting",
+    "section": "General",
+    "settingKey": "Hot Key",
+    "source": "Hot Key",
+    "value": "切换快捷键"
+  },
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "setting",
+    "section": "UI",
+    "settingKey": "Option Highlight Enabled",
+    "source": "Option Highlight Enabled",
+    "value": "高亮可选项"
+  },
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "setting",
+    "section": "UI",
+    "settingKey": "WindowPositionX",
+    "source": "WindowPositionX",
+    "value": "窗口横坐标"
+  },
+  {
+    "pluginGuid": "KK_StudioVoice",
+    "kind": "setting",
+    "section": "UI",
+    "settingKey": "WindowPositionY",
+    "source": "WindowPositionY",
+    "value": "窗口纵坐标"
+  }
+]

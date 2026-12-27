@@ -1,0 +1,234 @@
+[
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "header",
+    "section": null,
+    "settingKey": null,
+    "source": "ViewpointSwitching 1.0.0.11",
+    "value": "视角切换 / ViewpointSwitching 1.0.0.11"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "category",
+    "section": null,
+    "settingKey": null,
+    "source": "General",
+    "value": "常规"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "category",
+    "section": null,
+    "settingKey": null,
+    "source": "Keys",
+    "value": "快捷键"
+  },
+  {
+    "pluginGuid": "jotorola.kkpecaninelink",
+    "kind": "category",
+    "section": null,
+    "settingKey": null,
+    "source": "General",
+    "value": "常规"
+  },
+  {
+    "pluginGuid": "jotorola.kkpecaninelink",
+    "kind": "setting",
+    "section": "General",
+    "settingKey": "Enabled",
+    "source": "Enabled",
+    "value": "启用犬齿联动"
+  },
+  {
+    "pluginGuid": "jotorola.kkpecaninelink",
+    "kind": "description",
+    "section": "General",
+    "settingKey": "Enabled",
+    "source": "Make the fangs follow the teeth while KKPE overrides the teeth blendshapes.",
+    "value": "当 KKPE 覆盖牙齿形态时，让犬齿跟随变化。"
+  },
+  {
+    "pluginGuid": "jotorola.kkpecaninelink",
+    "kind": "header",
+    "section": null,
+    "settingKey": null,
+    "source": "KKPE Canine Link 1.0.1",
+    "value": "犬齿联动 / KKPE Canine Link 1.0.1"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "setting",
+    "section": "General",
+    "settingKey": "View adjustment amount",
+    "source": "View adjustment amount",
+    "value": "旋转步长"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "description",
+    "section": "General",
+    "settingKey": "View adjustment amount",
+    "source": "Amount of degrees to rotate the view by via the view adjustment keys (by default Numpad 2/4/6/8)",
+    "value": "小键盘方向键每次旋转的角度。"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "setting",
+    "section": "General",
+    "settingKey": "Field of View limit",
+    "source": "Field of View limit",
+    "value": "视野角上限"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "description",
+    "section": "General",
+    "settingKey": "Field of View limit",
+    "source": "Set the limit of the vanilla Field of View adjustment",
+    "value": "设置原生视野角调节上限。"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "setting",
+    "section": "General",
+    "settingKey": "Zoom amount",
+    "source": "Zoom amount",
+    "value": "缩放步长"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "description",
+    "section": "General",
+    "settingKey": "Zoom amount",
+    "source": "Adjusts how much the zoom keys zoom in / out with each press",
+    "value": "按一次缩放键时改变的距离。"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "setting",
+    "section": "General",
+    "settingKey": "Move duration",
+    "source": "Move duration",
+    "value": "切换时长"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "description",
+    "section": "General",
+    "settingKey": "Move duration",
+    "source": "How long it takes to smoothly switch between views in seconds",
+    "value": "视角平滑过渡的秒数。"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "setting",
+    "section": "General",
+    "settingKey": "Double tap speed",
+    "source": "Double tap speed",
+    "value": "双击间隔"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "description",
+    "section": "General",
+    "settingKey": "Double tap speed",
+    "source": "Delay in seconds in which pressing the front / left / top view buttons again will instead snap to back / right / bottom respectively (Equivalent to pressing the invert button afterwards)",
+    "value": "在此秒数内再次按正视、左视或顶视键，可分别切到背面、右侧或底面。"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "setting",
+    "section": "Keys",
+    "settingKey": "Goto front view",
+    "source": "Goto front view",
+    "value": "正视图"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "setting",
+    "section": "Keys",
+    "settingKey": "Goto left view",
+    "source": "Goto left view",
+    "value": "左视图"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "setting",
+    "section": "Keys",
+    "settingKey": "Goto top view",
+    "source": "Goto top view",
+    "value": "顶视图"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "setting",
+    "section": "Keys",
+    "settingKey": "Rotate left",
+    "source": "Rotate left",
+    "value": "向左旋转"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "setting",
+    "section": "Keys",
+    "settingKey": "Rotate right",
+    "source": "Rotate right",
+    "value": "向右旋转"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "setting",
+    "section": "Keys",
+    "settingKey": "Rotate up",
+    "source": "Rotate up",
+    "value": "向上旋转"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "setting",
+    "section": "Keys",
+    "settingKey": "Rotate down",
+    "source": "Rotate down",
+    "value": "向下旋转"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "setting",
+    "section": "Keys",
+    "settingKey": "Jump to active gizmo",
+    "source": "Jump to active gizmo",
+    "value": "定位到当前操作轴"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "setting",
+    "section": "Keys",
+    "settingKey": "Zoom in",
+    "source": "Zoom in",
+    "value": "放大"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "setting",
+    "section": "Keys",
+    "settingKey": "Zoom out",
+    "source": "Zoom out",
+    "value": "缩小"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "setting",
+    "section": "Keys",
+    "settingKey": "Invert view",
+    "source": "Invert view",
+    "value": "反向查看"
+  },
+  {
+    "pluginGuid": "starstorm.viewpointswitching",
+    "kind": "description",
+    "section": "Keys",
+    "settingKey": "Invert view",
+    "source": "Rotates the view 180°",
+    "value": "将视角旋转 180 度。"
+  }
+]

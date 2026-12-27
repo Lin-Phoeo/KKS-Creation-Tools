@@ -1,5 +1,5 @@
 {
-  "studio_commit": "87edb3a086b90b5215793f9e5eb57d7869a7443c",
+  "studio_commit": "ce87a1140399af4c5dc325144b993168569d0f79",
   "files": [
     {
       "path": "studio-mcp/.gitattributes",
@@ -24,10 +24,10 @@
     },
     {
       "path": "studio-mcp/Directory.Build.props",
-      "sha256": "c13041b60e87b0bc897fbd806cbb0b08b2f1f210e7070616a2cfd42c3d73d2cb",
+      "sha256": "2fe07e237fa6463e48064a1d7201cc0bd8b04e7fd46870f0429980816a92242f",
       "bytes": 814,
-      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
-      "canonical_sha256": "c13041b60e87b0bc897fbd806cbb0b08b2f1f210e7070616a2cfd42c3d73d2cb"
+      "origin": "KK_StudioMCP commit ce87a1140399af4c5dc325144b993168569d0f79",
+      "canonical_sha256": "2fe07e237fa6463e48064a1d7201cc0bd8b04e7fd46870f0429980816a92242f"
     },
     {
       "path": "studio-mcp/LICENSE",
@@ -59,10 +59,10 @@
     },
     {
       "path": "studio-mcp/docs/Character-Animation.md",
-      "sha256": "def64b08c936a96494a0a3159bcffeb7586d0724298ab70d5ff6bf1d2dcdf5ed",
-      "bytes": 10168,
-      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
-      "canonical_sha256": "def64b08c936a96494a0a3159bcffeb7586d0724298ab70d5ff6bf1d2dcdf5ed"
+      "sha256": "f8c3122a029c4efe574089ee23d5ee9f1961a01a301f99c8df7edba656e2ef90",
+      "bytes": 10440,
+      "origin": "KK_StudioMCP commit ce87a1140399af4c5dc325144b993168569d0f79",
+      "canonical_sha256": "f8c3122a029c4efe574089ee23d5ee9f1961a01a301f99c8df7edba656e2ef90"
     },
     {
       "path": "studio-mcp/docs/Installation.md",
@@ -269,10 +269,10 @@
     },
     {
       "path": "studio-mcp/src/StudioBridge/Plugin.cs",
-      "sha256": "f8eb306cdfbcce1810cde14f7dca485e9d0b1be65dc334a2de90b1a18da6089f",
-      "bytes": 17094,
-      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
-      "canonical_sha256": "f8eb306cdfbcce1810cde14f7dca485e9d0b1be65dc334a2de90b1a18da6089f"
+      "sha256": "363a5447ff1b6f06902c15dffb6fdf2586f9be09c5e047f617f813db3736f0a4",
+      "bytes": 18364,
+      "origin": "KK_StudioMCP commit ce87a1140399af4c5dc325144b993168569d0f79",
+      "canonical_sha256": "363a5447ff1b6f06902c15dffb6fdf2586f9be09c5e047f617f813db3736f0a4"
     },
     {
       "path": "studio-mcp/src/StudioBridge/PluginAccess.cs",
@@ -374,17 +374,17 @@
     },
     {
       "path": "studio-mcp/src/StudioMcp.Host/Program.cs",
-      "sha256": "858e41435d2e4229cf9f298efc0c2206cc7859a45125fa056857dce9c531c961",
-      "bytes": 1314,
-      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
-      "canonical_sha256": "858e41435d2e4229cf9f298efc0c2206cc7859a45125fa056857dce9c531c961"
+      "sha256": "c208d424dc3947b2b93f85ed7905338220b8ab1ecfcddb23df5d6c81962c469d",
+      "bytes": 1758,
+      "origin": "KK_StudioMCP commit ce87a1140399af4c5dc325144b993168569d0f79",
+      "canonical_sha256": "c208d424dc3947b2b93f85ed7905338220b8ab1ecfcddb23df5d6c81962c469d"
     },
     {
       "path": "studio-mcp/src/StudioMcp.Host/StudioMcp.Host.csproj",
-      "sha256": "166bef7a04d5a0c51ad5e1f7a57c8cf81f45ca425baa65c0d179580ccd06c538",
-      "bytes": 455,
-      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
-      "canonical_sha256": "166bef7a04d5a0c51ad5e1f7a57c8cf81f45ca425baa65c0d179580ccd06c538"
+      "sha256": "1bae2ea4a212fc15a1a911e304edc3aba973d5729001dbfc9434cc3d3fd82af1",
+      "bytes": 525,
+      "origin": "StudioMcp.Host: reviewed System.Text.Json 10.0.16 dependency refresh",
+      "canonical_sha256": "1bae2ea4a212fc15a1a911e304edc3aba973d5729001dbfc9434cc3d3fd82af1"
     },
     {
       "path": "studio-mcp/src/StudioMcp.Host/StudioTools.cs",
@@ -402,10 +402,10 @@
     },
     {
       "path": "studio-mcp/src/StudioMcp.Host/packages.lock.json",
-      "sha256": "02957a05aef0ec9c5b62738e8f5b9769589d306553ebbfb64ecec6e9d996c1c8",
-      "bytes": 16916,
-      "origin": "KK_StudioMCP commit 87edb3a086b90b5215793f9e5eb57d7869a7443c",
-      "canonical_sha256": "02957a05aef0ec9c5b62738e8f5b9769589d306553ebbfb64ecec6e9d996c1c8"
+      "sha256": "449a48eec0222426a56a738ca417af1bc1cd9abde0b9b98312c89709b037edb0",
+      "bytes": 16948,
+      "origin": "StudioMcp.Host: reviewed System.Text.Json 10.0.16 dependency refresh",
+      "canonical_sha256": "449a48eec0222426a56a738ca417af1bc1cd9abde0b9b98312c89709b037edb0"
     },
     {
       "path": "studio-mcp/tests/ExtensionContracts/DofProvider/DofProvider.csproj",
@@ -563,10 +563,10 @@
     },
     {
       "path": "studio-mcp/LOCAL-INTEGRATION.md",
-      "sha256": "dc8e49b7351093df31015ada8e6976287ecc8bad08418ac4d490d89ac4fbca57",
-      "bytes": 1057,
+      "sha256": "01b5ffb634580deb99dbf02c7d2ce615db8993f4d35ac9a6a87c3e6423e90f7c",
+      "bytes": 1603,
       "origin": "retention documentation",
-      "canonical_sha256": "dc8e49b7351093df31015ada8e6976287ecc8bad08418ac4d490d89ac4fbca57"
+      "canonical_sha256": "01b5ffb634580deb99dbf02c7d2ce615db8993f4d35ac9a6a87c3e6423e90f7c"
     },
     {
       "path": "ui-control/adapter.py",
@@ -801,10 +801,10 @@
     },
     {
       "path": "README.md",
-      "sha256": "81608daf10d397346662012ca25e53ee4808e9bbdf25751659b4135403fffa9e",
-      "bytes": 1681,
+      "sha256": "ec03fb284d71d9b66376145c18224b2f6353a9725ba7b88f76a935dacc61c48a",
+      "bytes": 1961,
       "origin": "retention documentation",
-      "canonical_sha256": "81608daf10d397346662012ca25e53ee4808e9bbdf25751659b4135403fffa9e"
+      "canonical_sha256": "ec03fb284d71d9b66376145c18224b2f6353a9725ba7b88f76a935dacc61c48a"
     },
     {
       "path": ".gitignore",
@@ -812,6 +812,55 @@
       "bytes": 111,
       "origin": "retention boundary",
       "canonical_sha256": "d9e53fb4d13fbe540efdb1b144d12b37a8ee10eb25913ce74f6bbd2495b51f1d"
+    },
+    {
+      "path": "studio-mcp/docs/Character-Face.md",
+      "sha256": "e4b707f5df7b55a708dcf94c15c737b44f5180c9ec840e70434771d17cb6793c",
+      "bytes": 3235,
+      "origin": "KK_StudioMCP commit ce87a1140399af4c5dc325144b993168569d0f79",
+      "canonical_sha256": "e4b707f5df7b55a708dcf94c15c737b44f5180c9ec840e70434771d17cb6793c"
+    },
+    {
+      "path": "studio-mcp/src/StudioBridge/CharacterFaceCommands.cs",
+      "sha256": "363acd825c8d3a6ca12f4b3fa3e3ebb64d16cdd4865603995063e59ea49b6fd8",
+      "bytes": 9909,
+      "origin": "KK_StudioMCP commit ce87a1140399af4c5dc325144b993168569d0f79",
+      "canonical_sha256": "363acd825c8d3a6ca12f4b3fa3e3ebb64d16cdd4865603995063e59ea49b6fd8"
+    },
+    {
+      "path": "studio-mcp/src/StudioMcp.Host/FaceTools.cs",
+      "sha256": "5273263c64227c7b4a02d973b07407f31796e96f64e193adb4fc457a62399b6c",
+      "bytes": 2990,
+      "origin": "KK_StudioMCP commit ce87a1140399af4c5dc325144b993168569d0f79",
+      "canonical_sha256": "5273263c64227c7b4a02d973b07407f31796e96f64e193adb4fc457a62399b6c"
+    },
+    {
+      "path": "studio-mcp/tests/face_controls_contract/FaceContracts.csproj",
+      "sha256": "07ac7c9e3fb7059c96f8f37a27e7b06cee3fd67911d2a18dbafc9d700ff738aa",
+      "bytes": 634,
+      "origin": "KK_StudioMCP commit ce87a1140399af4c5dc325144b993168569d0f79",
+      "canonical_sha256": "07ac7c9e3fb7059c96f8f37a27e7b06cee3fd67911d2a18dbafc9d700ff738aa"
+    },
+    {
+      "path": "studio-mcp/tests/face_controls_contract/Fakes.cs",
+      "sha256": "15373a8beb7d00b42dd8b530ab3e59938c0c0d78ebea7af94a5d7773201d6d9a",
+      "bytes": 4473,
+      "origin": "KK_StudioMCP commit ce87a1140399af4c5dc325144b993168569d0f79",
+      "canonical_sha256": "15373a8beb7d00b42dd8b530ab3e59938c0c0d78ebea7af94a5d7773201d6d9a"
+    },
+    {
+      "path": "studio-mcp/tests/face_controls_contract/Program.cs",
+      "sha256": "19d0bfdb31e56e03c486fc989b4b890406a921f4b441763129ada085a2f9be8e",
+      "bytes": 4229,
+      "origin": "KK_StudioMCP commit ce87a1140399af4c5dc325144b993168569d0f79",
+      "canonical_sha256": "19d0bfdb31e56e03c486fc989b4b890406a921f4b441763129ada085a2f9be8e"
+    },
+    {
+      "path": "studio-mcp/tests/face_controls_contract/run.py",
+      "sha256": "102d8634a1c34edc5e45447118694c24e2aa17318618b8bdfab5fd31f330b514",
+      "bytes": 1020,
+      "origin": "KK_StudioMCP commit ce87a1140399af4c5dc325144b993168569d0f79",
+      "canonical_sha256": "102d8634a1c34edc5e45447118694c24e2aa17318618b8bdfab5fd31f330b514"
     }
   ],
   "verification": "sha256 preserves captured bytes; canonical_sha256 normalizes CRLF to LF for Git checkout portability."
