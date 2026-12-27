@@ -1,4 +1,4 @@
-# KKS Creation Tools — private source retention
+# KKS Creation Tools — source and workflow collection
 
 [AIR · KKS Studio 插件交接与 338 项清单](studio-plugins/README.md)
 
@@ -22,4 +22,4 @@ Studio adapter contracts: 26 passed. UI local boundaries: 11 Python + 8 JavaScri
 
 ## Rights
 
-Preserve module-specific licenses and attribution. This private retention repository does not grant blanket redistribution rights for external assets or introduce a new license for unlicensed local material.
+Preserve module-specific licenses and attribution. This repository does not grant blanket redistribution rights for external assets or introduce a new license for unlicensed material. Paid third-party assets and personal runtime data are kept outside this public repository.
