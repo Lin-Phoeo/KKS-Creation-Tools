@@ -18,7 +18,7 @@ Clone the repository, verify SOURCE-MANIFEST.json hashes, restore licensed local
 
 ## Validation
 
-Studio adapter contracts: 26 passed. UI local boundaries: 11 Python + 8 JavaScript. UI real stdio/browser exercise: 19 passed, with decoded transparent PNG. These scoped results do not assert all 70 Studio tools or arbitrary content combinations. Resolve has its own result document. Raw machine evidence remains in the local production workspace.
+Studio MCP 0.2.2: Release host and KKS bridge built with locked dependencies; 26 object visibility and 16 face/gaze contracts passed. These are isolated checks. Earlier UI local boundaries: 11 Python + 8 JavaScript. UI real stdio/browser exercise: 19 passed, with decoded transparent PNG. These scoped results do not qualify all Studio tools or arbitrary content combinations. Resolve has its own result document. Raw machine evidence remains in the local production workspace.
 
 ## Rights
 

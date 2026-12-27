@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <DefineConstants>KKS</DefineConstants>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>annotations</Nullable>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json" HintPath="$(NewtonsoftPath)" />
+    <Compile Include="../../src/StudioBridge/CharacterFaceCommands.cs" Link="Production/CharacterFaceCommands.cs" />
+    <Compile Include="../../src/StudioMcp.Host/FaceTools.cs" Link="Production/FaceTools.cs" />
+  </ItemGroup>
+</Project>
